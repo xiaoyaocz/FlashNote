@@ -118,14 +118,14 @@ jobs:
             if (-not $publisherDisplay) { $publisherDisplay = 'FlashNote' }
           }
 
-          $packArgs = @(
-            '-AppPath', '.\target\release\FlashNote.exe',
-            '-Version', $winVersion,
-            '-Target', 'All',
-            '-PackageName', $pkgName,
-            '-Publisher', $publisher,
-            '-PublisherDisplayName', $publisherDisplay
-          )
+          $packArgs = @{
+            AppPath              = '.\target\release\FlashNote.exe'
+            Version              = $winVersion
+            Target               = 'All'
+            PackageName          = $pkgName
+            Publisher            = $publisher
+            PublisherDisplayName = $publisherDisplay
+          }
 
           Write-Host "Validating MSIX & portable ZIP for $winVersion ($pkgName)..."
           & .\packaging\Build-Windows.ps1 @packArgs -ValidateOnly
