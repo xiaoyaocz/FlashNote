@@ -6,7 +6,7 @@
 
 **轻量、现代、原生高性能的 Windows 记事本与多格式文档工作台**
 
-![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v1.3.7-2f80ed)
+![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v1.3.8-2f80ed)
 [![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%20%2F%2011%20(x64)-0078D4)](#-安装与系统要求)
 [![技术栈](https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E6%A0%88-Rust%20%C2%B7%20GPUI%20Kit-DE3F24)](#-许可证与致谢)
 [![界面语言](https://img.shields.io/badge/%E7%95%8C%E9%9D%A2%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%B8%AD%20%C2%B7%20%E7%B9%81%E4%B8%AD%20%C2%B7%20EN-2ea44f)](#-核心特性)

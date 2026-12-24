@@ -1,12 +1,13 @@
-#Requires -Version 7.0
+﻿#Requires -Version 7.0
 [CmdletBinding()]
 param(
     [string] $AppPath,
     [ValidateSet('All', 'Msix', 'Portable')]
     [string] $Target = 'All',
     [ValidatePattern('^\d{1,5}\.\d{1,5}\.\d{1,5}\.\d{1,5}$')]
-    [string] $Version = '1.3.7.0',
+    [string] $Version = '1.3.8.0',
     [string] $PackageName = 'FlashNote.Editor',
+    [string] $DisplayName = '闪记 FlashNote',
     [string] $Publisher = 'CN=FlashNote',
     [string] $PublisherDisplayName = 'FlashNote',
     [ValidatePattern('^[a-fA-F0-9]{40}$')]
@@ -201,6 +202,7 @@ try {
         $esc = { param([string]$s) [System.Security.SecurityElement]::Escape($s) }
         $manifest = $template.
             Replace('@PACKAGE_NAME@', (& $esc $PackageName)).
+            Replace('@DISPLAY_NAME@', (& $esc $DisplayName)).
             Replace('@PUBLISHER@', (& $esc $Publisher)).
             Replace('@PUBLISHER_DISPLAY_NAME@', (& $esc $PublisherDisplayName)).
             Replace('@VERSION@', $Version)

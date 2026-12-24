@@ -51,6 +51,7 @@ pwsh.exe -NoLogo -NoProfile -File .\packaging\Build-Windows.ps1 -SelfSignTest
 - `STORE_PACKAGE_NAME`：商店 `Identity Name`
 - `STORE_PUBLISHER`：商店 `Publisher`（形如 `CN=...`）
 - `STORE_PUBLISHER_DISPLAY_NAME`：商店 `PublisherDisplayName`
+- `STORE_DISPLAY_NAME`（可选，默认 `闪记 FlashNote`）：商店保留的应用显示名称（`Package/Properties/DisplayName`）
 
 **可选（配置后 Release 工作流自动通过 `msstore` 提交 Partner Center 并由微软商店完成官方签名）：**
 
@@ -67,14 +68,14 @@ pwsh.exe -NoLogo -NoProfile -File .\packaging\Build-Windows.ps1 -SelfSignTest
 1. 同步更新 `Cargo.toml`、`Cargo.lock`、`resources.rc` 与 `packaging/Build-Windows.ps1` 的默认 `-Version` 参数，校验通过后提交：
 
 ```powershell
-pwsh -NoProfile -File .\tools\Check-Version.ps1 -Tag v1.3.7
+pwsh -NoProfile -File .\tools\Check-Version.ps1 -Tag v1.3.8
 ```
 
 2. 创建并推送标签：
 
 ```powershell
-git tag v1.3.7
-git push origin v1.3.7
+git tag v1.3.8
+git push origin v1.3.8
 ```
 
 - `vX.Y.Z` 会生成四段式 Windows 版本号 `X.Y.Z.0`；`vX.Y.Z.W` 保留第四段。

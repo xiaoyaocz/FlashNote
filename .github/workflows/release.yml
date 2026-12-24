@@ -97,6 +97,7 @@ jobs:
           IS_TAG: ${{ steps.meta.outputs.is_tag }}
           PUBLISH_TO_STORE: ${{ inputs.publish_to_store }}
           STORE_PACKAGE_NAME: ${{ vars.STORE_PACKAGE_NAME || secrets.STORE_PACKAGE_NAME }}
+          STORE_DISPLAY_NAME: ${{ vars.STORE_DISPLAY_NAME || secrets.STORE_DISPLAY_NAME }}
           STORE_PUBLISHER: ${{ vars.STORE_PUBLISHER || secrets.STORE_PUBLISHER }}
           STORE_PUBLISHER_DISPLAY_NAME: ${{ vars.STORE_PUBLISHER_DISPLAY_NAME || secrets.STORE_PUBLISHER_DISPLAY_NAME }}
         run: |
@@ -105,6 +106,8 @@ jobs:
           $requireStoreIdentity = ($env:IS_TAG -eq 'true') -or ($env:PUBLISH_TO_STORE -eq 'true')
 
           $pkgName = $env:STORE_PACKAGE_NAME
+          $displayName = $env:STORE_DISPLAY_NAME
+          if (-not $displayName) { $displayName = '闪记 FlashNote' }
           $publisher = $env:STORE_PUBLISHER
           $publisherDisplay = $env:STORE_PUBLISHER_DISPLAY_NAME
 
@@ -123,6 +126,7 @@ jobs:
             Version              = $winVersion
             Target               = 'All'
             PackageName          = $pkgName
+            DisplayName          = $displayName
             Publisher            = $publisher
             PublisherDisplayName = $publisherDisplay
           }

@@ -16,7 +16,7 @@
             ProcessorArchitecture="x64" />
 
   <Properties>
-    <DisplayName>FlashNote</DisplayName>
+    <DisplayName>@DISPLAY_NAME@</DisplayName>
     <PublisherDisplayName>@PUBLISHER_DISPLAY_NAME@</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
@@ -41,7 +41,7 @@
     <Application Id="FlashNote"
                  Executable="FlashNote.exe"
                  EntryPoint="Windows.FullTrustApplication">
-      <uap:VisualElements DisplayName="FlashNote"
+      <uap:VisualElements DisplayName="@DISPLAY_NAME@"
                           Description="快速记录、Markdown 与多标签文本编辑"
                           BackgroundColor="transparent"
                           Square150x150Logo="Assets\Square150x150Logo.png"
@@ -203,7 +203,7 @@
                            uap10:Parameters="--silent">
           <desktop:StartupTask TaskId="FlashNoteStartup"
                                Enabled="false"
-                               DisplayName="FlashNote" />
+                               DisplayName="@DISPLAY_NAME@" />
         </desktop:Extension>
       </Extensions>
     </Application>

@@ -22,7 +22,7 @@ body:
     attributes:
       label: FlashNote Version / 版本号
       description: Check Settings → About / 可在「设置 → 关于」查看
-      placeholder: v1.3.7
+      placeholder: v1.3.8
     validations:
       required: true
 

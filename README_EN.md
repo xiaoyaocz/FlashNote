@@ -6,7 +6,7 @@
 
 **A lightweight, modern, natively fast Windows notepad and multi-format document workbench**
 
-![Version](https://img.shields.io/badge/Version-v1.3.7-2f80ed)
+![Version](https://img.shields.io/badge/Version-v1.3.8-2f80ed)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-0078D4)](#-installation--requirements)
 [![Stack](https://img.shields.io/badge/Stack-Rust%20%C2%B7%20GPUI%20Kit-DE3F24)](#-license--acknowledgments)
 [![UI Languages](https://img.shields.io/badge/UI%20Languages-%E7%AE%80%E4%B8%AD%20%C2%B7%20%E7%B9%81%E4%B8%AD%20%C2%B7%20EN-2ea44f)](#-features)
