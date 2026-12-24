@@ -1,0 +1,32 @@
+[package]
+name = "flash-store"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+repository = "https://github.com/xiaoyaocz/FlashNote"
+description = "Local SQLite note index, atomic file storage, recovery drafts, and history snapshots for FlashNote"
+
+[workspace]
+
+[dependencies]
+anyhow = "1"
+blake3 = "1"
+chardetng = "0.1"
+chrono = "0.4"
+dunce = "1"
+encoding_rs = "0.8"
+percent-encoding = "2"
+pulldown-cmark = { version = "0.13", default-features = false }
+rusqlite = { version = "0.44", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+similar = "2"
+tempfile = "3"
+uuid = { version = "1", features = ["v4"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Storage_FileSystem"] }
+
+[profile.dev]
+debug = 0

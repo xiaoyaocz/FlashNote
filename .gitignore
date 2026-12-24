@@ -1,0 +1,34 @@
+# Build outputs & release packages
+target/
+dist/
+*.pdb
+*.log
+*.msix
+*.appx
+
+# Signing certificates, keys & env secrets
+*.pfx
+*.cer
+*.key
+*.pvk
+*.snk
+.env
+.env.*
+
+# Local runtime / test / scratch data
+.flashnote/
+/.local/
+*.bak
+
+# Editor & IDE files
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

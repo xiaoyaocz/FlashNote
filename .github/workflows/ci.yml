@@ -1,0 +1,107 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+    branches:
+      - main
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' && github.ref != 'refs/heads/master' }}
+
+jobs:
+  crates:
+    name: Crates Tests
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check version consistency
+        run: |
+          $ErrorActionPreference = 'Stop'
+          & .\tools\Check-Version.ps1
+
+      - name: Setup Windows build environment
+        uses: ./.github/actions/setup-windows-env
+
+      - name: Cache Rust builds
+        uses: Swatinem/rust-cache@v2
+        with:
+          key: crates
+          workspaces: |
+            crates/flash-store -> crates/flash-store/target
+            crates/flash-sync -> crates/flash-sync/target
+            crates/flash-windows -> crates/flash-windows/target
+
+      - name: Test flash-store
+        run: |
+          $ErrorActionPreference = 'Stop'
+          cargo test --locked --workspace --all-features --manifest-path crates/flash-store/Cargo.toml -- --test-threads=1
+
+      - name: Test flash-sync
+        run: |
+          $ErrorActionPreference = 'Stop'
+          cargo test --locked --workspace --all-features --manifest-path crates/flash-sync/Cargo.toml -- --test-threads=1
+
+      - name: Test flash-windows
+        run: |
+          $ErrorActionPreference = 'Stop'
+          cargo test --locked --workspace --all-features --manifest-path crates/flash-windows/Cargo.toml -- --test-threads=1
+
+  app-build-and-test:
+    name: App Build, Tests & Packaging Check
+    runs-on: windows-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Windows build environment
+        uses: ./.github/actions/setup-windows-env
+        with:
+          verify-packaging-sdk: 'true'
+
+      - name: Cache Rust builds
+        uses: Swatinem/rust-cache@v2
+        with:
+          key: app-ci
+          workspaces: |
+            . -> target
+            crates/flash-windows -> crates/flash-windows/target
+
+      - name: Test FlashNote (unit, UI & activation)
+        run: |
+          $ErrorActionPreference = 'Stop'
+          cargo test --locked --workspace --all-features --manifest-path Cargo.toml -- --test-threads=1
+
+      - name: Build FlashNote debug binary
+        run: |
+          $ErrorActionPreference = 'Stop'
+          cargo build --locked --bin FlashNote
+
+      - name: Validate Windows packaging (MSIX & portable ZIP)
+        run: |
+          $ErrorActionPreference = 'Stop'
+          & .\packaging\Build-Windows.ps1 -AppPath .\target\debug\FlashNote.exe -ValidateOnly
+          if ($LASTEXITCODE -ne 0) {
+            throw "Build-Windows.ps1 -ValidateOnly failed with exit code $LASTEXITCODE"
+          }

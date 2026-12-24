@@ -1,0 +1,67 @@
+name: Setup Windows Build Environment
+description: Configure pinned Rust toolchain and optional Windows SDK / MSVC CRT packaging dependencies
+
+inputs:
+  setup-rust:
+    description: 'Show and verify the pinned Rust toolchain from rust-toolchain.toml'
+    required: false
+    default: 'true'
+  verify-packaging-sdk:
+    description: 'Verify Windows SDK packaging tools (MakeAppx, MakePri, SignTool) and x64 vcruntime140.dll'
+    required: false
+    default: 'false'
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Setup Rust toolchain
+      if: inputs.setup-rust == 'true'
+      shell: pwsh
+      run: |
+        $ErrorActionPreference = 'Stop'
+        rustup show
+        rustc --version
+        cargo --version
+
+    - name: Verify Windows SDK and MSVC CRT
+      if: inputs.verify-packaging-sdk == 'true'
+      shell: pwsh
+      run: |
+        $ErrorActionPreference = 'Stop'
+        $sdkDir = Get-ChildItem -Path "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\makeappx.exe" -ErrorAction SilentlyContinue |
+          Sort-Object { [Version]$_.Directory.Parent.Name } -Descending |
+          Select-Object -First 1 -ExpandProperty DirectoryName
+        if (-not $sdkDir) {
+          throw '未能定位 Windows SDK x64 工具目录（makeappx.exe）。'
+        }
+        foreach ($tool in 'makeappx.exe', 'signtool.exe') {
+          $toolPath = Join-Path $sdkDir $tool
+          if (-not (Test-Path -LiteralPath $toolPath -PathType Leaf)) {
+            throw "Windows SDK 工具缺失：$toolPath"
+          }
+          Write-Host "Windows SDK ${tool}: $toolPath"
+        }
+        $makePri = Join-Path $sdkDir 'makepri.exe'
+        if (-not (Test-Path -LiteralPath $makePri -PathType Leaf)) {
+          $makePri = Get-ChildItem -Path "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\makepri.exe" -ErrorAction SilentlyContinue |
+            Sort-Object { [Version]$_.Directory.Parent.Name } -Descending |
+            Select-Object -First 1 -ExpandProperty FullName
+        }
+        if (-not $makePri -or -not (Test-Path -LiteralPath $makePri -PathType Leaf)) {
+          throw 'Windows SDK 工具缺失：makepri.exe'
+        }
+        Write-Host "Windows SDK makepri.exe: $makePri"
+
+        $vswhere = Join-Path ${env:ProgramFiles(x86)} 'Microsoft Visual Studio\Installer\vswhere.exe'
+        if (-not (Test-Path -LiteralPath $vswhere -PathType Leaf)) {
+          throw '未能定位 vswhere.exe。'
+        }
+        $vcrt = & $vswhere -products '*' -utf8 -find 'VC\Redist\MSVC\*\x64\Microsoft.VC*.CRT\vcruntime140.dll' |
+          Where-Object { $_ } |
+          ForEach-Object { Get-Item -LiteralPath $_ } |
+          Sort-Object { $_.VersionInfo.FileVersionRaw } -Descending |
+          Select-Object -First 1 -ExpandProperty FullName
+        if (-not $vcrt) {
+          throw '未能定位 x64 vcruntime140.dll。'
+        }
+        Write-Host "VCRUNTIME140.dll: $vcrt"

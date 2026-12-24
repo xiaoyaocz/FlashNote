@@ -1,0 +1,1726 @@
+关闭 · Esc	關閉 · Esc	Close · Esc
+新建笔记	新增筆記	New note
+默认笔记目录	預設筆記資料夾	Default notes folder
+浏览	瀏覽	Browse
+仅影响新笔记	僅影響新筆記	For new notes only
+迁移已有笔记…	移動現有筆記…	Move existing notes…
+新建格式	新筆記格式	Default format
+日期子目录	日期子目錄	Date subfolder
+自动命名规则	自動命名規則	Automatic naming pattern
+停输后自动保存（毫秒）	停止輸入後自動儲存（毫秒）	Autosave delay (ms)
+记录最近文件	記錄最近的檔案	Remember recent files
+清空	清除	Clear
+保留外部文件的恢复草稿	保留外部檔案的復原草稿	Keep recovery drafts for external files
+外观	外觀	Appearance
+语言与外观	語言與外觀	Language & theme
+背景质感	背景材質	Background material
+HEX · 只读	HEX · 唯讀	HEX · Read-only
+偏移量	位移量	Offset
+查找十六进制字节或 UTF-8 文本	尋找十六進位位元組或 UTF-8 文字	Find hex bytes or UTF-8 text
+字节偏移量或百分比	位元組位移量或百分比	Byte offset or percentage
+以 HEX 模式查看	以 HEX 模式檢視	View as hex
+自动识别文件内容	自動辨識檔案內容	Detect file contents
+查找字节 · Ctrl+F	尋找位元組 · Ctrl+F	Find bytes · Ctrl+F
+请输入完整的十六进制字节	請輸入完整的十六進位位元組	Enter complete pairs of hexadecimal digits.
+输入十六进制字节（如 4D 5A）或用双引号查找 UTF-8 文本	輸入十六進位位元組（如 4D 5A）或用雙引號尋找 UTF-8 文字	Enter hex bytes (e.g. 4D 5A) or UTF-8 text in double quotes
+输入字节偏移量，例如 0x20、32 或 50%	輸入位元組位移量，例如 0x20、32 或 50%	Enter a byte offset such as 0x20, 32 or 50%
+HEX 模式固定每行 16 字节	HEX 模式固定每行 16 位元組	Hex view shows 16 bytes per row.
+HEX 模式仅支持只读查看	HEX 模式僅支援唯讀檢視	Hex view is read-only.
+HEX 模式仅支持按字节查找	HEX 模式僅支援按位元組尋找	Only byte search is available in hex view.
+请先保存修改再查看 HEX	請先儲存變更再檢視 HEX	Save your changes before viewing the file as hex.
+字体与大小	字型與大小	Fonts and size
+侧栏和顶栏	側邊欄和頂端列	Sidebar and title bar
+亚克力（半透明）	壓克力（半透明）	Acrylic (translucent)
+纯色	純色	Solid color
+其他材质需要 Windows 11 22H2 或更高版本。	其他材質需要 Windows 11 22H2 或更新版本。	Other materials require Windows 11 22H2 or later.
+随 Windows 个性化设置自动更新。	隨 Windows 個人化設定自動更新。	Follows the accent color in Windows Settings.
+用于纯文本和 Markdown 笔记。	用於純文字和 Markdown 筆記。	Used for plain text and Markdown notes.
+用于源代码和其他语言的语法高亮。	用於原始碼和其他語言的語法醒目提示。	Used for source code and other syntax-highlighted files.
+笔记与保存	筆記與儲存	Notes & saving
+系统	系統	System
+浅色	淺色	Light
+深色	深色	Dark
+高对比	高對比	High contrast
+正文字体	內文字型	Text font
+代码字体	程式碼字型	Code font
+字号	字級	Font size
+缩进宽度	縮排寬度	Indent width
+显示空白符	顯示空白字元	Show whitespace
+全局速记快捷键	快速筆記全域快速鍵	Global quick note shortcut
+启用快捷速记	啟用快速筆記	Enable quick notes
+保存设置	儲存設定	Save settings
+WebDAV 双向同步	WebDAV 雙向同步	Two-way WebDAV sync
+先保存在本机。只同步笔记与关联图片，外部文件不会自动上传。服务端可以读取上传内容。	先儲存在本機。只同步筆記與關聯圖片，外部檔案不會自動上傳。伺服器可以讀取上傳內容。	Your notes are saved locally first. Only notes and linked images sync. External files stay local. The server can read uploaded content.
+服务器地址	伺服器位址	Server URL
+远端专用目录	遠端專用目錄	Remote folder
+用户名	使用者名稱	Username
+密码或应用密码	密碼或應用程式密碼	Password or app password
+设备名称	裝置名稱	Device name
+忽略路径	忽略路徑	Excluded paths
+测试连接	測試連線	Test connection
+预览同步	預覽同步	Preview sync
+更换连接或忽略规则后，需再次预览确认。密码保存在 Windows 凭据管理器。	更換連線或忽略規則後，需再次預覽確認。密碼儲存在 Windows 認證管理員。	Preview again after changing the connection or exclusions. Passwords are stored in Windows Credential Manager.
+立即同步	立即同步	Sync now
+继续同步	繼續同步	Resume sync
+暂停同步	暫停同步	Pause sync
+断开并清除凭据	中斷連線並清除認證	Disconnect and clear credentials
+AI 助手	AI 助手	AI assistant
+连接 OpenAI 兼容服务或本机 Ollama。只有你确认的指令和选中文字会发送给指定模型。	連線 OpenAI 相容服務或本機 Ollama。只有你確認的指令和選取文字會傳送給指定模型。	Connect to an OpenAI-compatible service or local Ollama. Only the instructions and text you confirm go to the selected model.
+服务地址	服務網址	Endpoint
+模型	模型	Model
+API 密钥（本机可留空）	API 金鑰（本機可留空）	API key (optional for local models)
+保存并启用 AI	儲存並啟用 AI	Save and enable AI
+允许调用 AI	允許呼叫 AI	Allow AI requests
+停用并清除密钥	停用並清除金鑰	Disable and clear key
+文件关联与系统集成	檔案關聯與系統整合	File associations & integration
+正在检测系统集成…	正在檢查系統整合…	Checking Windows integration…
+FlashNote 需要 Windows 10 22H2（内部版本 19045）或更高版本的 x64 系统。	FlashNote 需要 Windows 10 22H2（組建 19045）或更新版本的 x64 系統。	FlashNote requires Windows 10 22H2 (build 19045) or later on x64.
+文件右键菜单	檔案右鍵選單	File context menu
+使用FlashNote打开	使用 FlashNote 開啟	Open with FlashNote
+应用执行别名	應用程式執行別名	App execution aliases
+选择命令后输入按键组合。留空保存可恢复原快捷键。	選擇命令後輸入按鍵組合。留空儲存可還原原快速鍵。	Choose a command and enter a key combination. Save an empty field to restore the original shortcut.
+命令	命令	Command
+按键组合	按鍵組合	Key combination
+保存快捷键	儲存快速鍵	Save shortcut
+设置	設定	Settings
+常规	一般	General
+系统集成	系統整合	Integration
+键位	按鍵	Shortcuts
+{} · {} 字	{} · {} 字	{} · {} characters
+全文	全文	Document
+选区	選取範圍	Selection
+未选择文字，仅发送指令	未選擇文字，僅傳送指令	No text selected. Only the instruction will be sent.
+提取待办	擷取待辦	Extract tasks
+提取待办事项为 Markdown 清单，未给出的日期与负责人不要猜测	擷取待辦事項為 Markdown 清單，未給出的日期與負責人不要猜測	Extract tasks as a Markdown checklist. Do not invent dates or owners.
+润色	潤飾	Polish
+润色下文，保留原意，只返回修改后的文字	潤飾下文，保留原意，僅傳回修改後的文字	Improve the text without changing its meaning. Return only the edited text.
+翻译	翻譯	Translate
+翻译成中文，中文则翻译成英文，只输出译文	翻譯成中文，中文則翻譯成英文，只輸出譯文	Translate into Chinese, or into English if the source is Chinese. Return only the translation.
+总结	摘要	Summarize
+简明总结下文的重点	簡短摘要下文的重點	Summarize the main points briefly.
+解释	解釋	Explain
+解释此段代码或日志，分析原因与核查方法	解釋此段程式碼或記錄檔，分析原因與核查方法	Explain this code or log, possible causes, and how to verify them.
+正则	規則運算式	Regex
+根据描述生成 Rust regex 兼容的表达式，只输出正则	根據描述產生 Rust regex 相容的表達式，只輸出規則運算式	Generate a Rust regex from the description. Return only the pattern.
+停止生成	停止產生	Stop generating
+确认发送	確認傳送	Confirm and send
+原文	原文	Original
+建议	建議	Suggestion
+生成结果	產生結果	Result
+比较差异	比較差異	Compare changes
+替换选区	取代選取範圍	Replace selection
+插入下方	插入下方	Insert below
+复制	複製	Copy
+存为笔记	存為筆記	Save as note
+{} · {} 项待处理	{} · {} 項待處理	{} · {} pending
+取消同步	取消同步	Cancel sync
+确认并启用双向同步	確認並啟用雙向同步	Confirm and enable two-way sync
+管理连接	管理連線	Manage connection
+上传	上傳	Upload
+下载	下載	Download
+本机回收	移至本機資源回收筒	Recycle locally
+远端回收	移至遠端資源回收筒	Recycle remotely
+冲突	衝突	Conflict
+已跳过	已跳過	Skipped
+错误	錯誤	Error
+查看差异	查看差異	Show changes
+用本机	用本機	Use local
+用远端	用遠端	Use remote
+保留两份	兩份都保留	Keep both
+确认批量删除…	確認批次刪除…	Confirm bulk deletion…
+WebDAV 同步	WebDAV 同步	WebDAV sync
+全词	全字拼寫須相符	Whole word
+上一个匹配	上一筆結果	Previous match
+下一个匹配	下一筆結果	Next match
+关闭	關閉	Close
+替换	取代	Replace
+全部替换	全部取代	Replace all
+跨文件	跨檔案	In files
+只看匹配行	只顯示相符行	Matching lines only
+导出命中行	匯出符合行	Export matches
+命令面板	命令面板	Command palette
+置顶	置於最上層	Always on top
+所有标签	所有分頁	All tabs
+输入 12:8、50% 或 @1024	輸入 12:8、50% 或 @1024	Enter 12:8, 50% or @1024
+跳转	移至	Go to
+确认	確認	Confirm
+重命名或移动笔记	重新命名或移動筆記	Rename or move note
+排序起始列	排序起始欄	Start sorting at column
+固定或取消固定	固定或取消固定	Pin or unpin
+重命名或移动	重新命名或移動	Rename or move
+另存为…	另存新檔…	Save As…
+复制路径	複製路徑	Copy path
+打开所在目录	開啟所在目錄	Show in folder
+关闭其他标签	關閉其他分頁	Close other tabs
+标签操作	分頁操作	Tab actions
+文档语言	文件語言	Document language
+行尾	行尾	Line endings
+字节顺序标记（BOM）	位元組順序記號（BOM）	Byte order mark (BOM)
+按编码重新打开	使用指定編碼重新開啟	Reopen with encoding
+转码保存	轉碼儲存	Save with encoding
+目录默认编码	目錄預設編碼	Default folder encoding
+自动	自動	Auto
+批量转码预览	批次轉碼預覽	Preview batch conversion
+编码与换行	編碼與換行	Encoding and line endings
+返回查找	返回尋找	Back to Find
+停止	停止	Stop
+导出	匯出	Export
+匹配行	相符行	Matching lines
+确认批量替换…	確認批次取代…	Confirm batch replacement…
+跨文件预览	跨檔案預覽	Preview across files
+添加或移除此处书签	新增或移除此處書籤	Toggle bookmark here
+字节 @{n}	位元組 @{n}	Byte @{n}
+第 {} 行	第 {} 行	Line {}
+大纲与书签	大綱與書籤	Outline and bookmarks
+当前文件暂无历史快照	目前檔案尚無歷程快照	No snapshots for this file yet
+恢复	還原	Restore
+清理历史	清理歷程	Clear history
+版本历史	版本歷程	Version history
+重新载入	重新載入	Reload
+另存副本	另存副本	Save a copy
+保留当前	保留目前版本	Keep current
+磁盘变更 · 自动写回已暂停	磁碟變更 · 自動寫回已暫停	Disk changes · Autosave paused
+比较	比較	Compare
+关闭提示	關閉提示	Dismiss
+关闭标签	關閉分頁	Close tab
+笔记侧栏 · Ctrl+B	筆記側邊欄 · Ctrl+B	Notes sidebar · Ctrl+B
+新建 · Ctrl+N	新增 · Ctrl+N	New · Ctrl+N
+所有标签页	所有分頁	All tabs
+全部命令 · Ctrl+Shift+P	全部命令 · Ctrl+Shift+P	All commands · Ctrl+Shift+P
+打开文件 · Ctrl+O	開啟檔案 · Ctrl+O	Open file · Ctrl+O
+保存 · Ctrl+S	儲存 · Ctrl+S	Save · Ctrl+S
+撤销 · Ctrl+Z	復原 · Ctrl+Z	Undo · Ctrl+Z
+重做 · Ctrl+Y	重做 · Ctrl+Y	Redo · Ctrl+Y
+查找替换 · Ctrl+F	尋找取代 · Ctrl+F	Find and replace · Ctrl+F
+自动换行 · Alt+Z	自動換行 · Alt+Z	Word wrap · Alt+Z
+行数较多，按 Alt+Z 可开启自动换行	行數較多，按 Alt+Z 可開啟自動換行	Many lines. Press Alt+Z to enable word wrap.
+大纲和书签	大綱和書籤	Outline and bookmarks
+编辑	編輯	Edit
+分栏	分割檢視	Split
+预览	預覽	Preview
+Markdown 分栏预览 · Ctrl+Shift+V	Markdown 分割檢視預覽 · Ctrl+Shift+V	Markdown split preview · Ctrl+Shift+V
+刷新预览	重新整理預覽	Refresh preview
+历史版本	歷程版本	Previous versions
+设置 · Ctrl+,	設定 · Ctrl+,	Settings · Ctrl+,
+打开笔记目录	開啟筆記目錄	Open notes folder
+我的笔记	我的筆記	My notes
+星标	已加星號	Starred
+回收站	資源回收筒	Recycle Bin
+最近文件	最近的檔案	Recent files
+清空最近列表	清除最近清單	Clear recent files
+今天	今天	Today
+昨天	昨天	Yesterday
+归档或恢复	封存或還原	Archive or restore
+移入回收站	移入資源回收筒	Move to Recycle Bin
+暂无记录	尚無記錄	Nothing here yet
+导入笔记	匯入筆記	Import notes
+导入	匯入	Import
+正在读取文件…	正在讀取檔案…	Reading file…
+正文编辑器	內文編輯器	Text editor
+正在保存	正在儲存	Saving
+大文件 · 只读	大型檔案 · 唯讀	Large file · Read-only
+只读	唯讀	Read-only
+仅草稿已保存	僅草稿已儲存	Only the draft was saved
+未保存	未儲存	Unsaved
+输入后自动保存	輸入後自動儲存	Autosaves as you type
+外部文件	外部檔案	External file
+已保存到本机	已儲存到本機	Saved locally
+仅本机	僅限本機	Local only
+同步暂停	同步暫停	Sync paused
+待同步	待同步	Pending sync
+已选 {} 字	已選 {} 字	{} selected
+{} 字	{} 字	{} characters
+行 {}，列 {}	行 {}，欄 {}	Ln {}, Col {}
+纯文本	純文字	Plain text
+{} 行	{} 行	{} lines
+索引 {:.0}%	索引 {:.0}%	Indexing {:.0}%
+开头	開頭	Start
+上一页	上一頁	Previous page
+下一页	下一頁	Next page
+末尾	末尾	End
+跟随末尾	跟隨末尾	Follow tail
+筛选	篩選	Filter
+摘录	摘錄	Clip
+文档只读	文件為唯讀	This document is read-only
+正在保存，完成后请重新粘贴	正在儲存，完成後請重新貼上	Saving. Paste again once the save finishes.
+打开文件…	開啟檔案…	Open file…
+保存	儲存	Save
+保存全部	全部儲存	Save all
+关闭标签页	關閉分頁	Close tab
+恢复关闭的标签	重新開啟已關閉的分頁	Reopen closed tab
+切换到下一标签	切換至下一個分頁	Next tab
+切换到上一标签	切換至上一個分頁	Previous tab
+固定 / 取消固定标签	固定 / 取消固定分頁	Toggle pinned tab
+关闭全部未固定标签	關閉全部未固定分頁	Close all unpinned tabs
+向左移动标签	向左移動分頁	Move tab left
+向右移动标签	向右移動分頁	Move tab right
+快速查找笔记	快速尋找筆記	Quick note search
+显示 / 隐藏侧栏	顯示 / 隱藏側邊欄	Toggle sidebar
+在文件夹中显示	在資料夾中顯示	Show in folder
+复制文件路径	複製檔案路徑	Copy file path
+打开默认笔记目录	開啟預設筆記資料夾	Open default notes folder
+导入文件为笔记	匯入檔案為筆記	Import files as notes
+摘录或复制到笔记	摘錄或複製到筆記	Clip or copy to a note
+转为 Markdown 笔记	轉為 Markdown 筆記	Convert to Markdown note
+与磁盘文件比较	與磁碟檔案比較	Compare with file on disk
+放弃修改	捨棄變更	Discard changes
+打印与预览	列印與預覽	Print and preview
+导出 HTML	匯出 HTML	Export HTML
+导出 PDF	匯出 PDF	Export PDF
+查找	尋找	Find
+查找下一处	尋找下一處	Find next
+查找上一处	尋找上一處	Find previous
+跨文件查找和替换	跨檔案尋找和取代	Find and replace in files
+跳转到行列或字节	移至到行欄或位元組	Go to line, column or byte
+添加或移除书签	新增或移除書籤	Toggle bookmark
+下一书签	下一書籤	Next bookmark
+上一书签	上一書籤	Previous bookmark
+文档大纲和书签	文件大綱和書籤	Document outline and bookmarks
+选择语言	選擇語言	Select language
+编码和换行符	編碼和換行字元	Encoding and line endings
+切换 Markdown 预览	切換 Markdown 預覽	Toggle Markdown preview
+只看预览	只看預覽	Preview only
+编辑源文	編輯源文	Edit source
+AI 处理选区	AI 處理選取範圍	Ask AI about selection
+AI 处理全文	AI 處理全文	Ask AI about document
+自动换行	自動換行	Word wrap
+显示行号	顯示行號	Show line numbers
+设为只读 / 恢复编辑	設為唯讀 / 還原編輯	Toggle read-only mode
+自动保存外部文件	自動儲存外部檔案	Autosave external file
+专注模式	專注模式	Focus mode
+窗口置顶	視窗置於最上層	Keep window on top
+文内单词补全	文件內自動完成單字	Complete word from document
+复制选区	複製選取範圍	Copy selection
+放大	放大	Zoom in
+缩小	縮小	Zoom out
+重置字号	重設字級	Reset font size
+撤销	復原	Undo
+重做	重做	Redo
+移动行到上方	上移一行	Move line up
+移动行到下方	下移一行	Move line down
+复制行	複製行	Duplicate line
+删除行	刪除行	Delete line
+注释 / 取消注释	註解 / 取消註解	Toggle comment
+增加缩进	增加縮排	Indent
+减少缩进	減少縮排	Outdent
+排序 · 升序	排序 · 升序	Sort ascending
+排序 · 降序	排序 · 降序	Sort descending
+自然排序	自然排序	Natural sort
+数字排序	數字排序	Numeric sort
+按列排序	依欄排序	Sort by column
+去重	移除重複項目	Remove duplicates
+清理行尾空白	清理行尾空白	Trim trailing whitespace
+大写	大寫	Uppercase
+小写	小寫	Lowercase
+拼接行	合併行	Join lines
+按空白拆分	依空白分割	Split on whitespace
+插入行号	插入行號	Insert line numbers
+按空格对齐列	按空白對齊欄	Align columns with spaces
+空格转 Tab	空白轉 Tab	Spaces to tabs
+Tab 转空格	Tab 轉空白	Tabs to spaces
+URL 编码	URL 編碼	URL encode
+URL 解码	URL 解碼	URL decode
+Base64 编码	Base64 編碼	Base64 encode
+Base64 解码	Base64 解碼	Base64 decode
+格式化 JSON	格式化 JSON	Format JSON
+压缩 JSON	壓縮 JSON	Minify JSON
+插入时间和日期	插入時間和日期	Insert date and time
+Markdown 标题	Markdown 標題	Markdown heading
+Markdown 加粗	Markdown 加粗	Markdown bold
+Markdown 斜体	Markdown 斜體	Markdown italic
+Markdown 链接	Markdown 連結	Markdown link
+Markdown 删除线	Markdown 刪除線	Markdown strikethrough
+Markdown 引用	Markdown 引用	Markdown quote
+Markdown 任务列表	Markdown 任務清單	Markdown task list
+WebDAV 同步设置	WebDAV 同步設定	WebDAV sync settings
+AI 模型设置	AI 模型設定	AI model settings
+键盘快捷键	鍵盤快速鍵	Keyboard shortcuts
+退出 FlashNote	結束 FlashNote	Quit FlashNote
+当前文件为只读	目前檔案為唯讀	The current file is read-only.
+选区已发生变化	選取範圍已發生變化	Selection has changed.
+尚未保存到磁盘	尚未儲存到磁碟	Not saved to disk yet.
+空白笔记没有路径	空白筆記沒有路徑	Blank notes have no path.
+请先记录内容并保存	請先記錄內容並儲存	Enter and save some text first.
+请先将外部文件复制到笔记库	請先將外部檔案複製至筆記庫	Copy this external file to the notes library first.
+大文件阅读模式已关闭实时预览	大型檔案閱讀模式已關閉即時預覽	Live preview is off in large file mode.
+文档为只读	文件為唯讀	Document is read-only.
+未找到可补全的单词	找不到可自動完成的單字	No word completions found.
+清空当前文件的本机历史版本？	清除目前檔案的本機歷程版本？	Clear local version history for this file?
+文件尚未保存	檔案尚未儲存	File has not been saved yet.
+请点击要修改的命令	請按一下要修改的命令	Select a command to change.
+快捷键请包含 Ctrl、Alt 或功能键，并避开输入法切换键	快速鍵請包含 Ctrl、Alt 或功能鍵，並避開輸入法切換鍵	Include Ctrl, Alt or a function key. Avoid input method switching keys.
+该快捷键已被使用	該快速鍵已被使用	This shortcut is already in use.
+快捷键已更新	快速鍵已更新	Shortcut updated.
+请先摘录大文件片段	請先摘錄大型檔案片段	Clip part of the large file first.
+请勿覆盖源文件	請勿覆蓋來源檔案	Choose a destination other than the source file.
+导出完成	匯出完成	Export complete.
+已打开打印预览	已開啟列印預覽	Print preview opened.
+断开当前服务并清除本机保存的凭据？	中斷目前服務並清除本機儲存的認證？	Disconnect this service and remove saved credentials from this device?
+请先完成预览	請先完成預覽	Preview first.
+确认启用 WebDAV 双向同步？本机和远端会互相更新，服务端可读取已上传内容。	確認啟用 WebDAV 雙向同步？本機和遠端會互相更新，伺服器可讀取已上傳內容。	Enable two-way WebDAV sync? Changes will flow both ways. The server can read uploaded content.
+已核对删除清单，确认传播本次批量删除？	已核對刪除清單，確認傳播本次批次刪除？	Have you reviewed the deletion list? Apply all listed deletions?
+确认按选定方式解决冲突？	確認按選定方式解決衝突？	Resolve this conflict using the selected option?
+本机	本機	Local
+启用后将自动写回此文件，是否允许？	啟用後將自動寫回此檔案，是否允許？	Enabling autosave will write changes back to this file. Allow it?
+未知设置	未知設定	Unknown setting
+地址内请勿嵌入凭据或查询参数	位址內請勿嵌入認證或查詢參數	Do not include credentials or query parameters in the address.
+非本机服务须使用 HTTPS	非本機服務須使用 HTTPS	Remote endpoints require HTTPS.
+搜索笔记和正文	搜尋筆記和內文	Search notes and contents
+输入操作名称或快捷键	輸入操作名稱或快速鍵	Enter a command or shortcut
+查找文字或正则表达式	尋找文字或規則運算式	Find text or a regular expression
+替换为	取代為	Replace with
+输入内容	輸入內容	Enter text
+行:列、百分比或 @字节	行:欄、百分比或 @位元組	Line:column, percentage or @byte
+输入指令，或选择上方操作	輸入指令，或選擇上方操作	Enter an instruction or choose an action above
+日期目录，留空可关闭	日期目錄，留空可關閉	Date folder (leave blank to disable)
+自动保存间隔（毫秒）	自動儲存間隔（毫秒）	Autosave interval (ms)
+缩进	縮排	Indent
+全局快捷键	全域快速鍵	Global shortcut
+OpenAI 兼容地址或本机 Ollama	OpenAI 相容位址或本機 Ollama	OpenAI-compatible endpoint or local Ollama
+模型名称	模型名稱	Model name
+留空沿用已保存密钥	留空沿用已儲存金鑰	Leave blank to reuse the saved key
+密码或应用专用密码	密碼或應用程式專用密碼	Password or app-specific password
+远端目录	遠端目錄	Remote directory
+设备名	裝置名	Device name
+忽略路径，以分号分隔	忽略路徑，以分號分隔	Excluded paths separated by semicolons
+例 ctrl-shift-n	例 ctrl-shift-n	e.g. ctrl-shift-n
+命令名称	命令名稱	Command name
+请选择笔记文件夹的绝对路径	請選擇筆記資料夾的絕對路徑	Select an absolute path for your notes folder.
+文件名规则不能为空	檔名規則不能為空	A filename pattern is required.
+无效字号	無效字級	Invalid font size.
+有同步或保存正在进行	有同步或儲存正在進行	A sync or save is in progress.
+更改默认文件夹只影响新笔记。WebDAV 会停用，重新预览并确认后才会继续。是否更改？	更改預設資料夾只影響新筆記。WebDAV 會停用，重新預覽並確認後才會繼續。是否更改？	The new default folder will apply to new notes only. WebDAV will stop until you preview and confirm again. Change folder?
+设置已更新	設定已更新	Settings updated.
+请填写模型名称	請填寫模型名稱	Enter a model name.
+AI 已启用，仅在确认发送时调用	AI 已啟用，僅在確認傳送時呼叫	AI enabled. Requests are sent only after confirmation.
+请等待当前操作结束	請等待目前操作結束	Wait for the current operation to finish.
+请指定 FlashNote 独占的远端目录	請指定 FlashNote 獨占的遠端目錄	Choose a dedicated remote folder for FlashNote.
+已断开连接，已保留文件	已斷開連線，已保留檔案	Disconnected. Your files are intact.
+正在测试 WebDAV 读写和并发保护…	正在測試 WebDAV 讀寫和並行保護…	Testing WebDAV read, write and concurrency protection…
+WebDAV 连接测试通过	WebDAV 連線測試通過	WebDAV connection test passed.
+正在同步	正在同步	Syncing
+请先预览并启用 WebDAV	請先預覽並啟用 WebDAV	Preview and enable WebDAV first.
+准备预览	準備預覽	Preparing preview
+已取消	已取消	Cancelled
+同步失败	同步失敗	Sync failed
+已生成预览	已產生預覽	Preview ready
+部分失败	部分失敗	Some operations failed
+同步冲突	同步衝突	Sync conflict
+{} 项待同步	{} 項待同步	{} pending sync
+等待同步	等待同步	Waiting to sync
+已同步	已同步	Synced
+远端内容已变更，请先比较或另存副本	遠端內容已變更，請先比較或另存副本	Remote content has changed. Compare or save a copy first.
+请设置模型和服务地址	請設定模型和服務網址	Set the model and service URL.
+请先停止正在进行的生成	請先停止正在進行的產生	Stop the current generation first.
+大文件请先选择一段内容	大型檔案請先選擇一段內容	Select part of the large file first.
+请缩小要发送的文本范围	請縮小要傳送的文字範圍	Select a smaller amount of text.
+AI 未启用	AI 未啟用	AI is disabled.
+请填写指令	請填寫指令	Enter an instruction.
+要将下列指令与{}发送给 {url} 的 {model} 吗？\n\n{prompt}\n\n{}	要將下欄指令與{}傳送給 {url} 的 {model} 嗎？\n\n{prompt}\n\n{}	Send the following instruction and {} to {url} using {model}?\n\n{prompt}\n\n{}
+生成已停止	產生已停止	Generation stopped.
+请等待生成内容	請等待產生內容	Wait for the response.
+原文已发生变化，请重新选择后生成，或复制到新笔记	原文已發生變化，請重新選擇後產生，或複製到新筆記	The source changed. Select it again to regenerate or copy the result to a new note.
+文件只读，请复制到新笔记	檔案唯讀，請複製到新筆記	This file is read-only. Copy to a new note instead.
+AI 修改前	AI 修改前	Before AI changes
+设置文件格式异常，已保留原文件	設定檔案格式異常，已保留原始檔案	Invalid settings file. Original file preserved.
+原文件已变化，写回已暂停	原始檔案已變化，寫回已暫停	The file changed. Saving to disk is paused.
+磁盘内容已变化。请比较差异、另存副本或重新载入	磁碟內容已變化。請比較差異、另存副本或重新載入	The file on disk changed. Compare, save a copy, or reload.
+文档较大，已暂停实时预览。点击刷新以更新	文件較大，已暫停即時預覽。按一下重新整理以更新	Live preview is paused for this large document. Click Refresh to update it.
+会话写入异常	工作階段寫入異常	Could not save the session.
+原文件已变更，请先比较差异或另存副本	原始檔案已變更，請先比較差異或另存副本	The original changed. Compare or save a copy first.
+无法保存本机草稿	無法儲存本機草稿	Could not save a local draft.
+原件不可访问，请另存为副本	原始檔不可存取，請另存副本	Cannot access the original. Save a copy instead.
+文件已保存，但旧草稿未清理 · {e:#}	檔案已儲存，但舊草稿未清理 · {e:#}	File saved. Could not remove the previous draft · {e:#}
+空白内容已保留为本机草稿	空白內容已保留為本機草稿	Whitespace kept in a local draft.
+其他程序	其他程式	Another application
+已变化	已變化	Changed
+无法读取原文件	無法讀取原始檔案	Cannot read the original file.
+请先完成输入法组词	請先完成輸入法組字	Finish composing text with the input method first.
+正在载入文件，请稍后关闭	正在載入檔案，請稍後關閉	The file is loading. Close it once loading finishes.
+FlashNote · 未保存的修改	FlashNote · 未儲存的變更	FlashNote · Unsaved changes
+如何处理“{}”中的修改？\n保留的本机草稿将在下次打开时恢复。	如何處理「{}」中的修改？\n保留的本機草稿將在下次開啟時還原。	What should happen to changes in “{}”?\nLocal drafts will be restored the next time you open the file.
+保留本机草稿	保留本機草稿	Keep local draft
+保存原件	儲存原始檔	Save original
+放弃修改…	捨棄變更…	Discard changes…
+放弃此标签的修改并清除本机草稿？此操作无法撤销。	放棄此分頁的修改並清除本機草稿？此操作無法復原。	Discard changes in this tab and delete its local draft? This cannot be undone.
+原件为只读，请另存为副本或保留草稿	原始檔為唯讀，請另存副本或保留草稿	The original is read-only. Save a copy or keep a draft.
+请等待载入、保存或输入法组词结束	請等待載入、儲存或輸入法組字結束	Wait until loading, saving, or text composition finishes.
+放弃当前标签所有未保存的修改和草稿？此操作无法撤销。	放棄目前分頁所有未儲存的變更和草稿？此操作無法復原。	Discard all unsaved changes and drafts in this tab? This cannot be undone.
+操作未完成，保留编辑内容 · {e:#}	操作未完成，保留編輯內容 · {e:#}	Operation failed. Your edits are intact · {e:#}
+内容已有新变化，已取消关闭	內容已有新變化，已取消關閉	New edits detected. The tab remains open.
+有未能保存的修改，请重试或另存为副本	有未能儲存的修改，請再試一次或另存副本	Some changes could not be saved. Retry or save a copy.
+会话未保存 · {e:#}	工作階段未儲存 · {e:#}	Session not saved · {e:#}
+恢复索引暂不可用 · {e:#}	還原索引暫不可用 · {e:#}	Recovery index unavailable · {e:#}
+找到 {} 份本机草稿，点开标签即可恢复	找到 {} 份本機草稿，點開分頁即可還原	Found {} local drafts. Open their tabs to restore them.
+内容尚未保存，请先保存或另存副本	內容尚未儲存，請先儲存或另存副本	Unsaved changes. Save or make a copy first.
+在这里开始记录…	在這裡開始記錄…	Start writing…
+找不到草稿，将保留原始恢复记录	找不到草稿，將保留原始還原記錄	Draft not found. Recovery entry retained.
+草稿恢复失败 · {e:#}	草稿還原失敗 · {e:#}	Draft recovery failed · {e:#}
+无法读取草稿，已保留恢复区文件 · {e:#}	無法讀取草稿，已保留復原區檔案 · {e:#}	Cannot read draft. Recovery files retained · {e:#}
+草稿已恢复，请比较原件后保存	草稿已還原，請比較原始檔後儲存	Draft restored. Compare with the original before saving.
+已恢复本机草稿	已還原本機草稿	Local draft restored.
+已恢复本机草稿，原件未改动	已還原本機草稿，原始檔未改動	Local draft restored. Original file unchanged.
+原件无法读取，请先另存为副本	原始檔無法讀取，請先另存副本	Cannot read the original. Save a copy first.
+重新载入前	重新載入前	Before reload
+{}\n文件不存在，是否在这个位置创建文件？	{}\n檔案不存在，是否在這個位置建立檔案？	{}\nFile not found. Create it here?
+文件不存在	檔案不存在	File not found.
+创建失败 · {e:#}	建立失敗 · {e:#}	Creation failed · {e:#}
+找不到文件，已保留标签入口	找不到檔案，已保留分頁入口	File not found. The tab remains available.
+此文件可能包含二进制数据，仍要以只读方式查看吗？	此檔案可能包含二進制資料，仍要以唯讀方式查看嗎？	This may be a binary file. Open it read-only?
+无法打开 {} · {err:#}	無法開啟 {} · {err:#}	Cannot open {} · {err:#}
+两份内容完全相同。	兩份內容完全相同。	The two versions are identical.
+文档较大，显示第 {} 个字符附近的首处差异\n\n− {before_label}\n{}\n\n+ {after_label}\n{}	文件較大，顯示第 {} 個字元附近的首處差異\n\n? {before_label}\n{}\n\n+ {after_label}\n{}	Large document. Showing the first difference near character {}.\n\n− {before_label}\n{}\n\n+ {after_label}\n{}
+为避免覆盖原件，大文件副本请另选新文件名	為避免覆蓋原始檔，大型檔案副本請另選新檔名	Choose a new filename for the large file copy to avoid overwriting the original.
+目标目录无效	目的地目錄無效	Invalid destination folder.
+复制期间原件已变化，请重试	複製期間原始檔已變化，請再試一次	The original changed while copying. Try again.
+请等待同步完成	請等待同步完成	Wait for sync to finish.
+笔记已还原	筆記已還原	Note restored.
+原文件未使用混合行尾	原始檔案未使用混合行尾	The original does not use mixed line endings.
+当前编码不支持 BOM	目前編碼不支援 BOM	This encoding does not support a BOM.
+保存文件后才能查看版本历史	儲存檔案後才能查看版本歷程	Save the file first to see version history.
+此文档还没有历史版本	此文件尚無歷程版本	No version history for this document yet.
+选择默认编码适用的文件夹	選擇預設編碼適用的資料夾	Choose a folder to set its default encoding
+自动检测	自動偵測	Detect automatically
+{} 的默认编码为 {label}，重新打开时生效	{} 的預設編碼為 {label}，重新開啟時生效	Default encoding for {} is now {label}. Reopen to apply.
+未识别的文件操作	未識別的檔案操作	Unknown file operation.
+未命名.{}	未命名.{}	Untitled.{}
+另存为	另存新檔	Save As
+此文件已在标签中打开，请选择不同文件名	此檔案已在分頁中開啟，請選擇不同檔名	This file is already open. Choose a different name.
+缺少源文件路径	缺少來源檔案路徑	Missing source file path.
+已导出 {}	已匯出 {}	Exported {}
+正在导出大文件或选区…	正在匯出大型檔案或選取範圍…	Exporting the large file or selection…
+已另存为 {}	已另存新檔 {}	Saved as {}
+另存失败，原内容已保留 · {e:#}	另存失敗，原內容已保留 · {e:#}	Save As failed. Original content retained · {e:#}
+WebDAV 目标为 {} / {}。	WebDAV 目標為 {} / {}。	WebDAV destination is {} / {}.
+当前为本机保存。	目前為本機儲存。	Currently saved locally.
+将加入笔记目录 {}。启用 WebDAV 时未排除的笔记会上传。{target}	將加入筆記目錄 {}。啟用 WebDAV 時未排除的筆記會上傳。{target}	The new note will be saved in {}. WebDAV uploads notes unless excluded. {target}
+请等待文件加载	請等待檔案載入	Wait for the file to load.
+请先选择需要摘录的日志内容	請先選擇需要摘錄的記錄檔內容	Select the log excerpt to copy.
+请先输入或选中文本	請先輸入或選取文字	Enter or select some text first.
+将{scope}复制为新笔记吗？\n{}\n不附带原始绝对路径。\n\n{}	將{scope}複製為新筆記嗎？\n{}\n不包含原始絕對路徑。\n\n{}	Copy {scope} to a new note?\n{}\nThe original absolute path will be omitted.\n\n{}
+已摘录为新笔记	已摘錄為新筆記	Clipped to a new note.
+请等待 WebDAV 完成当前操作	請等待 WebDAV 完成目前操作	Wait for the WebDAV operation to finish.
+导入文本笔记	匯入文字筆記	Import text notes
+{}（大文件或二进制）	{}（大型檔案或二進制）	{} (large or binary file)
+没有可导入的文本 · {}	沒有可匯入的文字 · {}	No text files to import · {}
+目录已变化，请重新选择	目錄已變化，請重新選擇	The folder changed. Select the files again.
+导入 {} 个文件，跳过 {} 个不可用文件？\n已在笔记目录内的文件将直接登记，外部文件只复制正文，保留原文件。\n{scope}\n\n{list}	匯入 {} 個檔案，跳過 {} 個不可用檔案？\n已在筆記目錄內的檔案將直接登記，外部檔案只複製內文，保留原始檔案。\n{scope}\n\n{list}	Import {} files and skip {} unavailable files?\nFiles inside the notes folder will be registered directly. External files will be copied and their originals left intact.\n{scope}\n\n{list}
+文件包含二进制内容	檔案包含二進制內容	File contains binary data.
+笔记	筆記	Note
+缺少新笔记标识	缺少新筆記識別碼	Missing new note ID.
+请等待文件操作或同步完成	請等待檔案操作或同步完成	Wait for file operations or sync to finish.
+请先保存当前文档	請先儲存目前文件	Save the current document first.
+原文件已有变化，请先处理冲突	原始檔案已有變化，請先處理衝突	The original changed. Resolve the conflict first.
+请输入文件名	請輸入檔名	Enter a filename.
+同名文件已打开	同名檔案已開啟	A file with this name is already open.
+跨目录移动可能改变相对图片和链接的位置。请确认已检查引用，继续移动吗？	跨目錄移動可能改變相對圖片和連結的位置。請確認已檢查引用，繼續移動嗎？	Moving to another folder can affect relative image paths and links. Have you checked the references and want to continue?
+已重命名为 {}	已重新命名為 {}	Renamed to {}
+重命名失败 · {e:#}	重新命名失敗 · {e:#}	Rename failed · {e:#}
+未找到笔记	找不到筆記	Note not found.
+笔记含未保存修改，请先保存	筆記含未儲存修改，請先儲存	Save your changes before deleting this note.
+删除会同步到 WebDAV。	刪除會同步到 WebDAV。	Deletion will sync to WebDAV.
+将“{}”移入回收站？{msg}\n可在 30 天内恢复。\n{}	將「{}」移入資源回收筒？{msg}\n可在 30 天內還原。\n{}	Move “{}” to the Recycle Bin? {msg}\nYou can restore it for 30 days.\n{}
+原文件已移入回收站，请另存新修改	原始檔案已移入資源回收筒，請另存新修改	The original is in the Recycle Bin. Save new changes separately.
+笔记已移入回收站，保留当前修改	筆記已移入資源回收筒，保留目前版本修改	Note moved to the Recycle Bin. Current edits retained.
+已移入回收站，30 天内可恢复	已移入資源回收筒，30 天內可還原	Moved to the Recycle Bin. Restorable for 30 days.
+请先打开或保存文件	請先開啟或儲存檔案	Open or save a file first.
+请等待文件操作或组词完成	請等待檔案操作或組字完成	Wait for file operations or text composition to finish.
+重新载入会舍弃编辑区的修改。是否保留一份本机快照并重新载入？	重新載入會舍棄編輯區的修改。是否保留一份本機快照並重新載入？	Reloading replaces your edits. Keep a local snapshot and reload?
+原文件不可用，请先另存当前内容	原始檔案不可用，請先另存目前內容	The original is unavailable. Save your current text elsewhere.
+只读或输入法组词中，无法更改格式	唯讀或輸入法組字中，無法更改格式	Cannot change format while read-only or composing text.
+{fmt} · 保存时应用	{fmt} · 儲存時套用	{fmt} · Applies on save
+请选择当前文档的历史版本	請選擇目前文件的歷程版本	Choose a version of the current document.
+请在普通文档中查看版本	請在普通文件中查看版本	Version history is available in the standard editor.
+缺少原文件	缺少原始檔案	Original file missing.
+请等待保存完成或解除只读	請等待儲存完成或解除唯讀	Wait for the save to finish or turn off read-only mode.
+将此历史版本应用到当前文档？应用前会创建快照，可撤销。	將此歷程版本套用到目前文件？應用程式前會建立快照，可復原。	Apply this version to the current document? A snapshot will be created. You can undo this change.
+此版本不属于当前文档	此版本不屬於目前文件	This version belongs to a different document.
+还原版本前	還原版本前	Before restoring a version
+当前编辑	目前編輯內容	Current edits
+文档已变化，请重新选择版本	文件已變化，請重新選擇版本	The document changed. Choose a version again.
+已应用历史版本，可撤销	已套用歷程版本，可復原	Version applied. You can undo this change.
+请等待保存结束或解除只读	請等待儲存結束或解除唯讀	Wait for the save to finish or turn off read-only mode.
+缺少原件路径	缺少原始檔路徑	Original path missing.
+请先检查当前差异，再选择保留编辑区内容	請先檢查目前差異，再選擇保留編輯區內容	Review current differences before choosing to keep your edits.
+将当前编辑内容写入 {}？覆盖前会保留一份原件快照。	將目前編輯內容內容寫入 {}？覆蓋前會保留一份原始檔快照。	Write your edits to {}? A snapshot of the original will be saved first.
+原件为只读，请另存副本	原始檔為唯讀，請另存副本	The original is read-only. Save a copy.
+比较后磁盘文件再次变化，请重新比较	比較後磁碟檔案再次變化，請重新比較	The file changed again after comparison. Compare again.
+覆盖外部修改前	覆蓋外部修改前	Before overwriting external changes
+原件或编辑区已变化，写回已暂停	原始檔或編輯區已變化，寫回已暫停	The original or editor changed. Saving to disk is paused.
+保留编辑稿，未覆盖原件 · {e:#}	保留編輯稿，未覆蓋原始檔 · {e:#}	Original unchanged. Edits retained · {e:#}
+编辑区已变化，未覆盖原件，请重新比较	編輯區已變化，未覆蓋原始檔，請重新比較	The editor changed. Original file intact. Compare again.
+此文档尚未保存到磁盘	此文件尚未儲存到磁碟	This document has not been saved yet.
+大文件阅读模式请重新载入	大型檔案閱讀模式請重新載入	Reload in large file mode.
+无法读取当前磁盘版本，请另存为副本	無法讀取目前磁碟版本，請另存副本	Cannot read the current file on disk. Save a copy.
+磁盘原件	磁碟原始檔	On disk
+编辑区	編輯區	Editor
+同步中，请等待完成	同步中，請等待完成	Wait for sync to finish.
+选择迁移目标文件夹	選擇遷移目的檔案夾	Choose the new notes folder
+正在检查迁移目标、同名文件和图片链接…	正在檢查遷移目標、同名檔案和圖片連結…	Checking the destination, filename conflicts, and linked images…
+同步或目录有变化，请重新预览	同步或目錄有變化，請重新預覽	The sync status or folder changed. Preview again.
+迁移预检	遷移預檢	Migration check
+请先保存所有修改并等待加载结束，再执行迁移	請先儲存所有修改並等待載入結束，再執行遷移	Save all edits and wait for loading to finish before moving notes.
+将 {amount} 份笔记移动至 {}，同时复制 {assets} 张引用图片？其余文件不变。WebDAV 会停用，重新预览确认后才继续。\n\n{details}	將 {amount} 份筆記移動至 {}，同時複製 {assets} 張引用圖片？其余檔案不變。WebDAV 會停用，重新預覽確認後才繼續。\n\n{details}	Move {amount} notes to {} and copy {assets} linked images? Other files will stay put. WebDAV will stop until you preview and confirm again.\n\n{details}
+正在迁移笔记和本地图片…	正在遷移筆記和本機圖片…	Moving notes and local images…
+已迁移 {amount} 份笔记，WebDAV 已暂停，请重新预览并启用	已遷移 {amount} 份筆記，WebDAV 已暫停，請重新預覽並啟用	Moved {amount} notes. WebDAV is paused. Preview and enable it again.
+迁移未完成 · {e:#}	遷移未完成 · {e:#}	Migration incomplete · {e:#}
+{action}完成 {done} 项	{action}完成 {done} 項	{action} completed for {done} items
+{msg}，另有 {} 项未完成	{msg}，另有 {} 項未完成	{msg}. {} more items could not be processed.
+磁盘已批量修改，请比较差异或另存	磁碟已批次修改，請比較差異或另存	Files changed in a batch operation. Compare or save a copy.
+选择需要转码的文本文件	選擇需要轉碼的文字檔案	Choose text files to convert
+正在检查编码与目标字符集…	正在檢查編碼與目標字元集…	Checking the source and target encodings…
+转码预检	轉碼預檢	Conversion check
+转码以下 {} 个文件？不支持的 {} 项将跳过。写入前将保留原件快照。\n\n{details}	轉碼以下 {} 個檔案？不支援的 {} 項將跳過。寫入前將保留原始檔快照。\n\n{details}	Convert these {} files and skip {} unsupported items? Originals will be backed up before writing.\n\n{details}
+{} · 有未保存修改、正在使用或只读	{} · 有未儲存修改、正在使用或唯讀	{} · Unsaved changes, busy, or read-only
+转码	轉碼	Convert
+请先预览替换结果	請先預覽取代結果	Preview replacement results first.
+本次查找不会改变文件	本次尋找不會改變檔案	This search would not change any files.
+将按预览修改 {count} 个文件？\n查找：{find}\n替换：{repl}\n\n每个文件写入前均保留快照，跳过预览后已变化或正编辑的文件。	將按預覽修改 {count} 個檔案？\n尋找：{find}\n取代：{repl}\n\n每個檔案寫入前均保留快照，跳過預覽後已變化或正編輯的檔案。	Apply the preview to {count} files?\nFind: {find}\nReplace: {repl}\n\nA snapshot will be saved before writing each file. Files that changed since the preview or are being edited will be skipped.
+正在执行已确认的跨文件替换…	正在執行已確認的跨檔案取代…	Applying confirmed replacements across files…
+已取消，其余文件未改动。	已取消，其余檔案未改動。	Cancelled. Remaining files unchanged.
+填写查找与替换内容后，再选择跨文件查找	填寫尋找與取代內容後，再選擇跨檔案尋找	Enter search and replacement text before searching across files.
+查找与替换 · 选择文件夹	尋找與取代 · 選擇資料夾	Find and replace · Choose a folder
+正在搜索 {}…	正在搜尋 {}…	Searching {}…
+命中 {n} 个文件 · 仅预览，尚未写入	符合 {n} 個檔案 · 僅預覽，尚未寫入	Matches in {n} files · Preview only, no changes written
+请输入字节位置，例如 @4096	請輸入位元組位置，例如 @4096	Enter a byte offset, e.g. @4096.
+请输入百分比，例如 25%	請輸入百分比，例如 25%	Enter a percentage, e.g. 25%.
+百分比范围为 0 到 100	百分比範圍為 0 到 100	Percentage must be between 0 and 100.
+请输入行号，例如 12:3	請輸入行號，例如 12:3	Enter a line number, e.g. 12:3.
+请输入列号	請輸入欄號	Enter a column number.
+行号和列号从 1 开始	行號和欄號從 1 開始	Line and column numbers start at 1.
+位置超出文件范围	位置超出檔案範圍	Position outside the file.
+文件已改变，请重新载入	檔案已改變，請重新載入	File changed. Reload it.
+磁盘内容与编辑器不同，请重新载入	磁碟內容與編輯器不同，請重新載入	Disk contents differ from the editor. Reload the file.
+无法换算该位置，请检查文件编码	無法換算該位置，請檢查檔案編碼	Cannot convert position. Check file encoding.
+已取消搜索	已取消搜尋	Search cancelled.
+替换结果超出可编辑大小	取代結果超出可編輯大小	Replacement exceeds the editing size limit.
+导出目标已存在，请使用新文件名	匯出目標已存在，請使用新檔名	The export destination already exists. Choose a new name.
+请选择导出位置	請選擇匯出位置	Choose an export location.
+选区已变化，请重新选择	選取範圍已變化，請重新選擇	The selection changed. Select text again.
+搜索匹配切断了 UTF-8 字符	搜尋相符切斷了 UTF-8 字元	Search split a UTF-8 character.
+已导出 {count} 行	已匯出 {count} 行	Exported {count} lines.
+已找到 {count} 个匹配行	已找到 {count} 個相符行	Found {count} matching lines.
+，仅显示前 10,000 行，可导出全部	，僅顯示前 10,000 行，可匯出全部	. Only the first 10,000 lines are shown. Export to see all.
+ · 存在分片超长行，跨片正则可能不完整	 · 存在分片超長行，跨片規則運算式可能不完整	 · Some long lines were split. Regex matches may be incomplete across chunks.
+跨页匹配超出单页处理范围，请用匹配行筛选	跨頁相符超出單頁處理範圍，請用相符行篩選	A match spans pages. Use the matching lines filter.
+当前分片内未命中正则，超长行可能跨片，请用匹配行筛选	目前分片內未符合規則運算式，超長行可能跨片，請用相符行篩選	No regex match in this chunk. Long lines may span chunks. Try the matching lines filter.
+未找到匹配项	找不到相符項	No matches found.
+请输入查找内容	請輸入尋找內容	Enter search text.
+当前文档只读，可导出匹配行	目前文件為唯讀，可匯出相符行	This document is read-only. You can export matching lines.
+大文件不支持 PCRE2，请改用普通正则	大型檔案不支援 PCRE2，請改用普通規則運算式	PCRE2 is unavailable for large files. Use standard regex.
+大文件请逐行搜索	大型檔案請逐行搜尋	Search large files one line at a time.
+大文件查找文本上限为 16 KiB	大型檔案尋找文字上限為 16 KiB	Search text is limited to 16 KiB for large files.
+文件已变化，请先重新载入	檔案已變化，請先重新載入	The file changed. Reload it first.
+请先选中搜索范围	請先選取搜尋範圍	Select the search range first.
+正在导出匹配行…	正在匯出相符行…	Exporting matching lines…
+正在搜索…	正在搜尋…	Searching…
+文件路径不可用	檔案路徑不可用	File path unavailable.
+已找到 {} 个匹配行 · 继续搜索…	已找到 {} 個相符行 · 繼續搜尋…	{} matching lines · Searching…
+本页第 {} / {} 处	本頁第 {} / {} 處	Match {} of {} on this page
+全部替换前	全部取代前	Before Replace All
+已替换 {n} 处，可按 Ctrl+Z 撤销	已取代 {n} 處，可按 Ctrl+Z 復原	Replaced {n} matches. Press Ctrl+Z to undo.
+ · 高亮前 20,000 处	 · 醒目提示前 20,000 處	 · First 20,000 matches highlighted
+第 {} / {} 处{clipped}	第 {} / {} 處{clipped}	Match {} of {}{clipped}
+{} – {} / {} 字节	{} – {} / {} 位元組	{} – {} / {} bytes
+页面读取失败 · {e:#}	頁面讀取失敗 · {e:#}	Could not read page · {e:#}
+日志已截断，已停止跟随。请重新载入文件	記錄檔已截斷，已停止跟隨。請重新載入檔案	Log truncated. Tail paused. Reload the file.
+日志已轮转或内容已改写，已停止跟随。请重新载入文件	記錄檔已輪轉或內容已改寫，已停止跟隨。請重新載入檔案	Log rotated or rewritten. Tail paused. Reload the file.
+日志暂时不可用，保留当前页面 · {e}	記錄檔暫時不可用，保留目前版本頁面 · {e}	Log unavailable. Keeping current page · {e}
+文件有新增内容，可跳到末尾查看	檔案有新增內容，可跳到末尾查看	New content available. Jump to the end to view it.
+行号超出文档范围	行號超出文件範圍	Line outside the document.
+尚未添加书签	尚未新增書籤	No bookmarks yet.
+已移除书签	已移除書籤	Bookmark removed.
+已添加书签	已新增書籤	Bookmark added.
+请先打开文档	請先開啟文件	Open a document first.
+搜索已停止	搜尋已停止	Search stopped.
+导出所有匹配行	匯出所有相符行	Export all matching lines
+匹配行.txt	相符行.txt	Matching lines.txt
+搜索结果已过期	搜尋結果已過期	Search results expired.
+搜索结果已过期，请重新查找	搜尋結果已過期，請重新尋找	Search results expired. Search again.
+当前文档未分页	目前文件未分頁	The current document is not paginated.
+已到文件开头	已到檔案開頭	At start of file.
+已到文件末尾	已到檔案末尾	At end of file.
+仅大文件支持跟随末尾	僅大型檔案支援跟隨末尾	Tail mode is for large files only.
+已暂停跟随末尾	已暫停跟隨末尾	Tail paused.
+书签位置已变化	書籤位置已變化	Bookmark position changed.
+操作已取消	操作已取消	Operation cancelled.
+读取 Markdown 附件列表失败，已保留本机版本	讀取 Markdown 附件清單失敗，已保留本機版本	Cannot read the Markdown attachment list. Local version retained.
+同步记录与当前笔记库不匹配	同步記錄與目前筆記庫不相符	Sync records do not match the current notes library.
+同步快照路径无效	同步快照路徑無效	Invalid sync snapshot path.
+WebDAV 更新前	WebDAV 更新前	Before WebDAV update
+恢复笔记目录登记失败	還原筆記目錄登記失敗	Could not restore the notes index.
+创建本机笔记目录失败	建立本機筆記目錄失敗	Could not create local notes folder.
+同步文件已保存，登记笔记失败 · {e:#}	同步檔案已儲存，登記筆記失敗 · {e:#}	File synced. Could not register the note · {e:#}
+请填写完整的 AI 服务地址	請填寫完整的 AI 服務網址	Enter a complete AI endpoint URL.
+AI 服务地址不能含有凭据、查询参数或片段	AI 服務網址不能含有認證、查詢參數或片段	The AI endpoint cannot contain credentials, query parameters, or fragments.
+AI 服务地址没有主机名	AI 服務網址沒有主機名稱	The AI endpoint has no hostname.
+仅允许 HTTPS 或本机 HTTP 服务	僅允許 HTTPS 或本機 HTTP 服務	Only HTTPS or local HTTP endpoints are allowed.
+AI 返回内容超过 2 MiB，已停止接收	AI 返回內容超過 2 MiB，已停止接收	AI response exceeded 2 MiB. Receiving stopped.
+AI 操作已取消	AI 操作已取消	AI operation cancelled.
+AI 返回了无效的 JSON	AI 返回了無效的 JSON	AI returned invalid JSON.
+AI 服务返回错误，请检查模型、权限或配额	AI 服務返回錯誤，請檢查模型、權限或配額	AI service error. Check model, permissions, or quota.
+AI 服务未返回可用结果	AI 服務未返回可用結果	No usable response from the AI service.
+AI 回复达到模型长度限制，结果不完整	AI 回覆達到模型長度限制，結果不完整	Model length limit reached. Response incomplete.
+服务已停止生成此内容	服務已停止產生此內容	The service stopped generating this content.
+模型未正常完成文本生成	模型未正常完成文字產生	The model did not finish generating text.
+AI 数据流中断	AI 資料流中斷	AI stream interrupted.
+AI 数据流超过限制	AI 資料流超過限制	AI stream exceeded its size limit.
+模型没有返回文字	模型沒有返回文字	The model did not return text.
+AI 数据流提前结束，未确认回复完整	AI 資料流提前結束，未確認回覆完整	AI stream ended early. The response may be incomplete.
+初始化 AI 连接失败	初始化 AI 連線失敗	Could not initialize the AI connection.
+AI 服务请求超时	AI 服務要求逾時	AI request timed out.
+无法连接 AI 服务，请检查服务地址、网络与证书	無法連線 AI 服務，請檢查服務網址、網路與憑證	Cannot connect to the AI service. Check the address, network, and certificates.
+为避免将内容发送到其他地址，已阻止 AI 服务重定向	為避免將內容傳送到其他位址，已阻止 AI 服務重新導向	AI redirect blocked to keep content from being sent elsewhere.
+AI 身份验证失败，请检查密钥和模型权限	AI 身分驗證失敗，請檢查金鑰和模型權限	AI authentication failed. Check the key and model permissions.
+找不到 AI 服务或模型，请核对地址和模型名称	找不到 AI 服務或模型，請核對位址和模型名稱	AI service or model not found. Check the endpoint and model name.
+AI 服务限流或配额不足，请稍后重试	AI 服務限流或配額不足，請稍後重試	AI rate limit or quota reached. Try again later.
+AI 服务请求失败 (HTTP {status})	AI 服務要求失敗 (HTTP {status})	AI request failed (HTTP {status})
+请设置有效的 AI 模型名称	請設定有效的 AI 模型名稱	Enter a valid AI model name.
+请输入 AI 指令，最长 16 KiB	請輸入 AI 指令，最長 16 KiB	Enter an AI instruction up to 16 KiB.
+选区超过 512 KiB，请缩小范围	選取範圍超過 512 KiB，請縮小範圍	Selection exceeds 512 KiB. Select less text.
+无效的 API 密钥	無效的 API 金鑰	Invalid API key.
+AI 请求线程异常退出	AI 要求執行緒異常結束	AI request thread stopped unexpectedly.
+无法定位程序目录	無法定位程式目錄	Cannot locate the application folder.
+无法定位用户目录	無法定位使用者目錄	Cannot locate the user folder.
+缺少行列参数	缺少行欄參數	Missing line or column parameter.
+未知参数 {v}。请用 -- 分隔选项和路径	未知參數 {v}。請用 -- 分隔選項和路徑	Unknown argument {v}. Use -- to separate options and paths.
+缺少 LOCALAPPDATA	缺少 LOCALAPPDATA	LOCALAPPDATA is missing.
+包含过多路径	包含過多路徑	Too many paths.
+主进程未接受请求	主處理程序未接受要求	The main process did not accept the request.
+已有 FlashNote 实例正在启动，请稍后重试	已有 FlashNote 實例正在啟動，請稍後重試	FlashNote is starting. Try again shortly.
+全局快捷键示例 Ctrl+Alt+N	全域快速鍵示例 Ctrl+Alt+N	Example global shortcut: Ctrl+Alt+N
+请组合使用修饰键和字母或数字	請組合使用修飾鍵和字母或數字	Use a modifier with a letter or number.
+快捷键已被占用，请更换组合	快速鍵已被佔用，請更換組合	Shortcut already in use. Choose another combination.
+文件已截断	檔案已截斷	File truncated.
+索引已失效，请重新载入	索引已失效，請重新載入	Index expired. Reload the file.
+行号尚未建立或超出文件范围	行號尚未建立或超出檔案範圍	Line not indexed yet or outside the file.
+文件已改变	檔案已改變	File changed.
+大文件仅支持逐行 Rust 正则	大型檔案僅支援逐行 Rust 規則運算式	Large files support line-by-line Rust regex only.
+导出文件已存在，请换一个名称	匯出檔案已存在，請換一個名稱	The export file exists. Choose another name.
+搜索已取消	搜尋已取消	Search cancelled.
+搜索时文件被截断，请重新载入	搜尋時檔案被截斷，請重新載入	The file was truncated during search. Reload it.
+搜索时文件已改变，请重新载入	搜尋時檔案已改變，請重新載入	The file changed during search. Reload it.
+表达式无效，环视或反向引用请启用 PCRE2	表達式無效，環視或反向引用請啟用 PCRE2	Invalid pattern. Enable PCRE2 for lookarounds or backreferences.
+匹配切断了字符	相符切斷了字元	The match split a character.
+匹配切断字符	相符切斷字元	The match split a character.
+不支持的附件路径	不支援的附件路徑	Unsupported attachment path.
+仅支持本机笔记目录	僅支援本機筆記目錄	Only local notes folders are supported.
+笔记目录不安全	筆記目錄不安全	Unsafe notes folder.
+请先保存笔记	請先儲存筆記	Save the note first.
+图片仅限笔记库内的笔记	圖片僅限筆記庫內的筆記	Images are available only for notes in the library.
+无效笔记目录	無效筆記目錄	Invalid notes folder.
+无效路径	無效路徑	Invalid path.
+目录包含链接	目錄包含連結	The folder contains a link.
+仅支持笔记库中的相对路径	僅支援筆記庫中的相對路徑	Only relative paths inside the notes library are supported.
+无效文件名	檔名無效	Invalid filename.
+图片超出了笔记库	圖片超出了筆記庫	Image outside notes library.
+不读取链接目标	不讀取連結目標	Link targets are not read.
+不支持的图片位置	不支援的圖片位置	Unsupported image location.
+不支持的图片格式	不支援的圖片格式	Unsupported image format.
+单张图片最大 12 MiB	單張圖片最大 12 MiB	Images are limited to 12 MiB each.
+仅支持 PNG、JPEG、GIF、WebP 和 BMP	僅支援 PNG、JPEG、GIF、WebP 和 BMP	Supported formats: PNG, JPEG, GIF, WebP and BMP.
+图片像素数超出限制	圖片像素數超出限制	Image pixel count exceeds the limit.
+图片内容和扩展名不符	圖片內容和副檔名不符	Image contents do not match the extension.
+笔记库的 assets 目录包含链接或无法写入	筆記庫的 assets 目錄包含連結或無法寫入	The library assets folder contains links or cannot be written to.
+![图片]({prefix}assets/{name})	![圖片]({prefix}assets/{name})	![Image]({prefix}assets/{name})
+图片过大	圖片過大	Image too large.
+不读取硬链接附件	不讀取硬式連結附件	Hard-linked attachments are not read.
+无法确认附件位置	無法確認附件位置	Cannot verify attachment location.
+图表或公式过长	圖表或公式過長	Chart or equation too long.
+图表或公式行数过多	圖表或公式行數過多	Too many lines in chart or equation.
+图表尺寸无效	圖表尺寸無效	Invalid chart dimensions.
+无法分配图表缓冲区	無法分配圖表緩沖區	Could not allocate chart buffer.
+Markdown 结构过于复杂	Markdown 結構過於復雜	Markdown structure too complex.
+[远程图片未加载 · {alt} ↗](<{}>)	[遠端圖片未載入 · {alt} ↗](<{}>)	[Remote image not loaded · {alt} ↗](<{}>)
+〔图片过多，已暂停加载〕	〔圖片過多，已暫停載入〕	[Too many images. Loading paused.]
+〔图片不可用 · {alt}〕	〔圖片不可用 · {alt}〕	[Image unavailable · {alt}]
+公式	公式	Equation
+〔第 {line} 行{kind}未能渲染〕 {}	〔第 {line} 行{kind}未能算繪〕 {}	[Line {line}: could not render {kind}] {}
+文档超过预览限制，请分段导出	文件超過預覽限制，請分段匯出	Document exceeds preview limit. Export in sections.
+无效 Markdown 位置	無效 Markdown 位置	Invalid Markdown location.
+内嵌图片超过 24 MiB，请分段导出	內嵌圖片超過 24 MiB，請分段匯出	Embedded images exceed 24 MiB. Export in sections.
+为避免读取外部资源，已停用不安全的嵌套标记	為避免讀取外部資源，已停用不安全的嵌套標記	Unsafe nested markup disabled to avoid loading external resources.
+预览暂停 · {e}\n\n{excerpt}	預覽暫停 · {e}\n\n{excerpt}	Preview paused · {e}\n\n{excerpt}
+打印与 PDF 导出需要已安装的 Microsoft Edge 或 Google Chrome。仍可导出 HTML。	列印與 PDF 匯出需要已安裝的 Microsoft Edge 或 Google Chrome。仍可匯出 HTML。	Printing and PDF export require Microsoft Edge or Google Chrome. HTML export remains available.
+无法生成本机打印预览地址	無法產生本機列印預覽位址	Could not generate local print preview URL.
+无法启动 PDF 导出	無法啟動 PDF 匯出	Could not start PDF export.
+PDF 导出失败（{status}）	PDF 匯出失敗（{status}）	PDF export failed ({status})
+PDF 导出超时，已停止本次导出。	PDF 匯出逾時，已停止本次匯出。	PDF export timed out and was stopped.
+浏览器未生成 PDF 文件	瀏覽器未產生 PDF 檔案	The browser did not generate a PDF file.
+导出的文件不是有效 PDF	匯出的檔案不是有效 PDF	The exported file is not a valid PDF.
+请勿覆盖正在编辑的原文件	請勿覆蓋正在編輯的原始檔案	Do not overwrite the file being edited.
+请选择 .html 或 .pdf 格式	請選擇 .html 或 .pdf 格式	Choose .html or .pdf.
+保存导出文件失败	儲存匯出檔案失敗	Could not save exported file.
+无法打开打印预览	無法開啟列印預覽	Could not open print preview.
+语言	語言	Language
+界面语言	介面語言	Interface language
+FlashNote · 无法启动	FlashNote · 無法啟動	FlashNote · Unable to start
+设置应用语言	設定應用程式語言	App language
+简体中文	簡體中文	Simplified Chinese
+繁體中文	繁體中文	Traditional Chinese
+英文	英文	English
+退出	結束	Quit
+（未命名）	（未命名）	(Untitled)
+混合	混合	Mixed
+快捷键	快速鍵	Shortcut
+查找与替换	尋找與取代	Find and replace
+帮助	幫助	Help
+文件	檔案	File
+视图	視圖	View
+工具	工具	Tools
+文档	文件	Document
+窗口	視窗	Window
+主题	主題	Theme
+深色模式	深色模式	Dark mode
+文件名	檔名	Filename
+自动保存	自動儲存	Autosave
+重试	重試	Retry
+手动保存	手動儲存	Save manually
+重命名	重新命名	Rename
+回到顶部	回到頂部	Back to top
+清除	清除	Clear
+打开	開啟	Open
+取消	取消	Cancel
+复制全文	複製全文	Copy document
+选择文件夹	選擇資料夾	Choose folder
+删除	刪除	Delete
+取消收藏	取消收藏	Unstar
+备份	備份	Back up
+文件已修改	檔案已修改	File changed.
+日期	日期	Date
+笔记本	記事本	Notebook
+确认删除	確認刪除	Confirm deletion
+本地文件	本機檔案	Local file
+同步	同步	Sync
+版本	版本	Version
+编码	編碼	Encoding
+当前语言	目前語言	Current language
+点击选择	按一下選擇	Click to choose
+时间	時間	Time
+字数	字數	Character count
+保存为	儲存為	Save as
+字符	字元	Character
+字节	位元組	Byte
+错误信息	錯誤資訊	Error message
+粘贴	貼上	Paste
+剪切	剪下	Cut
+全选	全選	Select all
+复制选中文字	複製選取文字	Copy selected text
+另存为文件	另存新檔檔案	Save As
+本地历史	本機歷程	Local history
+求值 · 复制结果	求值 · 複製結果	Evaluate · Copy result
+求值 · 替换选区	求值 · 取代選取範圍	Evaluate · Replace selection
+求值 · 在后面插入结果	求值 · 在後面插入結果	Evaluate · Insert result after selection
+请先选中有效的算式	請先選取有效的算式	Select a valid expression first.
+已复制计算结果	已複製計算結果	Calculation copied.
+大文件阅读模式已关闭语法高亮	大型檔案閱讀模式已關閉語法醒目提示	Syntax highlighting is disabled in large file mode.
+请确认表达式内容	請確認表達式內容	Check the expression.
+读取 Markdown 附件列表失败，已保留本机版本 · {e:#}	讀取 Markdown 附件清單失敗，已保留本機版本 · {e:#}	Could not read the Markdown attachment list. Local version retained · {e:#}
+批处理	批處理	Batch
+注册表	註冊表	Registry
+精简	精簡	Shorten
+精简文字，保留所有关键事实，只输出精简后的正文	精簡文字，保留所有關鍵事實，只輸出精簡後的內文	Shorten this text, keeping all key facts. Return only the revised text.
+改写	改寫	Rewrite
+改写为清晰自然的文字，保留原文语义	改寫為清晰自然的文字，保留原文語義	Rewrite clearly and naturally, preserving the original meaning.
+纠错	糾錯	Proofread
+纠正错别字和语法错误，只输出纠正后的正文	糾正錯別字和語法錯誤，只輸出糾正後的內文	Correct spelling and grammar. Return only the corrected text.
+预览正则匹配	預覽規則運算式相符	Preview regex matches
+支持结构折叠	支援結構折疊	Code folding available
+纯文本 · 语法解析已关闭	純文字 · 語法解析已關閉	Plain text · Syntax parsing off
+求值	求值	Evaluate
+点击复制结果 · Ctrl+Alt+= 替换选区	按一下複製結果 · Ctrl+Alt+= 取代選取範圍	Click to copy · Ctrl+Alt+= to replace selection
+已选	已選	Selected
+字	字	chars
+行	行	Ln
+列	欄	Col
+目标已存在同名文件	目標已存在同名檔案	A file with this name already exists at the destination.
+文件为只读	檔案為唯讀	File is read-only.
+原目录与目标目录不能重叠	原目錄與目的地目錄不能重疊	Source and destination folders must not overlap.
+笔记目录已变更，请重新预览	筆記目錄已變更，請重新預覽	The notes folder changed. Preview again.
+迁移目标位置已变化	遷移目標位置已變化	The migration destination changed.
+笔记列表已变化，请重新预览	筆記清單已變化，請重新預覽	The notes list changed. Preview again.
+预览后文件或目录已变化：{}	預覽後檔案或目錄已變化：{}	File or folder changed after preview: {}
+图片内容已变化	圖片內容已變化	Image content changed.
+目标路径无效	目標路徑無效	Invalid destination path.
+迁移中止，先前已移动的笔记已还原，已复制的附件保留	遷移中止，先前已移動的筆記已還原，已複製的附件保留	Migration stopped. Moved notes were restored. Copied attachments were kept.
+迁移中止：{err}。以下笔记仍保留在目标目录：{}	遷移中止：{err}。以下筆記仍保留在目的地目錄：{}	Migration stopped: {err}. These notes remain at the destination: {}
+文件正在更新，请重试	檔案正在更新，請再試一次	File is being updated. Try again.
+检测到二进制文件，跳过转码	偵測到二進制檔案，跳過轉碼	Binary file detected. Conversion skipped.
+文件在转码预览后已变化	檔案在轉碼預覽後已變化	File changed since the conversion preview.
+目标格式在预览后已变化	目標格式在預覽後已變化	Destination format changed since preview.
+批量转码前	批次轉碼前	Before batch conversion
+请选择普通目录，不能跟随链接	請選擇普通目錄，不能跟隨連結	Choose a normal folder. Links are not followed.
+不能搜索应用私有目录	不能搜尋應用程式私有目錄	Cannot search the private application folder.
+目标路径已发生变化	目標路徑已發生變化	Destination path changed.
+文件在替换预览后已被修改	檔案在取代預覽後已被修改	File changed after replacement preview.
+替换结果与预览不一致，请重新预览	取代結果與預覽不一致，請重新預覽	Replacement differs from preview. Preview again.
+跨文件替换前	跨檔案取代前	Before replacement across files
+文件标记与所选编码不符	檔案標記與所選編碼不符	File marker does not match the selected encoding.
+{} 解码失败，请手选正确编码重新打开	{} 解碼失敗，請手動選取正確編碼重新開啟	Could not decode as {}. Reopen with the correct encoding.
+{} 不支持 BOM，请关闭 BOM 后重试	{} 不支援 BOM，請關閉 BOM 後重試	{} does not support a BOM. Turn it off and retry.
+当前内容包含 {} 无法表示的字符，请改用 UTF-8 保存	目前內容包含 {} 無法表示的字元，請改用 UTF-8 儲存	Some characters cannot be represented in {}. Save as UTF-8.
+{} 转换会改变字符，请改用 UTF-8 保存	{} 轉換會改變字元，請改用 UTF-8 儲存	Converting to {} would change characters. Save as UTF-8.
+不支持无法表示为 Unicode 的路径	不支援無法表示為 Unicode 的路徑	The path must be valid Unicode.
+路径为空	路徑為空	Path is empty.
+需要相对路径	需要相對路徑	Relative path required.
+不允许跳出笔记目录	不允許跳出筆記目錄	The path must be inside the notes folder.
+文件名无效	檔名無效	Invalid filename.
+路径中含重解析点	路徑中含重新分析點	Path contains a reparse point.
+路径中含符号链接	路徑中含符號連結	Path contains a symbolic link.
+无法打开 {}	無法開啟 {}	Could not open {}
+仅支持普通文件	僅支援普通檔案	Only regular files are supported.
+文件过大，请使用大文件阅读模式	檔案過大，請使用大型檔案閱讀模式	File too large. Use large file mode.
+读取期间文件发生变化，请重试	讀取期間檔案發生變化，請再試一次	The file changed while being read. Try again.
+路径缺少父目录	路徑缺少父目錄	Path has no parent folder.
+目标文件为只读	目的檔案為唯讀	Destination file is read-only.
+文件正被其他程序占用，原件未修改	檔案正被其他程式佔用，原始檔未修改	File in use by another application. Original file intact.
+磁盘内容已变化，请先比较差异	磁碟內容已變化，請先比較差異	Disk contents changed. Compare first.
+无法替换原文件，已保留副本 {}	無法取代原始檔案，已保留副本 {}	Could not replace the original. Copy retained at {}
+无法替换原文件，请检查权限与文件占用	無法取代原始檔案，請檢查權限與檔案佔用	Could not replace original. Check permissions and whether the file is in use.
+替换时检测到外部修改，已保留另一版本 {}	取代時偵測到外部修改，已保留另一版本 {}	External changes detected during replacement. Another version retained at {}
+正文已写入，无法清理临时备份 {}	內文已寫入，無法清理臨時備份 {}	File saved. Could not remove temporary backup {}
+本机数据目录不能为空	本機資料目錄不能為空	The local data folder is required.
+无法创建本机数据目录	無法建立本機資料目錄	Could not create local data folder.
+本机数据库与恢复区不能放入笔记目录	本機資料庫與復原區不能放入筆記目錄	Keep the local database and recovery area outside the notes folder.
+本机数据库锁异常，请重新打开应用	本機資料庫鎖異常，請重新開啟應用程式	Local database lock failed. Restart FlashNote.
+会话数据不是有效 JSON	工作階段資料不是有效 JSON	Invalid session JSON.
+目标文件已存在	目的檔案已存在	Destination file already exists.
+该路径为丢失的笔记保留，请另选路径	該路徑為遺失的筆記保留，請另選路徑	Path reserved for a missing note. Choose another path.
+文档为只读，请另存为副本	文件為唯讀，請另存副本	Document is read-only. Save a copy.
+笔记路径或归属已变化，请重新打开	筆記路徑或歸屬已變化，請重新開啟	Note path or ownership changed. Reopen it.
+无法读取原文件，请检查位置，或另存为副本	無法讀取原始檔案，請檢查位置，或另存副本	Cannot read the original. Check its location or save a copy.
+原文件为只读	原始檔案為唯讀	Original file is read-only.
+文件已被其他程序修改，请先比较差异或另存副本	檔案已被其他程式修改，請先比較差異或另存副本	Another program modified this file. Compare changes or save a copy.
+未找到该笔记	找不到該筆記	Note not found.
+空白笔记	空白筆記	Blank note
+扩展名无效	副檔名無效	Invalid extension.
+日期格式无效	日期格式無效	Invalid date format.
+无效的文件命名规则	無效的檔案命名規則	Invalid filename pattern.
+无法生成唯一文件名	無法產生唯一檔名	Could not generate a unique filename.
+空白页无需创建文件	空白頁無需建立檔案	No file is needed for a blank page.
+请以文件副本形式保存大范围内容	請以檔案副本形式儲存大範圍內容	Save large amounts of text as a file copy.
+无效目录	無效目錄	Invalid folder.
+请先将外部文件复制到笔记目录	請先將外部檔案複製至筆記目錄	Copy the external file into the notes folder first.
+无效笔记 ID	無效筆記 ID	Invalid note ID.
+该位置已被其他笔记占用	該位置已被其他筆記佔用	Another note uses this path.
+已有同 ID 的本地笔记，请先解决冲突	已有同 ID 的本機筆記，請先解決衝突	A local note already has this ID. Resolve the conflict first.
+此操作只适用于可写的外部文件	此操作只適用於可寫的外部檔案	This action requires a writable external file.
+外部文件请在原目录重命名，跨目录移动请另存副本	外部檔案請在原目錄重新命名，跨目錄移動請另存副本	Rename external files in their original folder. To move a file, save a copy.
+目标文件已存在或已由笔记库管理	目的檔案已存在或已由筆記庫管理	The destination exists or belongs to the notes library.
+文件已发生变化，无法重命名	檔案已發生變化，無法重新命名	File changed. Rename cancelled.
+移动目标必须位于笔记目录内	移動目標必須位於筆記目錄內	Destination must be inside the notes folder.
+同名文件已存在	同名檔案已存在	A file with the same name already exists.
+笔记在预览后发生变化，请重新确认	筆記在預覽後發生變化，請重新確認	The note changed since preview. Confirm again.
+文件为只读，无法重命名	檔案為唯讀，無法重新命名	Cannot rename a read-only file.
+不能删除只读文件	不能刪除唯讀檔案	Cannot delete a read-only file.
+删除前笔记内容已变化，操作取消	刪除前筆記內容已變化，取消操作	The note changed before deletion. Operation cancelled.
+本地仍有文件，拒绝同步删除	本機仍有檔案，拒絕同步刪除	A local file still exists. Sync deletion blocked.
+无可恢复的本地副本	無可還原的本機副本	No local copy available to restore.
+还原路径无效	還原路徑無效	Invalid restore path.
+移动时内容变化，已保留两个文件	移動時內容變化，已保留兩個檔案	Content changed during the move. Both files retained.
+恢复草稿需要稳定标识	復原草稿需要穩定識別碼	A stable ID is required for draft recovery.
+未找到历史版本	找不到歷程版本	Version not found.
+WebDAV 服务没有提供强 ETag，已暂停同步	WebDAV 服務沒有提供強 ETag，已暫停同步	WebDAV did not provide a strong ETag. Sync paused.
+地址发生重定向，请使用最终的 WebDAV 地址	位址發生重新導向，請使用最終的 WebDAV 位址	Redirect detected. Use the final WebDAV URL.
+认证失败，请检查用户名、密码或应用专用密码	認證失敗，請檢查使用者名稱、密碼或應用程式專用密碼	Authentication failed. Check username and password or app password.
+无读写权限，请检查远端目录权限	無讀寫權限，請檢查遠端目錄權限	Read/write access denied. Check remote folder permissions.
+找不到 WebDAV 资源，请检查服务地址或稍后重试	找不到 WebDAV 資源，請檢查服務網址或稍後重試	WebDAV resource not found. Check the URL or try again later.
+服务不支持所需的 WebDAV 方法	服務不支援所需的 WebDAV 方法	The server lacks a required WebDAV method.
+远端目录缺失或冲突	遠端目錄缺失或衝突	Remote folder missing or conflicting.
+其他设备已更新远端版本，将重新比较	其他裝置已更新遠端版本，將重新比較	Another device updated the remote version. Comparing again.
+已保存到本机，文件过大，暂停同步	已儲存到本機，檔案過大，暫停同步	Saved locally. File too large to sync.
+远端文件被锁定，请稍后重试	遠端檔案被鎖定，請稍後重試	Remote file locked. Try again later.
+服务请求太频繁，请稍后重试	服務要求太頻繁，請稍後重試	Too many requests. Try again later.
+WebDAV 存储空间不足	WebDAV 儲存空間不足	Not enough WebDAV storage.
+WebDAV 操作未完成，请重试	WebDAV 操作未完成，請再試一次	WebDAV operation incomplete. Try again.
+读取 WebDAV 响应失败	讀取 WebDAV 回應失敗	Could not read the WebDAV response.
+WebDAV 响应超出限制	WebDAV 回應超出限制	WebDAV response too large.
+请指定 WebDAV 服务器地址	請指定 WebDAV 伺服器位址	Enter a WebDAV server URL.
+服务器地址缺少主机名	伺服器位址缺少主機名稱	Server URL has no hostname.
+请使用 HTTPS 连接 WebDAV 服务	請使用 HTTPS 連線 WebDAV 服務	Use HTTPS for WebDAV.
+服务器地址不能包含凭据、查询参数或片段	伺服器位址不能包含認證、查詢參數或片段	Server URL cannot include credentials, query parameters or fragments.
+无效的 WebDAV 用户名	無效的 WebDAV 使用者名稱	Invalid WebDAV username.
+无效的设备名称	無效的裝置名稱	Invalid device name.
+初始化 WebDAV 失败	初始化 WebDAV 失敗	Could not initialize WebDAV.
+同步已暂停	同步已暫停	Sync paused.
+服务器没有返回 WebDAV 目录信息	伺服器沒有返回 WebDAV 目錄資訊	Server did not return WebDAV directory information.
+无效的远端版本	無效的遠端版本	Invalid remote version.
+测试文件回读错误	測試檔案回讀錯誤	Test file contents did not match.
+服务不支持 If-None-Match，已停用写入	服務不支援 If-None-Match，已停用寫入	Writing disabled. Server does not support If-None-Match.
+服务不支持 If-Match，已停用写入	服務不支援 If-Match，已停用寫入	Writing disabled. Server does not support If-Match.
+服务的强 ETag 更新不可靠	服務的強 ETag 更新不可靠	Server does not update strong ETags reliably.
+清理测试文件失败，请检查删除权限	清理測試檔案失敗，請檢查刪除權限	Could not remove the test file. Check delete permissions.
+WebDAV 列表响应无效	WebDAV 清單回應無效	Invalid WebDAV listing response.
+WebDAV 目录格式错误	WebDAV 目錄格式錯誤	Invalid WebDAV directory format.
+WebDAV 目录列表为空，请检查读取权限	WebDAV 目錄清單為空，請檢查讀取權限	Empty WebDAV directory listing. Check read permissions.
+远端目录包含无法读取的文件	遠端目錄包含無法讀取的檔案	The remote folder contains unreadable files.
+远端返回重复文件	遠端返回重複檔案	Duplicate remote entries.
+清单文件名无效	清單檔名無效	Invalid manifest filename.
+远端清单解析失败	遠端清單解析失敗	Could not parse remote manifest.
+内容摘要无效	內容摘要無效	Invalid content hash.
+远端已有对象校验失败	遠端已有對象校驗失敗	An existing remote object failed verification.
+笔记清单过大	筆記清單過大	Note manifest too large.
+写入的清单不可读，请重试	寫入的清單不可讀，請再試一次	Saved manifest is unreadable. Try again.
+远端已再次更新，请重试	遠端已再次更新，請再試一次	Remote version changed again. Try again.
+清理条件不足	清理條件不足	Cleanup requirements not met.
+远端写入锁格式错误	遠端寫入鎖格式錯誤	Invalid remote write lock.
+另一台设备正在写入，稍后重试	另一臺裝置正在寫入，稍後重試	Another device is writing. Try again later.
+WebDAV 连接超时，保留本地修改	WebDAV 連線逾時，保留本機修改	WebDAV connection timed out. Local changes retained.
+WebDAV 连接失败，请检查网络、服务地址和 HTTPS 证书	WebDAV 連線失敗，請檢查網路、服務網址和 HTTPS 憑證	WebDAV connection failed. Check the network, URL, and HTTPS certificate.
+WebDAV 请求失败，保留本地修改	WebDAV 要求失敗，保留本機修改	WebDAV request failed. Local changes retained.
+远端写入锁已变化	遠端寫入鎖已變化	Remote write lock changed.
+远端清单缺失，已停止写入此笔记，请检查 WebDAV 目录	遠端清單缺失，已停止寫入此筆記，請檢查 WebDAV 目錄	Remote manifest missing. Writes to this note stopped. Check the WebDAV folder.
+同名文件过多，无法为下载的笔记命名	同名檔案過多，無法為下載的筆記命名	Too many duplicate names. Cannot name the downloaded note.
+其他设备已更新，保留本地修改并等待重新比较	其他裝置已更新，保留本機修改並等待重新比較	Another device made changes. Local edits retained pending comparison.
+远端已删除，移入本机回收站	遠端已刪除，移入移至本機資源回收筒站	Deleted remotely. Moving to local Recycle Bin.
+恢复已下载笔记的本机登记	還原已下載筆記的本機登記	Restore local registration of downloaded note
+与 {} 同名，保留两份并同步新名称	與 {} 同名，兩份都保留並同步新名稱	Name conflict with {}. Keep both and sync the new name.
+来自 {}	來自 {}	From {}
+附件和本机已有文件重名，已保留原件	附件和本機已有檔案重名，已保留原始檔	An attachment shares a name with a local file. Original retained.
+附件由其他笔记共同引用，已保留原件	附件由其他筆記共同引用，已保留原始檔	Other notes use this attachment. Original retained.
+下载期间本机正文已修改，稍后重新比较	下載期間本機內文已修改，稍後重新比較	Local text changed during download. Compare again later.
+本机已删除，远端已修改	本機已刪除，遠端已修改	Deleted locally, edited remotely.
+远端已删除，本机已修改	遠端已刪除，本機已修改	Deleted remotely, edited locally.
+两端均已修改，保留双方版本	兩端均已修改，保留雙方版本	Both sides changed. Keeping both versions.
+{why} · 远端 {} · {} · {}	{why} · 遠端 {} · {} · {}	{why} · Remote {} · {} · {}
+同一冲突已由其他设备处理，请重新同步	同一衝突已由其他裝置處理，請重新同步	Another device resolved this conflict. Sync again.
+远端清单暂不可用	遠端清單暫不可用	Remote manifest temporarily unavailable.
+远端笔记 {} · {e:#}	遠端筆記 {} · {e:#}	Remote note {} · {e:#}
+本机笔记 ID 重复，已停止同步	本機筆記 ID 重複，已停止同步	Duplicate local note ID. Sync stopped.
+本机笔记目录不可用，已暂停同步	本機筆記目錄不可用，已暫停同步	Local notes folder unavailable. Sync paused.
+本机笔记目录不可用	本機筆記目錄不可用	Local notes folder unavailable.
+无法创建同步状态目录	無法建立同步狀態目錄	Could not create sync state folder.
+同步状态目录必须位于笔记目录外	同步狀態目錄必須位於筆記目錄外	Keep the sync state folder outside the notes folder.
+当前目录已有同步任务	目前目錄已有同步任務	A sync is already running for this folder.
+待本机保存后再同步	待本機儲存後再同步	Waiting for a local save before syncing.
+已排除	已排除	Excluded
+内部缺少待同步笔记	內部缺少待同步筆記	Missing note in the sync queue.
+批量删除已暂停，需确认后继续	批次刪除已暫停，需確認後繼續	Bulk deletion paused for confirmation.
+本机笔记不可用	本機筆記不可用	Local note unavailable.
+同步删除标记	同步刪除標記	Sync deletion marker
+上传本机版本	上傳本機版本	Upload local version
+缺少远端笔记	缺少遠端筆記	Remote note missing.
+缺少待保留的副本	缺少待保留的副本	Copy to preserve is missing.
+冲突笔记不可用	衝突筆記不可用	Conflicting note unavailable.
+冲突版本不可用	衝突版本不可用	Conflicting version unavailable.
+同步记录写入失败 · {e:#}	同步記錄寫入失敗 · {e:#}	Could not save sync records · {e:#}
+历史清理暂停 · {e:#}	歷程清理暫停 · {e:#}	History cleanup paused · {e:#}
+缺少已知清单，无法确认引用关系	缺少已知清單，無法確認引用關系	Known manifest missing. Cannot verify references.
+清单暂不可读，停止清理	清單暫不可讀，停止清理	Manifest temporarily unreadable. Cleanup stopped.
+无效的相对路径	無效的相對路徑	Invalid relative path.
+为避免误写，已跳过链接与重解析点	為避免誤寫，已跳過連結與重新分析點	Links and reparse points skipped to avoid unintended writes.
+目标不是常规文件	目標不是一般檔案	Destination is not a regular file.
+文件过大，暂停同步	檔案過大，暫停同步	File too large. Sync paused.
+本机文件不可用。缺失的文件不会触发远端删除	本機檔案不可用。缺失的檔案不會觸發遠端刪除	Local file unavailable. Missing files do not trigger remote deletions.
+无效的文件类型	無效的檔案類型	Invalid file type.
+本机已保存，文件过大暂停同步	本機已儲存，檔案過大暫停同步	Saved locally. File too large to sync.
+本机文件在上传过程中发生变化，稍后重试	本機檔案在上傳過程中發生變化，稍後重試	Local file changed during upload. Try again later.
+缺少上级目录	缺少上級目錄	Parent folder missing.
+下载内容校验失败，未改动原件	下載內容校驗失敗，未改動原始檔	Download verification failed. Original intact.
+本机文件已修改，取消覆盖	本機檔案已修改，取消覆蓋	Local file changed. Overwrite cancelled.
+替换文件失败，原件与备份已保留	取代檔案失敗，原始檔與備份已保留	File replacement failed. Original and backup retained.
+目标已存在，未覆盖	目標已存在，未覆蓋	Destination exists. Nothing overwritten.
+本机原路径不可删除，已保留两份	本機原路徑不可刪除，已兩份都保留	Cannot remove original local path. Both copies retained.
+移入回收站失败	移入資源回收筒失敗	Could not move to the Recycle Bin.
+没有可提交的文件	沒有可提交的檔案	No files to commit.
+本机同步记录损坏，停止同步以保护现有文件	本機同步記錄損壞，停止同步以保護現有檔案	Local sync records damaged. Sync stopped to protect existing files.
+本机同步状态保存失败	本機同步狀態儲存失敗	Could not save local sync state.
+路径不是 Unicode	路徑不是 Unicode	Path is not Unicode.
+同步路径过长	同步路徑過長	Sync path too long.
+笔记标识无效	筆記識別碼無效	Invalid note ID.
+远端内容摘要无效	遠端內容摘要無效	Invalid remote content hash.
+附件已排除，暂停同步	附件已排除，暫停同步	Attachment excluded. Sync paused.
+正文路径无效	內文路徑無效	Invalid note content path.
+附件数量无效	附件數量無效	Invalid attachment count.
+正文与附件路径冲突	內文與附件路徑衝突	Note content and attachment paths conflict.
+附件总大小超限，暂停同步	附件總大小超限，暫停同步	Combined attachments too large. Sync paused.
+远端清单标识或版本错误	遠端清單識別碼或版本錯誤	Invalid remote manifest ID or version.
+远端设备名称无效	遠端裝置名稱無效	Invalid remote device name.
+发现其他应用创建的文件关联，未覆盖。	發現其他應用程式建立的檔案關聯，未覆蓋。	Existing file association belongs to another application. It was left unchanged.
+其他应用已注册 FlashNote 名称。	其他應用程式已註冊 FlashNote 名稱。	Another application registered the name FlashNote.
+FlashNote 文本文档	FlashNote 文字文件	FlashNote text document
+速记、Markdown 和多标签文本编辑	速記、Markdown 和多分頁文字編輯	Quick notes, Markdown and tabbed editing
+无法读取程序所在目录	無法讀取程式所在目錄	Cannot read the application folder.
+Windows 无法打开所选设置（错误 {}）	Windows 無法開啟所選設定（錯誤 {}）	Windows could not open the selected settings (error {})
+标记选区 · 橙色	標記選取範圍 · 橙色	Mark selection · Orange
+标记选区 · 绿色	標記選取範圍 · 綠色	Mark selection · Green
+标记选区 · 紫色	標記選取範圍 · 紫色	Mark selection · Purple
+标记选区 · 蓝色	標記選取範圍 · 藍色	Mark selection · Blue
+标记选区 · 粉色	標記選取範圍 · 粉紅色	Mark selection · Pink
+清除全部标记	清除全部標記	Clear all marks
+折叠全部	全部摺疊	Fold all
+展开全部	全部展開	Unfold all
+打开文本中的文件和行号	開啟文字中的檔案和行號	Open file at line from text
+字符和行统计	字元與行數統計	Character and line counts
+联动滚动预览	同步捲動預覽	Sync preview scrolling
+帮助和快捷键	說明與快速鍵	Help and shortcuts
+请选择日志中的实际内容	請選擇記錄檔中的實際內容	Select text from the log.
+搜索结果已变化，请重新查找	搜尋結果已變化，請重新尋找	Search results changed. Search again.
+读取匹配行失败 · {e:#}	讀取相符行失敗 · {e:#}	Could not read matching lines · {e:#}
+文件已截断、改写或轮转，请重新载入	檔案已截斷、改寫或輪轉，請重新載入	File truncated, changed, or rotated. Reload it.
+日志已截断、改写或轮转，请重新载入	記錄檔已截斷、改寫或輪轉，請重新載入	Log truncated, changed, or rotated. Reload it.
+路径过长	路徑過長	Path too long.
+请先选择文件路径	請先選擇檔案路徑	Select a file path first.
+请选中本机文本路径	請選取本機文字路徑	Select a local text file path.
+预览已变化，请重试	預覽已變化，請再試一次	Preview changed. Try again.
+预览已关闭	預覽已關閉	Preview closed.
+请等待预览刷新	請等待預覽重新整理	Wait for the preview to refresh.
+任务标记已变更	工作標記已變更	Task marker changed.
+大文件请使用书签	大型檔案請使用書籤	Use bookmarks for large files.
+请先选中要标记的文字	請先選取要標記的文字	Select text to mark first.
+已标记 {count} 处	已標記 {count} 處	Marked {count} occurrences.
+日志已被改写，请重新载入	記錄檔已被改寫，請重新載入	Log changed. Reload it.
+页码超出匹配范围	頁碼超出相符範圍	Page outside the match range.
+搜索后文件已更改，请重新查找	搜尋後檔案已更改，請重新尋找	The file changed after the search. Search again.
+缺少匹配行索引	缺少相符行索引	Missing line match index.
+匹配结果已改变，请重新查找	相符結果已改變，請重新尋找	Matches changed. Search again.
+文件已改变，请重新查找	檔案已改變，請重新尋找	File changed. Search again.
+按标题或路径搜索标签页	按標題或路徑搜尋分頁	Search tabs by title or path
+默认	預設	Default
+行距无效	行距無效	Invalid line spacing.
+请填写六位十六进制颜色或留空	請填寫六位十六進位色彩或留空	Enter a six-digit hexadecimal color or leave blank.
+行距倍数	行距倍數	Line spacing
+标尺列（0 关闭）	尺規欄位（0 關閉）	Ruler column (0 to hide)
+语法颜色 · #RRGGBB，留空跟随主题	語法色彩 · #RRGGBB，留空跟隨主題	Syntax colors · #RRGGBB, blank uses theme
+关键词	關鍵字	Keywords
+字符串	字串	Strings
+注释	註解	Comments
+新建笔记会自动保存。外部文件默认只保留草稿，按 Ctrl+S 写回。	新增筆記會自動儲存。外部檔案預設只保留草稿，按 Ctrl+S 寫回。	New notes save automatically. External files keep a draft by default. Press Ctrl+S to write to the original.
+选中算式即可求值，点击状态栏结果复制。支持括号、幂运算、数学函数与十六进制。	選取算式即可求值，按一下狀態列結果複製。支援括號、冪次運算、數學函數與十六進位。	Select an expression to evaluate it. Click the result in the status bar to copy. Supports parentheses, powers, math functions, and hexadecimal.
+按住 Alt 点击添加光标，Alt+Shift 拖动进行矩形选择。	按住 Alt 並按一下可新增游標，Alt+Shift 拖曳選取矩形範圍。	Alt-click to add cursors. Alt+Shift-drag to select a rectangle.
+全部命令	全部命令	All commands
+无法查询当前默认应用	無法查詢目前預設應用程式	Cannot determine the current default app.
+上次外壳与传统调用均已通过带文件路径的启动检测	上次外殼與傳統呼叫均已通過帶檔案路徑的啟動偵測	Both shell and legacy launches passed the last test with a file path.
+无法使用链接或特殊文件 {}	無法使用連結或特殊檔案 {}	Cannot use link or special file {}
+不能将本机数据目录加入笔记库	不能將本機資料目錄加入筆記庫	Cannot add the local data folder to the notes library.
+已有本机笔记库，请在设置中选择笔记目录。	已有本機筆記庫，請在設定中選擇筆記目錄。	A local library already exists. Choose the notes folder in Settings.
+目录名称无效	目錄名稱無效	Invalid folder name.
+已有设置或未能写入。请在应用设置中选择笔记目录。	已有設定或未能寫入。請在應用程式設定中選擇筆記目錄。	Settings already exist or could not be written. Choose the notes folder in Settings.
+选择已有笔记目录，例如便携版中的 Notes	選擇已有筆記目錄，例如可攜版中的 Notes	Choose an existing notes folder, such as Notes in the portable version.
+将以下目录设为已安装版本的默认笔记库？\n\n{}\n\n原文件保留在原位。便携版的草稿、历史和账户设置留在原目录。现有文件需手动导入后才会参与同步。	將下列資料夾設為已安裝版本的預設筆記庫？\n\n{}\n\n原始檔案保留在原位。可攜版的草稿、歷程和帳戶設定留在原目錄。現有檔案需手動匯入後才會參與同步。	Use this folder as the default library for the installed version?\n\n{}\n\nOriginal files stay in place. Portable drafts, history, and account settings remain in the old folder. Import existing files manually to sync them.
+无效的草稿文件名	無效的草稿檔名	Invalid draft filename.
+未能核对导出的草稿	未能核對匯出的草稿	Could not verify the exported draft.
+请选择应用数据目录以外的位置	請選擇應用程式資料目錄以外的位置	Choose a location outside the app data folder.
+草稿-{:04}.txt	草稿-{:04}.txt	Draft-{:04}.txt
+当前已没有可导出的恢复草稿	目前已沒有可匯出的復原草稿	No recovery drafts to export.
+FlashNote-草稿-{}	FlashNote-草稿-{}	FlashNote-Drafts-{}
+备份已变动，已停止清理	備份已變動，已停止清理	Backup changed. Cleanup stopped.
+部分草稿文件仍被占用，已保留导出的备份。	部分草稿檔案仍被佔用，已保留匯出的備份。	Some drafts are still in use. Exported backup retained.
+本机有 {count} 份恢复草稿。是否在卸载前导出为 UTF-8 文本？\n\n选择“否”会在本机保留草稿。备份包含原文与原文件路径，请选择安全的位置。	本機有 {count} 份復原草稿。是否在解除安裝前匯出為 UTF-8 文字？\n\n選擇「否」會在本機保留草稿。備份包含原文與原始檔案路徑，請選擇安全的位置。	There are {count} recovery drafts on this device. Export them as UTF-8 text before uninstalling?\n\nChoose No to keep drafts on this device. The backup contains text and original file paths. Choose a secure location.
+选择草稿备份的保存位置	選擇草稿備份的儲存位置	Choose where to save the draft backup
+无法完成全部备份，已保留本机草稿。	無法完成全部備份，已保留本機草稿。	Could not complete the backup. Local drafts retained.
+已导出 {} 份草稿到\n{}\n\n是否清理已备份的本机恢复草稿？选择“否”将保留全部草稿。原文档、历史和 WebDAV 文件始终保留。	已匯出 {} 份草稿到\n{}\n\n是否清理已備份的本機復原草稿？選擇「否」將保留全部草稿。原始文件、歷程和 WebDAV 檔案始終保留。	Exported {} drafts to\n{}\n\nRemove the backed-up local recovery drafts? Choose No to keep all drafts. Original documents, history, and WebDAV files are always kept.
+已清理 {cleared} 份草稿，导出后有新改动的草稿已保留。	已清理 {cleared} 份草稿，匯出後有新改動的草稿已保留。	Cleared {cleared} drafts. Drafts edited after export were kept.
+无法确定 Windows 系统目录。	無法確定 Windows 系統目錄。	Cannot locate the Windows system folder.
+未检测到系统记事本，请在 Windows 中先确认原版记事本可启动。	未偵測到系統記事本，請在 Windows 中先確認原版記事本可啟動。	Windows Notepad was not detected. Check that the original Notepad opens.
+当前安装的记事本别名仍然存在，请重试恢复。	目前安裝的記事本別名仍然存在，請再試一次還原。	The Notepad alias for this installation is still active. Try restoring again.
+已撤销 FlashNote 的别名。{e}	已復原 FlashNote 的別名。{e}	FlashNote alias removed. {e}
+通过	通過	Passed
+未通过	未通過	Failed
+带文件路径的外壳启动{}，传统进程启动{}。系统可能优先启动原版记事本。	帶檔案路徑的外殼啟動{}，傳統處理程序啟動{}。系統可能優先啟動原版記事本。	Shell launch with file path: {}. Legacy process launch: {}. Windows may prefer the original Notepad.
+选区已变化	選取範圍已變化	Selection changed.
+文件已改写，请重新载入	檔案已改寫，請重新載入	The file changed. Reload it.
+冲突副本-{}	衝突副本-{}	Conflict copy-{}
+副本路径在排除列表中，请先调整同步设置	副本路徑在排除清單中，請先調整同步設定	The copy path is excluded. Change your sync settings first.
+定位时文件已变化，请重新查找	定位時檔案已變化，請重新尋找	File changed while locating the match. Search again.
+索引期间文件已截断	索引期間檔案已截斷	File truncated during indexing.
+本机同步登记记录异常，已保留原件	本機同步登記記錄異常，已保留原始檔	Local sync records are invalid. Original files retained.
+恢复笔记目录登记失败 · {e:#}	還原筆記目錄登記失敗 · {e:#}	Could not restore the notes index · {e:#}
+待确认批量删除	待確認批次刪除	Bulk deletion pending confirmation
+本页	本頁	This page
+保存完成 · {total} 个文档	儲存完成 · {total} 份文件	Saved {total} documents
+仍有 {} 个文档未写入磁盘 · {}	仍有 {} 份文件未寫入磁碟 · {}	{} documents still unsaved · {}
+便携版原笔记目录无效	可攜版原筆記目錄無效	Invalid previous portable notes folder.
+搬迁目标已登记其他笔记，已撤销路径更新	搬遷目標已登記其他筆記，已復原路徑更新	Another note occupies the new path. Path updates were rolled back.
+搬迁目标已有目录设置，已撤销路径更新	搬遷目標已有目錄設定，已復原路徑更新	The destination already has folder settings. Path updates were rolled back.
+点击或拖动跳转到文件位置	按一下或拖曳以跳至檔案位置	Click or drag to seek in the file
+摘录到本机，不加入同步目录	擷取至本機，不加入同步目錄	Clip locally outside the sync folder
+摘录并附文件名和行号	擷取並附上檔名與行號	Clip with file name and line number
+本机摘录目录不能与同步目录重叠	本機摘錄目錄不能與同步目錄重疊	Local clips must stay outside the sync folder
+已保存到本机摘录目录，不会同步	已儲存至本機摘錄目錄，不會同步	Saved in local clips, excluded from sync
+正在索引，请稍后重试	正在建立索引，請稍後重試	Indexing, please try again shortly
+便携笔记库原位置无效，已保留原设置	可攜版筆記庫原位置無效，已保留原設定	The previous portable library location is invalid. Original settings retained.
+无法安全定位便携同步记录，原记录已保留	無法安全定位可攜版同步記錄，已保留原記錄	Cannot verify the location of the portable sync records. Original records retained.
+已定位到新的便携笔记目录。如需使用 WebDAV，请先重新预览同步。	已找到新的可攜版筆記資料夾。如需使用 WebDAV，請先重新預覽同步。	Portable notes folder relocated. Preview sync before using WebDAV again.
+便携版原目录无效	可攜版原目錄無效	Invalid previous portable folder.
+迁移便携版 WebDAV 同步记录失败	移轉可攜版 WebDAV 同步記錄失敗	Could not relocate portable WebDAV sync records.
+便携版同步备份不在原数据目录	可攜版同步備份位於原資料目錄之外	Portable sync backup is outside the previous data folder.
+便携版备份相对路径无效	可攜版備份相對路徑無效	Invalid relative path for the portable backup.
+请等待保存完成	請等待儲存完成	Wait for the save to finish.
+本机草稿与其他窗口冲突，未覆盖。请另存为副本	本機草稿與其他視窗衝突，未覆寫。請另存為副本	The local draft conflicts with another window. Nothing was overwritten. Save a copy.
+同版本草稿已包含其他内容，已保留该草稿	同版本草稿已包含其他內容，已保留該草稿	A different draft with the same revision exists. That draft was kept.
+此路径已属于笔记库。为防止意外同步，请选择其他文件名	此路徑已屬於筆記庫。為避免意外同步，請選擇其他檔名	This path belongs to the notes library. Choose another file name to avoid accidental sync.
+内部启动器不接受额外参数	內部啟動器不接受額外參數	The internal launcher does not accept extra arguments.
+打印请求需要一个文件	列印要求需要一個檔案	Select exactly one file to print.
+无法验证 FlashNote 实例的用户、会话、权限或程序路径	無法驗證 FlashNote 執行個體的使用者、工作階段、權限或程式路徑	Could not verify the user, session, permissions, or executable path of the FlashNote instance.
+无效的打开请求	無效的開啟要求	Invalid open request.
+窗口已关闭	視窗已關閉	The window has closed.
+接收文档请求超时	接收文件要求逾時	Timed out receiving the document request.
+无法启动 FlashNote 主窗口	無法啟動 FlashNote 主視窗	Could not open the main FlashNote window.
+FlashNote 主进程启动失败（{status}）	FlashNote 主處理程序啟動失敗（{status}）	The main FlashNote process failed to start ({status}).
+等待 FlashNote 主窗口超时	等待 FlashNote 主視窗逾時	Timed out waiting for the main FlashNote window.
+主进程未确认打开请求	主處理程序未確認開啟要求	The main process did not acknowledge the open request.
+无效的文档关闭信号	無效的文件關閉訊號	Invalid document close signal.
+请选择完整的安装包路径。	請選擇完整的安裝套件路徑。	Select the full path to the installer.
+安装包的数字签名无效或不受信任（0x{result:08X}）。	安裝套件的數位簽章無效或不受信任（0x{result:08X}）。	The installer's digital signature is invalid or untrusted (0x{result:08X}).
+缺少安装包路径。	缺少安裝套件路徑。	Missing installer path.
+无效的系统集成参数。	無效的系統整合參數。	Invalid system integration arguments.
+请在 FlashNote 的“系统集成”设置中管理这些选项。	請在 FlashNote 的「系統整合」設定中管理這些選項。	Manage these options in FlashNote under Settings → System integration.
+FlashNote · 系统集成	FlashNote · 系統整合	FlashNote · System integration
+跟随系统	跟隨系統	System
+Windows 强调色	Windows 輔色	Windows accent color
+区分大小写	區分大小寫	Match case
+选择编码	選擇編碼	Select encoding
+正则表达式	規則運算式	Regular expression
+保存选项	儲存選項	Save options
+更多命令	更多命令	More commands
+笔记操作	筆記操作	Note actions
+打开 FlashNote	開啟 FlashNote	Open FlashNote
+打开笔记…	開啟筆記…	Open note…
+无法创建托盘图标	無法建立系統匣圖示	Could not create the tray icon
+托盘不可用，关闭窗口将退出程序	系統匣無法使用，關閉視窗將結束程式	The tray is unavailable. Closing the window will exit FlashNote.
+已关闭托盘常驻	已關閉系統匣常駐	Tray mode is off
+关闭窗口后将在托盘运行。可从托盘菜单退出。	關閉視窗後將在系統匣執行。可從系統匣選單結束。	Closing the window keeps FlashNote in the tray. Use the tray menu to quit.
+未能隐藏窗口，请从「更多命令」菜单退出	無法隱藏視窗，請從「更多命令」選單結束	Could not hide the window. Use the More commands menu to quit.
+后台运行	背景執行	Background
+关闭窗口后常驻系统托盘	關閉視窗後常駐系統匣	Keep running in the system tray when closed
+右键托盘图标可打开或新建笔记，也可选择「退出 FlashNote」。	以滑鼠右鍵按一下系統匣圖示可開啟或新增筆記，也可選擇「結束 FlashNote」。	Right-click the tray icon to open or create a note, or choose Quit FlashNote.
+文档预览	文件預覽	Document preview
+切换 CSV 表格视图	切換 CSV 表格檢視	Toggle CSV table
+当前文件不支持文档预览	目前的檔案不支援文件預覽	Preview isn't available for this file
+请先打开 CSV 或 TSV 文件	請先開啟 CSV 或 TSV 檔案	Open a CSV or TSV file first
+此文件仅支持分页阅读	此檔案僅支援分頁閱讀	This file is available in paged reading mode only
+请先保存更改，再切换到分页换行阅读	請先儲存變更，再切換至分頁換行閱讀	Save changes before switching to paged reading with word wrap
+显示大文件功能限制提示	顯示大型檔案功能限制提示	Show feature limitations when opening large files
+正在调整自动换行…	正在調整自動換行…	Adjusting word wrap…
+Office 文件超出预览限制，请使用 HEX 模式	Office 檔案超過預覽限制，請使用 HEX 模式	This Office file exceeds preview limits. Use HEX mode.
+无法读取此 Office 文档，请检查文件是否已加密或损坏	無法讀取此 Office 文件，請檢查檔案是否已加密或損毀	Cannot read this Office document. It may be encrypted or damaged.
+仅显示部分内容	僅顯示部分內容	Partial preview
+空白页	空白頁	Blank page
+无法显示 PDF 页面	無法顯示 PDF 頁面	Could not display the PDF page
+图片超出预览限制	圖片超過預覽限制	Image exceeds preview limits
+无法预览此文档	無法預覽此文件	Cannot preview this document
+启用编辑	啟用編輯	Enable editing
+大文件模式	大型檔案模式	Large file mode
+不再提示	不再提示	Don't show again
+知道了	知道了	Got it
+正在加载预览…	正在載入預覽…	Loading preview…
+重置缩放	重設縮放	Reset zoom
+内容预览，排版可能与原文不同	內容預覽，版面可能與原文不同	Content preview. Layout may differ from the original.
+文本	文字	Text
+表格	表格	Table
+已启用分页阅读，暂停编辑、语法高亮和实时预览。需要修改时可选择「启用编辑」。	已啟用分頁閱讀，暫停編輯、語法醒目提示與即時預覽。需要修改時可選擇「啟用編輯」。	Paged reading is on. Editing, syntax highlighting and live preview are paused. Select Enable editing to make changes.
+已启用分页阅读，编辑、语法高亮和实时预览不可用。仍可查找、换行和复制。	已啟用分頁閱讀，編輯、語法醒目提示與即時預覽無法使用。仍可尋找、換行及複製。	Paged reading is on. Editing, syntax highlighting and live preview are unavailable. You can still search, wrap and copy text.
+PDF 页面无效	PDF 頁面無效	Invalid PDF page.
+PDF 预览超时	PDF 預覽逾時	PDF preview timed out.
+PDF 需要密码，无法预览	PDF 需要密碼，無法預覽	This PDF requires a password and cannot be previewed.
+无法预览此 PDF，文件可能已损坏或加密	無法預覽此 PDF，檔案可能已損毀或加密	Cannot preview this PDF. It may be damaged or encrypted.
+正在读取表格…	正在讀取表格…	Reading table…
+返回首页	返回首頁	First page
+条记录	筆記錄	records
+个字段	個欄位	fields
+已复制单元格	已複製儲存格	Cell copied
+CSV 只读表格	CSV 唯讀表格	Read-only CSV table
+单条记录过长，请切回文本查看	單筆記錄過長，請切回文字檢視	Record too long. Switch to text view.
+表格最多显示 1024 列，请切回文本查看	表格最多顯示 1024 欄，請切回文字檢視	More than 1,024 columns. Switch to text view.
+标签页	分頁	Tabs
+文本处理	文字處理	Text operations
+书签与标记	書籤與標記	Bookmarks and marks
+编辑菜单	編輯選單	Edit menu
+搜索命令	搜尋命令	Search commands
+翻译为	翻譯為	Translate to
+在 Agent 中提问	在 Agent 中提問	Ask in Agent
+正式语气	正式語氣	Make formal
+口语化	口語化	Make conversational
+改写为清晰自然的文字，保留原文语义，只输出改写后的正文	改寫為清晰自然的文字，保留原文語意，只輸出改寫後的內文	Rewrite clearly and naturally, preserving the meaning. Return only the rewritten text.
+改为正式、专业的语气，保留原意和段落，只输出修改后的正文	改為正式、專業的語氣，保留原意和段落，只輸出修改後的內文	Use a formal, professional tone. Preserve the meaning and paragraphs. Return only the edited text.
+改为自然的口语表达，保留原意和段落，只输出修改后的正文	改為自然的口語表達，保留原意和段落，只輸出修改後的內文	Use a natural, conversational tone. Preserve the meaning and paragraphs. Return only the edited text.
+繁体中文	繁體中文	Traditional Chinese
+英语	英語	English
+日语	日語	Japanese
+韩语	韓語	Korean
+法语	法語	French
+德语	德語	German
+西班牙语	西班牙語	Spanish
+意大利语	義大利語	Italian
+葡萄牙语	葡萄牙語	Portuguese
+俄语	俄語	Russian
+阿拉伯语	阿拉伯語	Arabic
+翻译成简体中文，保留段落和格式，只输出译文	翻譯成簡體中文，保留段落和格式，只輸出譯文	Translate into Simplified Chinese. Keep paragraph breaks and formatting. Return only the translation.
+翻译成繁体中文，保留段落和格式，只输出译文	翻譯成繁體中文，保留段落和格式，只輸出譯文	Translate into Traditional Chinese. Keep paragraph breaks and formatting. Return only the translation.
+翻译成英语，保留段落和格式，只输出译文	翻譯成英語，保留段落和格式，只輸出譯文	Translate into English. Keep paragraph breaks and formatting. Return only the translation.
+翻译成日语，保留段落和格式，只输出译文	翻譯成日語，保留段落和格式，只輸出譯文	Translate into Japanese. Keep paragraph breaks and formatting. Return only the translation.
+翻译成韩语，保留段落和格式，只输出译文	翻譯成韓語，保留段落和格式，只輸出譯文	Translate into Korean. Keep paragraph breaks and formatting. Return only the translation.
+翻译成法语，保留段落和格式，只输出译文	翻譯成法語，保留段落和格式，只輸出譯文	Translate into French. Keep paragraph breaks and formatting. Return only the translation.
+翻译成德语，保留段落和格式，只输出译文	翻譯成德語，保留段落和格式，只輸出譯文	Translate into German. Keep paragraph breaks and formatting. Return only the translation.
+翻译成西班牙语，保留段落和格式，只输出译文	翻譯成西班牙語，保留段落和格式，只輸出譯文	Translate into Spanish. Keep paragraph breaks and formatting. Return only the translation.
+翻译成意大利语，保留段落和格式，只输出译文	翻譯成義大利語，保留段落和格式，只輸出譯文	Translate into Italian. Keep paragraph breaks and formatting. Return only the translation.
+翻译成葡萄牙语，保留段落和格式，只输出译文	翻譯成葡萄牙語，保留段落和格式，只輸出譯文	Translate into Portuguese. Keep paragraph breaks and formatting. Return only the translation.
+翻译成俄语，保留段落和格式，只输出译文	翻譯成俄語，保留段落和格式，只輸出譯文	Translate into Russian. Keep paragraph breaks and formatting. Return only the translation.
+翻译成阿拉伯语，保留段落和格式，只输出译文	翻譯成阿拉伯語，保留段落和格式，只輸出譯文	Translate into Arabic. Keep paragraph breaks and formatting. Return only the translation.
+模型无法继续工具调用，请切换到普通对话	模型無法繼續工具呼叫，請切換到一般對話	The model cannot continue using tools. Switch to chat mode.
+AI 工具调用次数已达上限	AI 工具呼叫次數已達上限	The AI tool call limit has been reached.
+模型思考内容过长，请降低思考强度	模型思考內容過長，請降低思考強度	The model exceeded the reasoning limit. Reduce reasoning effort.
+连接尚未释放，请稍后重试	連線尚未釋放，請稍後重試	Previous connections are still closing. Try again shortly.
+AI 返回了无效的工具调用	AI 傳回了無效的工具呼叫	The model returned an invalid tool call.
+模型不支持当前思考模式，请改用自动	模型不支援目前的思考模式，請改用自動	This model does not support the selected reasoning mode. Switch to Auto.
+请先选择文本	請先選取文字	Select text first.
+模型拒绝了请求，未返回可用正文	模型拒絕了請求，未傳回可用正文	The model declined the request and returned no usable text.
+AI 未返回可直接替换的纯文本	AI 未傳回可直接取代的純文字	The model did not return plain text suitable for replacement.
+帮我起草一封邮件，主题是	幫我草擬一封郵件，主題是	Draft an email about
+插入光标处	插入游標處	Insert at cursor
+常用操作	常用操作	Quick actions
+处理选区	處理選取範圍	Editing selection
+对话	對話	Chat
+发送	傳送	Send
+翻译成英语	翻譯成英文	Translate into English
+高	高	High
+工具调用	工具呼叫	Tool calls
+模型仅回复了文字，未修改原文	模型僅回覆了文字，未修改原文	The model replied in chat. No edit was made.
+缓存命中	快取命中	Cached
+较早的消息已移出上下文。	較早的訊息已移出上下文。	Older messages are no longer in context.
+今天想写点什么？	今天想寫點什麼？	What would you like to write?
+开启	開啟	On
+连接 OpenAI 兼容服务或本机 Ollama。对话按文档加密保存在本机。右键快捷操作会直接替换选区，可按 Ctrl+Z 撤销。	連接 OpenAI 相容服務或本機 Ollama。對話依文件加密儲存在本機。右鍵快速操作會直接取代選取範圍，可按 Ctrl+Z 復原。	Connect an OpenAI-compatible service or local Ollama. Chats are encrypted locally per document. Right-click actions replace selected text. Undo with Ctrl+Z.
+起草一封邮件	草擬一封郵件	Draft an email
+切换 Agent 模式	切換 Agent 模式	Toggle Agent mode
+请列出实现以下目标的具体步骤和注意事项	請列出實現以下目標的具體步驟和注意事項	List the steps and considerations for achieving the following goal
+请先打开可编辑的文本	請先開啟可編輯的文字	Open an editable text document first.
+请先选择一段文字	請先選取一段文字	Select a single passage first.
+请在文本编辑器中使用 AI	請在文字編輯器中使用 AI	Use AI in the text editor.
+取消 · Esc	取消 · Esc	Cancel · Esc
+润色选中的内容	潤飾選取的內容	Polish the selection
+生成正则表达式	產生規則運算式	Write a regular expression
+输入消息，Shift+Enter 换行	輸入訊息，Shift+Enter 換行	Message, Shift+Enter for a new line
+思考	思考	Thinking
+思考模式	思考模式	Thinking mode
+替换全文	取代全文	Replace all text
+文件只读或较大，请复制到新笔记	檔案唯讀或較大，請複製到新筆記	For large or read-only files, copy to a new note.
+想如何处理这段文字？	想如何處理這段文字？	How can I help with this text?
+新对话	新對話	New chat
+选区或原文已变化，未应用 AI 结果	選取範圍或原文已變更，未套用 AI 結果	The text or selection changed. The AI result was not applied.
+已取消，原文未更改	已取消，原文未變更	Canceled. Original text kept.
+原文无需更改	原文無需變更	No changes needed.
+允许模型检索选区，并按你的明确指令替换或插入文字。关闭后仅对话。	允許模型搜尋選取範圍，並依你的明確指令取代或插入文字。關閉後僅對話。	Allow searches in selected text and direct edits when explicitly requested. Turn off for chat only.
+正在读取指定行…	正在讀取指定行…	Reading lines…
+正在分析文本…	正在分析文字…	Analyzing text…
+正在检索文本…	正在搜尋文字…	Searching text…
+正在生成…	正在產生…	Generating…
+指令过长，请缩短至 16 KiB 以内	指令過長，請縮短至 16 KiB 以內	Shorten the message to 16 KiB or less.
+制定行动计划	制定行動計畫	Create an action plan
+重新填写	重新填寫	Edit and retry
+自动使用服务默认值。若模型不支持指定的思考强度，请选自动。	自動使用服務預設值。若模型不支援指定的思考強度，請選自動。	Auto uses the service default. Choose Auto if the model does not support the requested level.
+总结这段文字	摘要這段文字	Summarize this passage
+最高	最高	Maximum
+Agent 模式	Agent 模式	Agent mode
+AI 请求异常，请重试	AI 要求異常，請重試	AI request failed. Please retry.
+AI 未返回有效文本，原文未更改	AI 未傳回有效文字，原文未變更	No valid text returned. Original text kept.
+AI 已启用，右键快捷操作会直接替换选区	AI 已啟用，右鍵快速操作會直接取代選取範圍	AI enabled. Right-click actions replace the selected text directly.
+AI 已替换选区，可按 Ctrl+Z 撤销	AI 已取代選取範圍，可按 Ctrl+Z 復原	AI replaced the selection. Undo with Ctrl+Z.
+复制完整回复	複製完整回覆	Copy full reply
+添加星标	加上星號	Add star
+取消星标	移除星號	Remove star
+AI 编辑内容无效或超过 128 KiB，原文未更改	AI 編輯內容無效或超過 128 KiB，原文未變更	The proposed edit was invalid or exceeded 128 KiB. The original text is unchanged.
+每轮只允许一次独立编辑，原文未更改	每輪只允許一次獨立編輯，原文未變更	Only one standalone edit is allowed per turn. The original text is unchanged.
+无法保存对话记录	無法儲存對話記錄	Could not save chat history
+对话记录无法读取，本次仅保留在内存中	無法讀取對話記錄，本次僅保留於記憶體中	Could not read the saved chats. This session will stay in memory only.
+正在读取对话记录…	正在讀取對話記錄…	Loading chats…
+已替换原文	已取代原文	Replaced original text
+已在上方插入	已在上方插入	Inserted above
+已在下方插入	已在下方插入	Inserted below
+已在末尾追加	已在結尾附加	Appended to selection
+已在开头插入	已在開頭插入	Prepended to selection
+已在光标处插入	已在游標處插入	Inserted at cursor
+已撤销 AI 修改	已復原 AI 修改	Undid the AI edit
+原文已发生变化，无法撤销此操作	原文已變更，無法復原此操作	The text changed. This edit can no longer be undone here.
+在下方追加英文翻译	在下方附加英文翻譯	Add English translation below
+在选区下方另起一行追加英文翻译，保留原文	在選取範圍下方另起一行附加英文翻譯，保留原文	Insert an English translation on a new line below the selection. Keep the original.
+润色并替换原文	潤飾並取代原文	Polish and replace the original
+润色选中的文字，保留原意和格式，直接替换原文	潤飾選取的文字，保留原意和格式，直接取代原文	Polish and replace the selected text, keeping its meaning and formatting.
+提取待办事项	擷取待辦事項	Extract action items
+从选区开始	從選取範圍開始	Work with your selection
+告诉我怎么改，修改后可以撤销。	告訴我如何修改，修改後可以復原。	Describe an edit. You can undo it at any time.
+选中文字进行处理，或让我在光标处写入。	選取文字來處理，或讓我在游標處寫入。	Select text to edit, or ask me to write at the cursor.
+直接提问，或选择一条指令。	直接提問，或選擇一個指令。	Ask a question or choose a prompt.
+仅保存在本机 · 当前文档最近 6 个对话	僅儲存在本機 · 目前文件最近 6 個對話	On this device · Last 6 chats for this document
+还没有对话记录	尚無對話記錄	No chats yet
+轮对话	輪對話	turns
+当前对话	目前對話	Current chat
+删除对话	刪除對話	Delete chat
+快捷指令	快速指令	Prompts
+返回对话	返回對話	Back to chat
+对话记录	對話記錄	Chat history
+正在编辑…	正在編輯…	Editing…
+已复制代码	已複製程式碼	Code copied
+思考中…	思考中…	Thinking…
+思考过程	思考過程	Thought process
+待审阅修改	待審閱修改	Pending changes
+已应用修改	已套用修改	Changes applied
+已撤销修改	已復原修改	Changes reverted
+已放弃修改	已放棄修改	Changes discarded
+原文已变更	原文已變更	Document changed
+收起差异	收合差異	Hide diff
+展开差异	展開差異	Show diff
+重新应用	重新套用	Reapply
+应用修改	套用修改	Apply changes
+放弃	放棄	Discard
+撤销修改	復原修改	Undo changes
+已打开	已開啟	Opened
+在新标签打开	在新分頁開啟	Open in new tab
+匹配高亮	符合醒目提示	Matches highlighted
+处	處	matches
+在查找中高亮	在尋找中醒目提示	Highlight in Find
+排查异常与错误	排查異常與錯誤	Investigate errors
+提取关键事件时间线	擷取關鍵事件時間軸	Extract event timeline
+生成匹配正则	產生符合正則	Generate match regex
+检查并整理文档结构	檢查並整理文件結構	Review and organize document
+生成摘要新笔记	產生摘要新筆記	Create summary note
+查找重复或待办项	尋找重複或待辦項目	Find duplicates or TODOs
+大文件只读模式：可检索当前页内容并生成排查建议。	大檔案唯讀模式：可檢索目前頁面內容並產生排查建議。	Large-file read-only mode: inspect the current page and get analysis.
+Agent 可直接读取并修改文档，每次修改支持一步撤销。	Agent 可直接讀取並修改文件，每次修改支援一步復原。	Agent can read and edit the document directly, with one-step undo.
+Agent 可多步分析并生成差异卡片，确认后才写入文档。	Agent 可多步分析並產生差異卡片，確認後才寫入文件。	Agent analyzes in multiple steps and prepares a diff card for review.
+协作编辑当前文档	協作編輯目前文件	Work on this document
+当前模型不支持工具调用，已切换为普通对话	目前模型不支援工具呼叫，已切換為普通對話	This model does not support tool calling; switched to chat.
+已手动停止，保留已完成内容	已手動停止，保留已完成內容	Stopped; keeping completed output.
+已达单轮步数上限	已達單輪步數上限	Step limit reached
+继续执行	繼續執行	Continue
+当前页 · 只读	目前頁面 · 唯讀	Current page · Read-only
+当前文档	目前文件	Document
+自由对话	自由對話	Free chat
+审阅	審閱	Review
+切换审阅后应用 / 自动应用修改	切換審閱後套用 / 自動套用修改	Toggle review-first / auto-apply edits
+文档修改	文件修改	Document edits
+正在思考…	正在思考…	Thinking…
+允许模型多步阅读、搜索并精准编辑文档。关闭后仅问答分析。	允許模型多步閱讀、搜尋並精準編輯文件。關閉後僅問答分析。	Allow multi-step reading, searching, and targeted edits. Off for Q&A only.
+自动应用 Agent 修改	自動套用 Agent 修改	Auto-apply Agent edits
+关闭时先展示差异卡片，确认后才写入；开启后自动写入并保留一键撤销。	關閉時先顯示差異卡片，確認後才寫入；開啟後自動寫入並保留一鍵復原。	When off, review diff cards before applying. When on, apply edits immediately with one-click undo.
+文档超过 2 MiB，已切换为自由对话；选中片段可继续分析	文件超過 2 MiB，已切換為自由對話；選取片段可繼續分析	Document exceeds 2 MiB; switched to free chat. Select a snippet to analyze.
+已应用 AI 修改，可按 Ctrl+Z 或点击撤销	已套用 AI 修改，可按 Ctrl+Z 或點擊復原	AI changes applied. Press Ctrl+Z or click Undo.
+已将修改内容存为新标签	已將修改內容存為新分頁	Saved changes to a new tab
+已在新建标签中打开建议笔记	已在新建分頁中開啟建議筆記	Opened suggested note in a new tab
+AI 步骤记录超出限制	AI 步驟記錄超出限制	Too many AI step records
+AI 步骤摘要过长	AI 步驟摘要過長	AI step summary is too long
+当前修改已处理	目前修改已處理	Change already processed
+目标文档已关闭	目標文件已關閉	Target document was closed
+当前文件不可编辑，请先另存为新笔记	目前檔案不可編輯，請先另存為新筆記	Document is read-only; save changes as a new note.
+原文已发生变化，请查看差异或另存为新笔记	原文已發生變化，請檢視差異或另存為新筆記	Document changed; inspect the diff or save as a new note.
+没有可导出的修改内容	沒有可匯出的修改內容	No changes to export
+文档超过 2 MiB，请先选中部分内容	文件超過 2 MiB，請先選取部分內容	Document exceeds 2 MiB; select a smaller excerpt.
+文档超过 2 MiB，请缩小范围或改为选区模式	文件超過 2 MiB，請縮小範圍或改為選取模式	Document exceeds 2 MiB; switch to Selection scope.
+工具连续执行失败，请调整指令后重试	工具連續執行失敗，請調整指令後重試	Tools failed repeatedly; refine your instruction and retry.
+代码	程式碼	Code
+应用已选	套用已選	Apply selected
+@ 引用	@ 引用	@ Ref
+标签	分頁	Tab
+点击移除引用	點擊移除引用	Click to remove reference
+笔记库	筆記庫	Library
+允许/禁止 Agent 检索整个笔记库	允許/禁止 Agent 檢索整個筆記庫	Allow/disable Agent library search
+允许 Agent 检索笔记库	允許 Agent 檢索筆記庫	Allow Agent library search
+开启后 Agent 可按需搜索和读取受管笔记（不含回收站和外部文件）。	開啟後 Agent 可按需搜尋和讀取受管筆記（不含資源回收筒和外部檔案）。	When on, Agent can search and read managed notes (excluding trash and external files).
+请至少勾选一处修改	請至少勾選一處修改	Select at least one change hunk
+当前文档已在上下文中	目前文件已在上下文中	Current document is already in context
+最多同时引用 5 份文档	最多同時引用 5 份文件	You can attach up to 5 references
+目标标签页已关闭	目標分頁已關閉	Target tab was closed
+未在笔记库中找到该笔记	未在筆記庫中找到該筆記	Note not found in library
+已深度思考（用时 {s} 秒）	已深度思考（用時 {s} 秒）	Thought for {s}s
+已深度思考（用时 {s} 秒 · {n} 步）	已深度思考（用時 {s} 秒 · {n} 步）	Thought for {s}s · {n} steps
+已深度思考	已深度思考	Thought process
+已执行 {n} 步操作	已執行 {n} 步操作	Ran {n} steps
+思考已停止	思考已停止	Thinking stopped
+深度思考	深度思考	Deep Think
+正在思考 · {s} 秒	正在思考 · {s} 秒	Thinking · {s}s
+图片	圖片	Image
+棋盘格	棋盤格	Checkerboard
+切换背景	切換背景	Switch background
+适应窗口	適應視窗	Fit to window
+实际大小	實際大小	Actual size
+适应	適應	Fit
+顺时针旋转	順時針旋轉	Rotate clockwise
+逆时针旋转	逆時針旋轉	Rotate counterclockwise
+水平翻转	水平翻轉	Flip horizontal
+上一张图片	上一張圖片	Previous image
+下一张图片	下一張圖片	Next image
+复制图片	複製圖片	Copy image
+已复制图片到剪贴板	已複製圖片到剪貼簿	Image copied to clipboard
+复制图片失败	複製圖片失敗	Failed to copy image
+当前文档没有可复制的图片	目前文件沒有可複製的圖片	No image available to copy
+已缩放显示	已縮放顯示	Scaled to fit
+动图（首帧）	動圖（首幀）	Animated (first frame)
+当前目录没有其他图片	目前資料夾沒有其他圖片	No other images in this folder
+无法读取目录	無法讀取資料夾	Unable to read folder
+无法解码此图片	無法解碼此圖片	Unable to decode this image
+图片超过 64 MiB 预览上限，请查看 HEX	圖片超過 64 MiB 預覽上限，請檢視 HEX	Image exceeds the 64 MiB preview limit; view as hex
+图片文件为空	圖片檔案為空	Image file is empty
+无法打开图片文件	無法開啟圖片檔案	Unable to open image file
+无法识别图片格式	無法辨識圖片格式	Unable to recognize image format
+暂不支持预览此图片格式	暫不支援預覽此圖片格式	This image format is not supported for preview
+图片头部损坏或超出限制	圖片檔頭損壞或超出限制	Image header is corrupt or exceeds limits
+图片像素数超出预览限制	圖片像素數超出預覽限制	Image dimensions exceed preview limits
+没有可复制的图片内容	沒有可複製的圖片內容	No image data to copy
+图片尺寸无效	圖片尺寸無效	Invalid image dimensions
+图片缓冲区无效	圖片緩衝區無效	Invalid image buffer
+格式化 SVG / XML	格式化 SVG / XML	Format SVG / XML
+压缩 SVG / XML	壓縮 SVG / XML	Minify SVG / XML
+导出 PNG (1x)	匯出 PNG (1x)	Export PNG (1x)
+导出 PNG (2x)	匯出 PNG (2x)	Export PNG (2x)
+导出 PNG (3x)	匯出 PNG (3x)	Export PNG (3x)
+复制 SVG Data URI	複製 SVG Data URI	Copy SVG Data URI
+已复制 SVG Data URI	已複製 SVG Data URI	SVG Data URI copied
+补全 viewBox	補全 viewBox	Add viewBox
+已补全 viewBox	已補全 viewBox	Added viewBox
+SVG 已包含 viewBox	SVG 已包含 viewBox	SVG already has a viewBox
+未找到 <svg> 根标签	找不到 <svg> 根標籤	Root <svg> element not found
+SVG 内容为空	SVG 內容為空	SVG content is empty
+SVG 超过 4 MiB 预览上限	SVG 超過 4 MiB 預覽上限	SVG exceeds the 4 MiB preview limit
+SVG 尺寸无效	SVG 尺寸無效	Invalid SVG size
+SVG 尺寸无效，请检查 width / height / viewBox	SVG 尺寸無效，請檢查 width / height / viewBox	Invalid SVG size; check width, height, or viewBox
+SVG 元素数量超出安全上限	SVG 元素數量超出安全上限	SVG element count exceeds the safety limit
+SVG 渲染失败	SVG 繪製失敗	SVG rendering failed
+SVG 较大，已暂停实时预览。点击刷新以更新	SVG 較大，已暫停即時預覽。點擊重新整理以更新	SVG is large; live preview is paused. Click refresh to update
+局部高清渲染	局部高清繪製	Hi-res viewport tile
+请先打开 SVG 文件	請先開啟 SVG 檔案	Open an SVG file first
+无法分配 SVG 缓冲区	無法配置 SVG 緩衝區	Unable to allocate SVG buffer
+无法分配导出缓冲区	無法配置匯出緩衝區	Unable to allocate export buffer
+PNG 编码失败	PNG 編碼失敗	PNG encoding failed
+XML / SVG 内容为空	XML / SVG 內容為空	XML / SVG content is empty
+XML 文本编码无效	XML 文字編碼無效	Invalid XML text encoding
+关于	關於	About
+关于 FlashNote	關於 FlashNote	About FlashNote
+版本信息	版本資訊	Version info
+软件版本	軟體版本	Version
+系统环境	系統環境	System
+运行模式	執行模式	Mode
+便携模式	可攜模式	Portable mode
+标准模式	標準模式	Standard mode
+目录位置	目錄位置	Locations
+应用数据目录	應用資料目錄	App data folder
+打开目录	開啟目錄	Open folder
+说明与致谢	說明與致謝	About & acknowledgments
+查看快捷键	檢視快速鍵	View shortcuts
+快速记录与文本编辑	快速記錄與文字編輯	Quick notes and text editing
+本地优先的桌面笔记与文本编辑器，支持 Markdown、LaTeX、Mermaid、CSV 表格与可选 WebDAV 同步。	本機優先的桌面筆記與文字編輯器，支援 Markdown、LaTeX、Mermaid、CSV 表格與可選 WebDAV 同步。	A local-first desktop note and text editor supporting Markdown, LaTeX, Mermaid, CSV tables, and optional WebDAV sync.
+基于 Rust 与 GPUI / gpui-component（Apache-2.0）构建，感谢相关开源项目。	基於 Rust 與 GPUI / gpui-component（Apache-2.0）建置，感謝相關開源專案。	Built with Rust and GPUI / gpui-component (Apache-2.0). Thanks to the open-source community.
+已复制路径	已複製路徑	Path copied
+已复制	已複製	Copied
+复制回答	複製回答	Copy reply
+复制代码	複製程式碼	Copy code
+CSV 表格	CSV 表格	CSV table
+表头	表頭	Header
+未选择单元格	未選取儲存格	No cell selected
+应用	套用	Apply
+双击单元格或按 Enter 编辑	按兩下儲存格或按 Enter 編輯	Double-click a cell or press Enter to edit
+编辑表头	編輯表頭	Edit header
+添加行	新增列	Add row
+添加列	新增欄	Add column
+删除列	刪除欄	Delete column
+请选择不同的目标文件名	請選擇不同的目標檔案名稱	Please choose a different target file name
+公网服务须使用 HTTPS，本机和局域网可使用 HTTP	公網服務須使用 HTTPS，本機和區域網路可使用 HTTP	Public endpoints require HTTPS; local and LAN addresses may use HTTP.
+管理员	管理員	Administrator
+以管理员身份保存	以管理員身分儲存	Save as Administrator
+另存为副本…	另存為副本…	Save a copy…
+选择其他位置…	選擇其他位置…	Choose another location…
+FlashNote · 需要管理员权限	FlashNote · 需要管理員權限	FlashNote · Administrator Required
+等待管理员授权…	等待管理員授權…	Waiting for administrator approval…
+没有此文件的写入权限 · 修改已暂存为本机草稿	沒有此檔案的寫入權限 · 修改已暫存為本機草稿	No write permission · Changes kept as a local draft
+无写入权限 · 仅草稿已保存	無寫入權限 · 僅草稿已儲存	Permission denied · Draft saved
+无写入权限 · 未保存	無寫入權限 · 未儲存	Permission denied · Unsaved
+已通过管理员权限保存	已透過管理員權限儲存	Saved with administrator privileges
+已取消管理员授权 · 仅草稿已保存	已取消管理員授權 · 僅草稿已儲存	Elevation cancelled · Draft saved
+已取消管理员授权 · 未保存	已取消管理員授權 · 未儲存	Elevation cancelled · Unsaved
+已取消管理员授权，修改保留在本机草稿	已取消管理員授權，修改保留在本機草稿	Administrator approval cancelled. Changes kept as a local draft.
+当前已以管理员身份运行	目前已以管理員身分執行	Already running as Administrator
+请先使用另存为指定文件路径	請先使用另存新檔指定檔案路徑	Use Save As to choose a file path first.
+管理员保存前	管理員儲存前	Before elevated save
+管理员保存失败 · {}	管理員儲存失敗 · {}	Elevated save failed · {}
+没有写入“{}”的权限。\n当前修改已保留为本机草稿，是否以管理员身份保存？	沒有寫入“{}”的權限。\n目前修改已保留為本機草稿，是否以管理員身分儲存？	Permission denied for “{}”.\nYour changes are kept as a local draft. Save as Administrator?
+没有写入“{}”的权限。\n是否以管理员身份保存？	沒有寫入“{}”的權限。\n是否以管理員身分儲存？	Permission denied for “{}”.\nSave as Administrator?
+没有写入“{}”的权限。\n是否以管理员身份另存到此位置？	沒有寫入“{}”的權限。\n是否以管理員身分另存到此位置？	Permission denied for “{}”.\nSave a copy here as Administrator?
+没有在“{}”创建文件的权限。\n是否以管理员身份创建此文件？	沒有在“{}”建立檔案的權限。\n是否以管理員身分建立此檔案？	Permission denied to create “{}”.\nCreate this file as Administrator?
+已具备管理员权限但仍被拒绝写入，可能受系统或安全软件保护	已具備管理員權限但仍被拒絕寫入，可能受系統或安全軟體保護	Write denied even as Administrator. The file may be protected by the system or security software.
+管理员权限仍无法写入 · 仅草稿已保存	管理員權限仍無法寫入 · 僅草稿已儲存	Still denied as Administrator · Draft saved
+管理员权限仍无法写入 · 未保存	管理員權限仍無法寫入 · 未儲存	Still denied as Administrator · Unsaved
+已以管理员身份尝试，仍无法写入（可能受系统或安全软件保护），请另存为副本 · {}	已以管理員身分嘗試，仍無法寫入（可能受系統或安全軟體保護），請另存為副本 · {}	Write was still denied as Administrator (may be protected by the system or security software). Save a copy instead · {}
+等待授权期间原文件已被修改，未覆盖原件，请先比较差异	等待授權期間原始檔案已被修改，未覆蓋原件，請先比較差異	The file changed while waiting for approval. The original was not overwritten; compare differences first.
+文件正被其他程序占用 · 仅草稿已保存	檔案正被其他程式佔用 · 僅草稿已儲存	File in use · Draft saved
+文件正被其他程序占用 · 未保存	檔案正被其他程式佔用 · 未儲存	File in use · Unsaved
+文件正被其他程序占用，原件未修改 · {}	檔案正被其他程式佔用，原件未修改 · {}	The file is in use by another program; the original was not modified · {}
+提权写入进程已提前退出	提權寫入處理程序已提前退出	The elevated writer exited unexpectedly.
+等待提权写入进程超时	等待提權寫入處理程序逾時	Timed out waiting for the elevated writer.
+提权写入通道意外断开	提權寫入通道意外中斷	The elevated writer pipe disconnected unexpectedly.
+无法向提权写入通道发送数据	無法向提權寫入通道傳送資料	Could not send data to the elevated writer pipe.
+无法验证提权写入进程身份	無法驗證提權寫入處理程序身分	Could not verify the elevated writer process identity.
+提权写入令牌校验失败	提權寫入權杖驗證失敗	Elevated writer token verification failed.
+写入请求头过大	寫入要求標頭過大	Elevated write request header is too large.
+无效的提权写入响应	無效的提權寫入回應	Invalid response from the elevated writer.
+无法创建提权通信管道：{}	無法建立提權通訊管道：{}	Could not create elevated pipe: {}
+无法启动管理员写入进程：{}	無法啟動管理員寫入處理程序：{}	Could not launch elevated writer: {}
+未能获取管理员写入进程句柄	未能取得管理員寫入處理程序控制代碼	Could not obtain the elevated writer process handle.
+AI 账户余额不足，请充值后重试	AI 帳戶餘額不足，請儲值後重試	Insufficient AI account balance. Please top up and try again.
+皮可 AI	皮可 AI	Piccc AI
+退出并吊销密钥	登出並撤銷金鑰	Sign out and revoke key
+切换到自定义服务	切換至自訂服務	Switch to custom service
+自定义服务	自訂服務	Custom service
+AI 模型设置…	AI 模型設定…	AI model settings…
+退出皮可 AI 登录并清除本机授权密钥？	登出皮可 AI 並清除本機授權金鑰？	Sign out of Piccc AI and remove the local authorization key?
+已退出皮可 AI 并清除本机密钥	已登出皮可 AI 並清除本機金鑰	Signed out of Piccc AI and cleared the local key.
+已切换模型为 {}	已切換模型為 {}	Switched model to {}
+搜索字体…	搜尋字型…	Search fonts…
+等宽	等寬	Monospace
+未安装	未安裝	Not installed
+启用全局唤出 / 隐藏窗口	啟用全域喚出 / 隱藏視窗	Enable global show / hide window
+全局唤出快捷键	全域喚出快速鍵	Global show/hide shortcut
+支持字母、数字、Space、F1–F12。窗口在前台时再按一次可收起到托盘。	支援字母、數字、Space、F1–F12。視窗在前景時再按一次可收合至系統列。	Supports letters, digits, Space, and F1–F12. Press again while focused to hide to tray.
+唤出快捷键与快捷速记快捷键不能相同	喚出快速鍵與快速筆記快速鍵不能相同	Show/hide shortcut and quick note shortcut must be different.
+唤出主窗口快捷键注册失败 · {}	喚出主視窗快速鍵註冊失敗 · {}	Failed to register show/hide hotkey · {}
+快捷速记快捷键注册失败 · {}	快速筆記快速鍵註冊失敗 · {}	Failed to register quick note hotkey · {}
+全局快捷键示例 Ctrl+Alt+F 或 Alt+Space	全域快速鍵示例 Ctrl+Alt+F 或 Alt+Space	Example global shortcut: Ctrl+Alt+F or Alt+Space
+请组合使用修饰键和字母、数字、Space 或 F1–F12	請組合使用修飾鍵和字母、數字、Space 或 F1–F12	Combine a modifier key with a letter, digit, Space, or F1–F12.
+前往后台运行设置	前往背景執行設定	Background settings
+唤出窗口	喚出視窗	Show/hide window
+快捷速记	快速筆記	Quick note
+Ctrl + 单击打开图片	Ctrl + 按一下開啟圖片	Ctrl + click to open image
+找不到图片文件	找不到圖片檔案	Image file not found
+未找到图片文件	未找到圖片檔案	Image file not found
+用系统默认应用打开	使用系統預設應用程式開啟	Open with default app
+无法预览此图片	無法預覽此圖片	Cannot preview this image
+无法读取图片	無法讀取圖片	Cannot read image
+图片过大，请按 Ctrl+单击打开	圖片過大，請按 Ctrl+按一下開啟	Image is too large; Ctrl+click to open
+图片尺寸超出预览限制	圖片尺寸超出預覽限制	Image dimensions exceed preview limit
+仅支持打开本机图片文件	僅支援開啟本機圖片檔案	Only local image files can be opened
+未能使用系统默认应用打开图片	未能使用系統預設應用程式開啟圖片	Could not open image with default app
+强 ETag 条件写	強 ETag 條件寫入	Strong ETag conditional writes
+兼容模式（弱 ETag）	相容模式（弱 ETag）	Compatibility mode (weak ETag)
+兼容模式	相容模式	Compatibility mode
+正在测试 WebDAV 连接与兼容能力…	正在測試 WebDAV 連線與相容能力…	Testing WebDAV connection and compatibility…
+正在连接 WebDAV…	正在連線 WebDAV…	Connecting to WebDAV…
+正在扫描远端目录…	正在掃描遠端目錄…	Scanning remote folder…
+正在写入同步索引…	正在寫入同步索引…	Writing sync index…
+已启用双向同步	已啟用雙向同步	Two-way sync enabled
+连接已验证，请预览后启用	連線已驗證，請預覽後啟用	Verified — preview to enable
+未连接	未連線	Not connected
+上次同步	上次同步	Last synced
+自动同步间隔	自動同步間隔	Auto-sync interval
+1 分钟	1 分鐘	1 minute
+5 分钟	5 分鐘	5 minutes
+15 分钟	15 分鐘	15 minutes
+仅手动	僅手動	Manual only
+支持坚果云（https://dav.jianguoyun.com/dav/）、Nextcloud、群晖 NAS、Alist 等主流 WebDAV 服务。	支援堅果雲（https://dav.jianguoyun.com/dav/）、Nextcloud、群暉 NAS、Alist 等主流 WebDAV 服務。	Supports Jianguoyun (https://dav.jianguoyun.com/dav/), Nextcloud, Synology NAS, Alist, and other WebDAV servers.
+检测到远端存在旧版同步目录（.flashnote-v1），已保留未修改，不会影响当前同步。	偵測到遠端存在舊版同步目錄（.flashnote-v1），已保留未修改，不會影響目前同步。	Detected a legacy sync folder (.flashnote-v1) on the server. It was left untouched and will not affect current sync.
+读取笔记附件列表失败，已保留本机版本 · {e:#}	讀取筆記附件清單失敗，已保留本機版本 · {e:#}	Failed to read note attachments; kept local version · {e:#}
+MSIX 安装版	MSIX 安裝版	MSIX installation
+独立运行	獨立執行	Standalone
+刷新状态	重新整理狀態	Refresh
+关联格式	關聯格式	File associations
+已设为默认	已設為預設	Default
+未设为默认	未設為預設	Not default
+在 Windows 设置中管理默认应用	在 Windows 設定中管理預設應用程式	Manage default apps in Windows
+MSIX 安装版已向 Windows 注册下列格式与图标。点击按钮前往系统「默认应用」即可逐项设为默认，切回本窗口自动刷新。	MSIX 安裝版已向 Windows 註冊下列格式與圖示。點擊按鈕前往系統「預設應用程式」即可逐項設為預設，切回本視窗自動重新整理。	MSIX registers these formats and icons with Windows. Open Default apps to choose FlashNote for each type; returning here refreshes status automatically.
+便携模式默认不写入注册表。勾选需要的格式并应用后，将在当前用户注册候选关联，随后可在 Windows 默认应用中设为默认；换盘或停用前可一键清除。	可攜模式預設不寫入登錄檔。勾選需要的格式並套用後，將在目前使用者註冊候選關聯，隨後可在 Windows 預設應用程式中設為預設；搬移或停用前可一鍵清除。	Portable mode does not touch the registry by default. Check formats and apply to register candidates for this user, then pick defaults in Windows Settings; clear anytime before moving.
+搜索扩展名，例如 .md	搜尋副檔名，例如 .md	Search extension, e.g. .md
+添加扩展名，例如 .log2	新增副檔名，例如 .log2	Add extension, e.g. .log2
+添加格式	新增格式	Add format
+应用关联设置	套用關聯設定	Apply associations
+清除全部本机关联	清除全部本機關聯	Clear local associations
+有未应用的更改	有未套用的變更	Unapplied changes
+发现其他应用创建的文件关联，请先检查系统注册表后再应用。	發現其他應用程式建立的檔案關聯，請先檢查系統登錄檔後再套用。	File associations owned by another app were detected. Review them before applying.
+当前电脑已有另一路径的 FlashNote 注册了文件关联（{other}），请先在原位置清除后再操作。	目前電腦已有另一路徑的 FlashNote 註冊了檔案關聯（{other}），請先在原位置清除後再操作。	Another FlashNote copy ({other}) already registered associations. Clear them from that folder first.
+文本文档	文字文件	Text documents
+配置与数据	設定與資料	Config & data
+代码与网页	程式碼與網頁	Code & web
+自定义格式	自訂格式	Custom formats
+取消全选	取消全選	Clear all
+已注册	已註冊	Registered
+未指定	未指定	Not set
+没有匹配的格式。	沒有相符的格式。	No matching formats.
+Windows 11 新版右键菜单「使用FlashNote打开」已随 MSIX 安装自动集成，卸载时自动移除。	Windows 11 新版右鍵選單「使用 FlashNote 開啟」已隨 MSIX 安裝自動整合，解除安裝時自動移除。	The Windows 11 “Open with FlashNote” context menu is integrated automatically by MSIX and removed on uninstall.
+Windows 11 新版右键菜单仅支持 Windows 11。	Windows 11 新版右鍵選單僅支援 Windows 11。	The modern context menu requires Windows 11.
+文件资源管理器右键菜单由 MSIX 安装版提供，便携模式不写入右键菜单项。	檔案總管右鍵選單由 MSIX 安裝版提供，可攜模式不寫入右鍵選單項目。	The Explorer context menu is provided by the MSIX package. Portable mode does not register context menus.
+命令行别名	命令列別名	Command-line alias
+MSIX 安装版提供 flashnote.exe 命令别名，可在 Windows「应用执行别名」中开关。	MSIX 安裝版提供 flashnote.exe 命令別名，可在 Windows「應用程式執行別名」中開關。	MSIX includes the flashnote.exe alias, which can be toggled in Windows App execution aliases.
+打开应用执行别名设置	開啟應用程式執行別名設定	Open app execution alias settings
+商店版由 Windows 与 Microsoft Store 自动管理此集成项。	商店版由 Windows 與 Microsoft Store 自動管理此整合項目。	This integration is managed automatically by Windows and Microsoft Store.
+已加入 {ext}，点击「应用关联设置」生效	已加入 {ext}，點擊「套用關聯設定」生效	Added {ext}. Click Apply associations to register.
+已更新关联格式，可在 Windows 默认应用中设为默认	已更新關聯格式，可在 Windows 預設應用程式中設為預設	Associations updated. Choose defaults in Windows Settings.
+已清除全部本机关联	已清除全部本機關聯	Cleared all local associations.
+开机静默启动	開機靜默啟動	Start silently at login
+正在检测开机启动状态…	正在檢查開機啟動狀態…	Checking startup status…
+开机登录 Windows 后自动在系统托盘启动，不弹出主窗口。	開機登入 Windows 後自動在系統匣啟動，不彈出主視窗。	Start in the system tray after signing in to Windows, without showing the main window.
+已在 Windows 启动设置中禁用，请前往系统设置重新开启。	已在 Windows 啟動設定中停用，請前往系統設定重新開啟。	Disabled in Windows Startup settings. Re-enable it in Settings.
+打开 Windows 启动设置	開啟 Windows 啟動設定	Open Windows Startup settings
+受系统策略限制，无法启用开机静默启动。	受系統原則限制，無法啟用開機靜默啟動。	Blocked by system policy. Cannot enable startup.
+已由系统策略强制启用开机启动。	已由系統原則強制啟用開機啟動。	Enabled by system policy.
+当前开机启动指向其他位置：{path}	目前開機啟動指向其他位置：{path}	Startup currently points elsewhere: {path}
+切换为当前目录	切換為目前目錄	Switch to this folder
+已开启开机静默启动	已開啟開機靜默啟動	Silent startup enabled.
+已关闭开机静默启动	已關閉開機靜默啟動	Silent startup disabled.
+已在 Windows 启动设置中禁用，请前往系统设置重新开启	已在 Windows 啟動設定中停用，請前往系統設定重新開啟	Disabled in Windows Startup settings. Re-enable it in Settings.
+受系统策略限制，无法修改开机启动设置	受系統原則限制，無法修改開機啟動設定	Blocked by system policy. Cannot change startup.
+请输入要添加的文件扩展名，例如 .log2	請輸入要新增的副檔名，例如 .log2	Enter a file extension to add, e.g. .log2.
+扩展名长度需在 1 到 23 个字符之间。	副檔名長度需在 1 到 23 個字元之間。	Extensions must be between 1 and 23 characters.
+扩展名仅支持英文字母、数字、下划线或连字符，且须以字母或数字开头。	副檔名僅支援英文字母、數字、底線或連字號，且須以字母或數字開頭。	Use ASCII letters, digits, underscores, or hyphens, starting with a letter or digit.
+出于安全考虑，不允许关联可执行、脚本或系统扩展名。	基於安全考量，不允許關聯可執行、指令碼或系統副檔名。	Executable, script, and system extensions cannot be associated for safety.
+无法查询开机启动状态：{e}	無法查詢開機啟動狀態：{e}	Could not query startup status: {e}
+无法获取开机启动任务：{e}	無法取得開機啟動工作：{e}	Could not retrieve startup task: {e}
+无法启用开机静默启动：{e}	無法啟用開機靜默啟動：{e}	Could not enable silent startup: {e}
+无法关闭开机静默启动：{e}	無法關閉開機靜默啟動：{e}	Could not disable silent startup: {e}
+搜索命令或快捷键	搜尋命令或快速鍵	Search commands or shortcuts
+按键筛选	按鍵篩選	Filter by key
+全部	全部	All
+已绑定	已綁定	Bound
+已修改	已修改	Modified
+全部恢复默认	全部還原預設	Reset all
+点击快捷键即可直接按键录制，无需手动输入。	點擊快速鍵即可直接按鍵錄製，無需手動輸入。	Click a shortcut to record keys directly. No manual typing needed.
+请按下要筛选的组合键 · Esc 取消	請按下要篩選的組合鍵 · Esc 取消	Press a shortcut to filter · Esc to cancel
+请按下快捷键…	請按下快速鍵…	Press shortcut…
+未设置	未設定	Not set
+录制快捷键	錄製快速鍵	Record shortcut
+清除快捷键	清除快速鍵	Clear shortcut
+恢复默认	還原預設	Reset to default
+恢复默认（未设置）	還原預設（未設定）	Reset to default (unbound)
+按下组合键立即生效 · Esc 取消 · Backspace 清除	按下組合鍵立即生效 · Esc 取消 · Backspace 清除	Applies immediately · Esc to cancel · Backspace to clear
+替换并解绑原项	替換並解除原綁定	Replace
+清除筛选	清除篩選	Clear filter
+未找到匹配的快捷键	找不到符合的快速鍵	No matching shortcuts
+全局唤出窗口	全域喚出視窗	Global show/hide window
+全局快捷速记	全域快速筆記	Global quick note
+应用内快捷键	應用程式內快速鍵	In-app shortcuts
+窗口与设置	視窗與設定	Window & settings
+已生效	已生效	Active
+注册失败	註冊失敗	Registration failed
+Markdown	Markdown	Markdown
+格式化 JSON / SVG / XML	格式化 JSON / SVG / XML	Format JSON / SVG / XML
+压缩 JSON / SVG / XML	壓縮 JSON / SVG / XML	Minify JSON / SVG / XML
+与「{}」冲突	與「{}」衝突	Conflicts with "{}"
+已清除快捷键	已清除快速鍵	Shortcut cleared.
+已清除全局快捷键	已清除全域快速鍵	Global shortcut cleared.
+已恢复默认快捷键	已還原預設快速鍵	Shortcut reset to default.
+已恢复全部默认快捷键	已還原全部預設快速鍵	All shortcuts reset to default.
+已替换快捷键	已替換快速鍵	Shortcut replaced.
+全局快捷键已更新	全域快速鍵已更新	Global shortcut updated.
+恢复全部快捷键为默认设置？	還原全部快速鍵為預設設定？	Reset all shortcuts to their defaults?
+应用内快捷键不能包含 Win 键	應用程式內快速鍵不能包含 Win 鍵	In-app shortcuts cannot use the Win key.
+请搭配 Ctrl、Alt 或使用功能键 F1–F24	請搭配 Ctrl、Alt 或使用功能鍵 F1–F24	Use Ctrl, Alt, or a function key (F1–F24).
+请避开输入法切换快捷键	請避開輸入法切換快速鍵	Avoid input method switching shortcuts.
+该组合为系统保留快捷键	該組合為系統保留快速鍵	This shortcut is reserved by the system.
+该组合为系统编辑保留快捷键	該組合為系統編輯保留快速鍵	This shortcut is reserved for text editing.
+全局快捷键至少需要一个修饰键（Ctrl、Alt、Shift 或 Win）	全域快速鍵至少需要一個修飾鍵（Ctrl、Alt、Shift 或 Win）	Global shortcuts require at least one modifier (Ctrl, Alt, Shift, or Win).
+不能仅使用 Shift 搭配普通字符键作为全局快捷键	不能僅使用 Shift 搭配一般字元鍵作為全域快速鍵	Global shortcuts cannot use Shift alone with a character key.
+快捷键不能为空	快速鍵不能為空	Shortcut cannot be empty.
+快捷键包含重复的 Ctrl 修饰键	快速鍵包含重複的 Ctrl 修飾鍵	Duplicate Ctrl modifier in shortcut.
+快捷键包含重复的 Alt 修饰键	快速鍵包含重複的 Alt 修飾鍵	Duplicate Alt modifier in shortcut.
+快捷键包含重复的 Shift 修饰键	快速鍵包含重複的 Shift 修飾鍵	Duplicate Shift modifier in shortcut.
+快捷键包含重复的 Win 修饰键	快速鍵包含重複的 Win 修飾鍵	Duplicate Win modifier in shortcut.
+请继续按下主键，不能只包含修饰键	請繼續按下主鍵，不能只包含修飾鍵	Press a main key; modifiers alone are not valid.
+不支持的按键：{}	不支援的按鍵：{}	Unsupported key: {}
+热键线程已停止	熱鍵執行緒已停止	Hotkey thread has stopped.
+热键线程启动失败	熱鍵執行緒啟動失敗	Failed to start hotkey thread.
+热键线程启动失败：{}	熱鍵執行緒啟動失敗：{}	Failed to start hotkey thread: {}
+点击快捷键框直接按下组合键，支持字母、数字、方向键、符号键与 F1–F24。窗口在前台时再按一次可收起到托盘。	點擊快速鍵框直接按下組合鍵，支援字母、數字、方向鍵、符號鍵與 F1–F24。視窗在前景時再按一次可收合至系統列。	Click the shortcut box and press a key combination. Supports letters, numbers, arrows, symbols, and F1–F24. Press again when active to hide to tray.
+新建	新建	New
+打开文件	開啟檔案	Open file
+笔记侧栏	筆記側欄	Notes sidebar
+查找字节	尋找位元組	Find bytes
+查找替换	尋找與取代	Find & replace
+Markdown 分栏预览	Markdown 分欄預覽	Markdown split preview
+点击复制结果 · {} 替换选区	點擊複製結果 · {} 取代選取	Click to copy · {} to replace selection
+点击复制结果	點擊複製結果	Click to copy

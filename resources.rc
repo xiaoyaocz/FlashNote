@@ -1,0 +1,40 @@
+#pragma code_page(65001)
+1 ICON "packaging/FlashNote.ico"
+// File associations reference these group IDs, independent of resource order.
+101 ICON "packaging/icons/txt.ico"
+102 ICON "packaging/icons/text.ico"
+103 ICON "packaging/icons/log.ico"
+104 ICON "packaging/icons/ini.ico"
+105 ICON "packaging/icons/cfg.ico"
+106 ICON "packaging/icons/conf.ico"
+107 ICON "packaging/icons/md.ico"
+108 ICON "packaging/icons/markdown.ico"
+109 ICON "packaging/icons/json.ico"
+110 ICON "packaging/icons/xml.ico"
+111 ICON "packaging/icons/yaml.ico"
+112 ICON "packaging/icons/yml.ico"
+113 ICON "packaging/icons/toml.ico"
+114 ICON "packaging/icons/csv.ico"
+115 ICON "packaging/icons/tsv.ico"
+116 ICON "packaging/icons/code.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,3,7,0
+PRODUCTVERSION 1,3,7,0
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404b0"
+    BEGIN
+      VALUE "FileDescription", "FlashNote\0"
+      VALUE "ProductName", "FlashNote\0"
+      VALUE "FileVersion", "1.3.7\0"
+      VALUE "OriginalFilename", "FlashNote.exe\0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x804, 1200
+  END
+END

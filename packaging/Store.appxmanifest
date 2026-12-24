@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+         xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+         xmlns:uap5="http://schemas.microsoft.com/appx/manifest/uap/windows10/5"
+         xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
+         xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+         xmlns:com="http://schemas.microsoft.com/appx/manifest/com/windows10"
+         xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
+         xmlns:desktop4="http://schemas.microsoft.com/appx/manifest/desktop/windows10/4"
+         xmlns:desktop5="http://schemas.microsoft.com/appx/manifest/desktop/windows10/5"
+         IgnorableNamespaces="uap uap5 uap10 rescap com desktop desktop4 desktop5">
+
+  <Identity Name="@PACKAGE_NAME@"
+            Publisher="@PUBLISHER@"
+            Version="@VERSION@"
+            ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>FlashNote</DisplayName>
+    <PublisherDisplayName>@PUBLISHER_DISPLAY_NAME@</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+
+  <Resources>
+    <Resource Language="zh-CN" />
+    <Resource Language="zh-TW" />
+    <Resource Language="en-US" />
+  </Resources>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop"
+                        MinVersion="10.0.19045.0"
+                        MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+
+  <Applications>
+    <Application Id="FlashNote"
+                 Executable="FlashNote.exe"
+                 EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="FlashNote"
+                          Description="快速记录、Markdown 与多标签文本编辑"
+                          BackgroundColor="transparent"
+                          Square150x150Logo="Assets\Square150x150Logo.png"
+                          Square44x44Logo="Assets\Square44x44Logo.png">
+        <uap:DefaultTile Wide310x150Logo="Assets\Wide310x150Logo.png" />
+      </uap:VisualElements>
+
+      <Extensions>
+        <!-- Windows 11 modern File Explorer context menu -->
+        <com:Extension Category="windows.comServer">
+          <com:ComServer>
+            <com:SurrogateServer DisplayName="FlashNote">
+              <com:Class Id="818E7161-859C-4FC4-A61A-DDF12EF0D8B3"
+                         Path="flash_shell.dll"
+                         ThreadingModel="STA" />
+            </com:SurrogateServer>
+          </com:ComServer>
+        </com:Extension>
+        <desktop4:Extension Category="windows.fileExplorerContextMenus">
+          <desktop4:FileExplorerContextMenus>
+            <desktop5:ItemType Type="*">
+              <desktop5:Verb Id="OpenWithFlashNote"
+                             Clsid="818E7161-859C-4FC4-A61A-DDF12EF0D8B3" />
+            </desktop5:ItemType>
+          </desktop4:FileExplorerContextMenus>
+        </desktop4:Extension>
+
+        <!-- File type associations (candidates in Windows Default Apps) -->
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="flashnote-txt">
+            <uap:DisplayName>Text Document</uap:DisplayName>
+            <uap:Logo>Assets\File-txt.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.txt</uap:FileType>
+              <uap:FileType>.text</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="flashnote-md">
+            <uap:DisplayName>Markdown Document</uap:DisplayName>
+            <uap:Logo>Assets\File-md.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.md</uap:FileType>
+              <uap:FileType>.markdown</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="flashnote-json">
+            <uap:DisplayName>JSON File</uap:DisplayName>
+            <uap:Logo>Assets\File-json.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.json</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="flashnote-log">
+            <uap:DisplayName>Log File</uap:DisplayName>
+            <uap:Logo>Assets\File-log.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.log</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="flashnote-ini">
+            <uap:DisplayName>Configuration File</uap:DisplayName>
+            <uap:Logo>Assets\File-ini.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.ini</uap:FileType>
+              <uap:FileType>.cfg</uap:FileType>
+              <uap:FileType>.conf</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="flashnote-xml">
+            <uap:DisplayName>XML File</uap:DisplayName>
+            <uap:Logo>Assets\File-xml.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.xml</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="flashnote-yaml">
+            <uap:DisplayName>YAML File</uap:DisplayName>
+            <uap:Logo>Assets\File-yaml.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.yaml</uap:FileType>
+              <uap:FileType>.yml</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="flashnote-toml">
+            <uap:DisplayName>TOML File</uap:DisplayName>
+            <uap:Logo>Assets\File-toml.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.toml</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="flashnote-csv">
+            <uap:DisplayName>Data Table File</uap:DisplayName>
+            <uap:Logo>Assets\File-csv.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.csv</uap:FileType>
+              <uap:FileType>.tsv</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation">
+          <uap:FileTypeAssociation Name="flashnote-code">
+            <uap:DisplayName>Source Code File</uap:DisplayName>
+            <uap:Logo>Assets\File-code.png</uap:Logo>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.svg</uap:FileType>
+              <uap:FileType>.html</uap:FileType>
+              <uap:FileType>.htm</uap:FileType>
+              <uap:FileType>.css</uap:FileType>
+              <uap:FileType>.js</uap:FileType>
+              <uap:FileType>.jsx</uap:FileType>
+              <uap:FileType>.ts</uap:FileType>
+              <uap:FileType>.tsx</uap:FileType>
+              <uap:FileType>.rs</uap:FileType>
+              <uap:FileType>.py</uap:FileType>
+              <uap:FileType>.go</uap:FileType>
+              <uap:FileType>.c</uap:FileType>
+              <uap:FileType>.cpp</uap:FileType>
+              <uap:FileType>.h</uap:FileType>
+              <uap:FileType>.hpp</uap:FileType>
+              <uap:FileType>.java</uap:FileType>
+              <uap:FileType>.cs</uap:FileType>
+              <uap:FileType>.lua</uap:FileType>
+              <uap:FileType>.php</uap:FileType>
+              <uap:FileType>.dart</uap:FileType>
+              <uap:FileType>.sql</uap:FileType>
+              <uap:FileType>.sh</uap:FileType>
+              <uap:FileType>.ps1</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+
+        <!-- App execution alias -->
+        <uap5:Extension Category="windows.appExecutionAlias">
+          <uap5:AppExecutionAlias uap10:Subsystem="windows">
+            <uap5:ExecutionAlias Alias="flashnote.exe" />
+          </uap5:AppExecutionAlias>
+        </uap5:Extension>
+
+        <!-- Optional silent auto-start to system tray (disabled by default) -->
+        <desktop:Extension Category="windows.startupTask"
+                           Executable="FlashNote.exe"
+                           EntryPoint="Windows.FullTrustApplication"
+                           uap10:Parameters="--silent">
+          <desktop:StartupTask TaskId="FlashNoteStartup"
+                               Enabled="false"
+                               DisplayName="FlashNote" />
+        </desktop:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+</Package>

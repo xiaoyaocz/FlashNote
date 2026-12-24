@@ -1,0 +1,27 @@
+name: Feature Request / 功能建议
+description: Suggest a new feature or improvement for FlashNote / 提出新功能或改进建议
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use Case / 使用场景与痛点
+      description: What problem are you trying to solve? / 你希望解决什么问题？
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution / 期望的交互或方案
+      description: Describe how you'd like it to work / 描述你期望的行为或界面设计
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives / 备选方案或补充说明（可选）
+    validations:
+      required: false

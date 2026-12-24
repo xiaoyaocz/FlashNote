@@ -1,0 +1,28 @@
+[package]
+name = "flash-sync"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT"
+repository = "https://github.com/xiaoyaocz/FlashNote"
+description = "WebDAV bidirectional sync engine with strong ETag conditional writes and conflict handling for FlashNote"
+
+[workspace]
+
+[dependencies]
+anyhow = "1"
+hex = "0.4"
+quick-xml = { version = "0.38", features = ["serialize"] }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls-native-roots"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+url = "2"
+uuid = { version = "1", features = ["v4", "v5", "serde"] }
+
+[dev-dependencies]
+tiny_http = "0.12"
+
+[profile.dev]
+debug = 0
