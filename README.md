@@ -60,7 +60,7 @@
 ## 📦 安装与系统要求
 
 - **系统要求**：Windows 10 22H2（内部版本 19045）及以上或 Windows 11（仅 **x64**），需兼容 Direct3D 11。
-- **MSIX 安装版**：通过 [Microsoft Store](https://apps.microsoft.com/detail/9NNSSB67QXLM) 分发并由微软官方签名（包含 Windows 11 新版右键菜单、38 种安全文件关联候选、`flashnote.exe` 执行别名与开机静默启动任务，卸载自动清理系统集成）。
+- **MSIX 安装版**：推荐通过 [Microsoft Store](https://apps.microsoft.com/detail/9NNSSB67QXLM) 安装，由微软官方签名并自动更新（包含 Windows 11 新版右键菜单、38 种安全文件关联候选、`flashnote.exe` 执行别名与开机静默启动任务，卸载自动清理系统集成）。若从 [GitHub Releases](https://github.com/xiaoyaocz/FlashNote/releases) 下载自签名 MSIX，**首次**需将同版本 `.cer` 公钥证书导入本机「受信任的人（Trusted People）」后再双击安装。
 - **便携版**：从 [GitHub Releases](https://github.com/xiaoyaocz/FlashNote/releases) 下载 ZIP 并完整解压，保留同目录的 `VCRUNTIME140.dll` 与 `portable.flag` 即可运行，数据存于 `Notes/` 与 `Data/`；默认不写入注册表，可在设置中按需管理关联格式（含自定义安全扩展名与一键清除）及开机静默启动。
 
 <details>

@@ -60,7 +60,7 @@ Built with **Rust**, **GPUI Kit** native GPU rendering, and Windows Fluent desig
 ## 📦 Installation & Requirements
 
 - **Requirements**: Windows 10 22H2 (build 19045) or later, or Windows 11 (**x64** only), with a Direct3D 11–capable GPU.
-- **MSIX Package**: Distributed and signed via [Microsoft Store](https://apps.microsoft.com/detail/9NNSSB67QXLM) (includes the Windows 11 modern context menu, 38 safe file-type association candidates, the `flashnote.exe` alias, and silent startup task; uninstall cleans up integration automatically).
+- **MSIX Package**: Recommended via [Microsoft Store](https://apps.microsoft.com/detail/9NNSSB67QXLM) with official Microsoft signing and automatic updates (includes the Windows 11 modern context menu, 38 safe file-type association candidates, the `flashnote.exe` alias, and silent startup task; uninstall cleans up integration automatically). If installing the self-signed MSIX from [GitHub Releases](https://github.com/xiaoyaocz/FlashNote/releases), import the accompanying `.cer` public certificate into **Local Computer → Trusted People** once before installing.
 - **Portable ZIP**: Download from [GitHub Releases](https://github.com/xiaoyaocz/FlashNote/releases), extract completely, and keep `VCRUNTIME140.dll` and `portable.flag` beside `FlashNote.exe`. Stores data in `Notes/` and `Data/`, leaves the registry untouched by default, and supports opt-in format associations (incl. custom safe extensions and one-click clear) and silent startup from Settings.
 
 <details>

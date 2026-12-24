@@ -29,10 +29,19 @@ pwsh.exe -NoLogo -NoProfile -File .\packaging\Build-Windows.ps1 -AppPath .\targe
 ## 本地侧载测试与 WACK 预检
 
 ```powershell
+# 生成/复用本机 10 年期自签名证书（仅签外层 MSIX，不影响 exe 与便携版）
 pwsh.exe -NoLogo -NoProfile -File .\packaging\Build-Windows.ps1 -SelfSignTest
+
+# 或指定已有 PFX 证书文件（用于 CI 或固定侧载证书）
+pwsh.exe -NoLogo -NoProfile -File .\packaging\Build-Windows.ps1 -SigningPfxPath .\cert.pfx -SigningPfxPassword '<password>'
 ```
 
-脚本会生成本地开发测试自签名证书（`*-dev-test.cer`）并输出以管理员权限导入测试证书、侧载安装（`Add-AppxPackage`）以及运行 Windows App Certification Kit（`appcert.exe`）预检的命令。
+脚本会同时输出自签名 `.msix` 与配套公钥证书 `FlashNote-<ver>-x64.cer`（不含私钥），并打印以管理员权限将 `.cer` 导入 `Cert:\LocalMachine\TrustedPeople`、侧载安装（`Add-AppxPackage`）以及运行 Windows App Certification Kit（`appcert.exe`）预检的命令。
+
+```powershell
+Import-Certificate -FilePath ".\packaging\dist\FlashNote-<ver>-x64.cer" -CertStoreLocation Cert:\LocalMachine\TrustedPeople
+Add-AppxPackage -Path ".\packaging\dist\FlashNote-<ver>-x64.msix"
+```
 
 ## GitHub Actions 与 Microsoft Store 商店签名配置
 
@@ -52,6 +61,11 @@ pwsh.exe -NoLogo -NoProfile -File .\packaging\Build-Windows.ps1 -SelfSignTest
 - `STORE_PUBLISHER`：商店 `Publisher`（形如 `CN=...`）
 - `STORE_PUBLISHER_DISPLAY_NAME`：商店 `PublisherDisplayName`
 - `STORE_DISPLAY_NAME`（可选，默认 `闪记 FlashNote`）：商店保留的应用显示名称（`Package/Properties/DisplayName`）
+
+**推荐（GitHub Release 固定自签名证书，Secrets）：**
+
+- `MSIX_SIGN_CERT_BASE64`：10 年期自签名代码签名 PFX 证书的 Base64 内容（仅对 `.msix` 外层签名并加 RFC 3161 时间戳，公钥 `.cer` 随 Release 发布；用户首次导入 `.cer` 到「受信任的人」后，后续版本可无缝升级；未配置时工作流自动回退临时自签名证书）
+- `MSIX_SIGN_CERT_PASSWORD`：上述 PFX 证书密码
 
 **可选（配置后 Release 工作流自动通过 `msstore` 提交 Partner Center 并由微软商店完成官方签名）：**
 

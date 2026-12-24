@@ -100,6 +100,8 @@ jobs:
           STORE_DISPLAY_NAME: ${{ vars.STORE_DISPLAY_NAME || secrets.STORE_DISPLAY_NAME }}
           STORE_PUBLISHER: ${{ vars.STORE_PUBLISHER || secrets.STORE_PUBLISHER }}
           STORE_PUBLISHER_DISPLAY_NAME: ${{ vars.STORE_PUBLISHER_DISPLAY_NAME || secrets.STORE_PUBLISHER_DISPLAY_NAME }}
+          MSIX_SIGN_CERT_BASE64: ${{ secrets.MSIX_SIGN_CERT_BASE64 }}
+          MSIX_SIGN_CERT_PASSWORD: ${{ secrets.MSIX_SIGN_CERT_PASSWORD }}
         run: |
           $ErrorActionPreference = 'Stop'
           $winVersion = $env:WIN_VERSION
@@ -131,23 +133,45 @@ jobs:
             PublisherDisplayName = $publisherDisplay
           }
 
-          Write-Host "Validating MSIX & portable ZIP for $winVersion ($pkgName)..."
-          & .\packaging\Build-Windows.ps1 @packArgs -ValidateOnly
-          if ($LASTEXITCODE -ne 0) {
-            throw "Build-Windows.ps1 -ValidateOnly failed with exit code $LASTEXITCODE"
-          }
+          $pfxTemp = $null
+          try {
+            if ($env:MSIX_SIGN_CERT_BASE64) {
+              $pfxTemp = Join-Path $env:RUNNER_TEMP 'msix-signing.pfx'
+              $cleanB64 = $env:MSIX_SIGN_CERT_BASE64 -replace '\s+', ''
+              [IO.File]::WriteAllBytes($pfxTemp, [Convert]::FromBase64String($cleanB64))
+              $packArgs.SigningPfxPath = $pfxTemp
+              if ($env:MSIX_SIGN_CERT_PASSWORD) {
+                $packArgs.SigningPfxPassword = $env:MSIX_SIGN_CERT_PASSWORD
+              }
+              Write-Host 'Using configured persistent self-signed PFX certificate for MSIX signing.'
+            } else {
+              $packArgs.SelfSignTest = $true
+              Write-Warning 'MSIX_SIGN_CERT_BASE64 not configured; falling back to an ephemeral self-signed certificate.'
+            }
 
-          Write-Host "Packaging MSIX & portable ZIP for $winVersion ($pkgName)..."
-          & .\packaging\Build-Windows.ps1 @packArgs
-          if ($LASTEXITCODE -ne 0) {
-            throw "Build-Windows.ps1 failed with exit code $LASTEXITCODE"
+            Write-Host "Validating MSIX & portable ZIP for $winVersion ($pkgName)..."
+            & .\packaging\Build-Windows.ps1 @packArgs -ValidateOnly
+            if ($LASTEXITCODE -ne 0) {
+              throw "Build-Windows.ps1 -ValidateOnly failed with exit code $LASTEXITCODE"
+            }
+
+            Write-Host "Packaging MSIX & portable ZIP for $winVersion ($pkgName)..."
+            & .\packaging\Build-Windows.ps1 @packArgs
+            if ($LASTEXITCODE -ne 0) {
+              throw "Build-Windows.ps1 failed with exit code $LASTEXITCODE"
+            }
+          } finally {
+            if ($pfxTemp -and (Test-Path -LiteralPath $pfxTemp)) {
+              Remove-Item -LiteralPath $pfxTemp -Force
+            }
           }
 
           $base = "FlashNote-$winVersion-x64"
           $msixPath = "packaging/dist/$base.msix"
+          $cerPath = "packaging/dist/$base.cer"
           $portablePath = "packaging/dist/$base-portable.zip"
           $shaPath = "packaging/dist/$base-SHA256.txt"
-          foreach ($artifact in @($msixPath, $portablePath, $shaPath)) {
+          foreach ($artifact in @($msixPath, $cerPath, $portablePath, $shaPath)) {
             if (-not (Test-Path -LiteralPath $artifact -PathType Leaf)) {
               throw "预期打包产物不存在：$artifact"
             }
@@ -158,8 +182,15 @@ jobs:
           @(
             '### 安装与使用'
             ''
-            "- **MSIX 安装版** (``$base.msix``)：用于提交 Microsoft Partner Center，审核通过后由 Microsoft Store 官方签名并分发（包含 Windows 11 新版右键菜单、文件格式关联、``flashnote.exe`` 别名与开机静默启动）。"
-            "- **便携版** (``$base-portable.zip``)：完整解压后保留同目录的 ``VCRUNTIME140.dll`` 与 ``portable.flag`` 即可运行；可在应用设置中按需管理文件关联格式与开机静默启动。"
+            '- **推荐：Microsoft Store 安装**：通过 Microsoft Store 获取微软官方签名版本并自动更新（包含 Windows 11 新版右键菜单、文件格式关联、`flashnote.exe` 别名与开机静默启动）。'
+            "- **GitHub Release MSIX 侧载安装** (``$base.msix`` + ``$base.cer``)：该 MSIX 使用项目固定自签名证书签名（带时间戳）。**首次安装**需先导入配套公钥证书 ``$base.cer`` 到本机「受信任的人（Trusted People）」，之后双击 MSIX 即可安装；后续版本沿用同一证书可直接双击升级："
+            '  - PowerShell（管理员权限）：'
+            '    ```powershell'
+            "    Import-Certificate -FilePath `".\$base.cer`" -CertStoreLocation Cert:\LocalMachine\TrustedPeople"
+            "    Add-AppxPackage -Path `".\$base.msix`""
+            '    ```'
+            "  - 图形化方式：双击 ``$base.cer`` → 安装证书 → 本地计算机 → 将所有证书都放入下列存储 → 浏览选择 **受信任的人** → 完成，再双击 ``$base.msix`` 安装。"
+            "- **便携版** (``$base-portable.zip``)：免导入证书，完整解压后保留同目录的 ``VCRUNTIME140.dll`` 与 ``portable.flag`` 即可运行；可在应用设置中按需管理文件关联格式与开机静默启动。"
             '- **系统要求**：Windows 10 22H2 (19045) 及以上或 Windows 11（x64），需支持 Direct3D 11。'
             ''
             '### SHA-256 校验值'
@@ -172,6 +203,7 @@ jobs:
           $bodyPathOutput = $bodyPath -replace '\\', '/'
           @(
             "msix_path=$msixPath"
+            "cer_path=$cerPath"
             "portable_path=$portablePath"
             "sha256_path=$shaPath"
             "body_path=$bodyPathOutput"
@@ -185,6 +217,7 @@ jobs:
           if-no-files-found: error
           path: |
             ${{ steps.package.outputs.msix_path }}
+            ${{ steps.package.outputs.cer_path }}
             ${{ steps.package.outputs.portable_path }}
             ${{ steps.package.outputs.sha256_path }}
 
@@ -199,6 +232,7 @@ jobs:
           fail_on_unmatched_files: true
           files: |
             ${{ steps.package.outputs.msix_path }}
+            ${{ steps.package.outputs.cer_path }}
             ${{ steps.package.outputs.portable_path }}
             ${{ steps.package.outputs.sha256_path }}
 

@@ -12,15 +12,22 @@ param(
     [string] $PublisherDisplayName = 'FlashNote',
     [ValidatePattern('^[a-fA-F0-9]{40}$')]
     [string] $SigningThumbprint,
+    [string] $SigningPfxPath,
+    [string] $SigningPfxPassword,
     [switch] $SelfSignTest,
-    [string] $TimestampServer = 'https://timestamp.digicert.com',
+    [string] $TimestampServer = 'http://timestamp.digicert.com',
     [string] $VCRuntimePath,
     [switch] $ValidateOnly
 )
 
 $ErrorActionPreference = 'Stop'
-if ($SigningThumbprint -and $SelfSignTest) {
-    throw 'Specify either -SigningThumbprint or -SelfSignTest, not both.'
+$signingModes = @($SigningThumbprint, $SigningPfxPath, $(if ($SelfSignTest) { 'SelfSignTest' } else { '' })) |
+    Where-Object { -not [string]::IsNullOrEmpty($_) }
+if ($signingModes.Count -gt 1) {
+    throw 'Specify at most one of -SigningThumbprint, -SigningPfxPath, or -SelfSignTest.'
+}
+if ($SigningPfxPassword -and -not $SigningPfxPath) {
+    throw '-SigningPfxPassword requires -SigningPfxPath.'
 }
 
 $buildMsix = $Target -in @('All', 'Msix')
@@ -37,7 +44,7 @@ $sdk = $null
 $makeAppx = $null
 $makePri = $null
 $signTool = $null
-if ($buildMsix -or $SigningThumbprint -or $SelfSignTest) {
+if ($buildMsix -or $SigningThumbprint -or $SigningPfxPath -or $SelfSignTest) {
     $sdk = Get-ChildItem -Path "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\makeappx.exe" -ErrorAction SilentlyContinue |
         Sort-Object { [Version]$_.Directory.Parent.Name } -Descending |
         Select-Object -First 1 -ExpandProperty DirectoryName
@@ -90,6 +97,52 @@ function Set-FlashSignature([string] $File) {
     Invoke-CheckedTool $signTool @('verify', '/pa', $File)
 }
 
+function Invoke-SelfSignedMsixSignature(
+    [string] $File,
+    [string[]] $CertArgs,
+    [string] $ExpectedThumbprint,
+    [bool] $AllowNoTimestampFallback = $false
+) {
+    $tsaList = @()
+    if ($TimestampServer) { $tsaList += $TimestampServer }
+    if ($tsaList -notcontains 'http://timestamp.sectigo.com') {
+        $tsaList += 'http://timestamp.sectigo.com'
+    }
+
+    $signed = $false
+    $timestamped = $false
+    foreach ($tsa in $tsaList) {
+        $signArgs = @('sign', '/fd', 'SHA256') + $CertArgs + @('/tr', $tsa, '/td', 'SHA256', $File)
+        & $signTool @signArgs
+        if ($LASTEXITCODE -eq 0) {
+            $signed = $true
+            $timestamped = $true
+            Write-Host "Self-signed MSIX timestamped via $tsa."
+            break
+        }
+        Write-Warning "Timestamping via $tsa failed (exit code $LASTEXITCODE)."
+    }
+
+    if (-not $signed) {
+        if ($AllowNoTimestampFallback -or -not $TimestampServer) {
+            Write-Warning 'Signing self-signed MSIX without an RFC 3161 timestamp.'
+            $signArgs = @('sign', '/fd', 'SHA256') + $CertArgs + @($File)
+            Invoke-CheckedTool $signTool $signArgs
+            $signed = $true
+        } else {
+            throw "Failed to timestamp self-signed MSIX with any configured TSA: $($tsaList -join ', ')"
+        }
+    }
+
+    $sig = Get-AuthenticodeSignature -LiteralPath $File
+    if (-not $sig.SignerCertificate -or $sig.SignerCertificate.Thumbprint -ne $ExpectedThumbprint) {
+        $actual = if ($sig.SignerCertificate) { $sig.SignerCertificate.Thumbprint } else { '<none>' }
+        throw "Signed MSIX certificate thumbprint mismatch. Expected $ExpectedThumbprint, got $actual."
+    }
+    $tsInfo = if ($sig.TimeStamperCertificate) { "timestamp=$($sig.TimeStamperCertificate.Subject)" } elseif ($timestamped) { 'timestamp=applied' } else { 'timestamp=none' }
+    Write-Host "Verified MSIX self-signature (thumbprint=$ExpectedThumbprint, $tsInfo)."
+}
+
 function Copy-ReleaseDocs([string] $StageDir) {
     $entries = @()
     $readme = Join-Path $repo 'README.md'
@@ -121,10 +174,32 @@ function Copy-ReleaseDocs([string] $StageDir) {
     return $documents
 }
 
+$pfxCert = $null
+$pfxFullPath = $null
 if ($SigningThumbprint) {
     $cert = Get-Item -LiteralPath "Cert:\CurrentUser\My\$SigningThumbprint" -ErrorAction Stop
     if (-not $cert.HasPrivateKey) { throw 'Code signing key missing.' }
     $Publisher = $cert.Subject
+} elseif ($SigningPfxPath) {
+    $pfxFullPath = (Resolve-Path -LiteralPath $SigningPfxPath).ProviderPath
+    $pfxCert = [System.Security.Cryptography.X509Certificates.X509Certificate2]::new(
+        $pfxFullPath,
+        $SigningPfxPassword,
+        [System.Security.Cryptography.X509Certificates.X509KeyStorageFlags]::DefaultKeySet
+    )
+    if (-not $pfxCert.HasPrivateKey) {
+        $pfxCert.Dispose()
+        throw 'PFX signing certificate does not contain a private key.'
+    }
+    if ($PSBoundParameters.ContainsKey('Publisher')) {
+        if ($pfxCert.Subject -ne $Publisher) {
+            $subj = $pfxCert.Subject
+            $pfxCert.Dispose()
+            throw "PFX subject ($subj) does not match -Publisher ($Publisher)."
+        }
+    } else {
+        $Publisher = $pfxCert.Subject
+    }
 }
 
 if (-not $AppPath) {
@@ -222,6 +297,15 @@ try {
 
         if ($SigningThumbprint) {
             Set-FlashSignature $msixWork
+        } elseif ($SigningPfxPath) {
+            $certArgs = @('/f', $pfxFullPath)
+            if ($SigningPfxPassword) {
+                $certArgs += @('/p', $SigningPfxPassword)
+            }
+            Invoke-SelfSignedMsixSignature -File $msixWork -CertArgs $certArgs -ExpectedThumbprint $pfxCert.Thumbprint -AllowNoTimestampFallback $false
+            $cerWork = Join-Path $work "$base.cer"
+            [IO.File]::WriteAllBytes($cerWork, $pfxCert.Export([System.Security.Cryptography.X509Certificates.X509ContentType]::Cert))
+            $cerExport = $cerWork
         } elseif ($SelfSignTest) {
             $friendly = "FlashNote Local Store Test ($Publisher)"
             $cert = Get-ChildItem -LiteralPath 'Cert:\CurrentUser\My' |
@@ -237,14 +321,18 @@ try {
                 $cert = New-SelfSignedCertificate `
                     -Type Custom `
                     -Subject $Publisher `
+                    -KeyAlgorithm RSA `
+                    -KeyLength 3072 `
+                    -HashAlgorithm SHA256 `
                     -KeyUsage DigitalSignature `
+                    -NotAfter (Get-Date).AddYears(10) `
                     -FriendlyName $friendly `
                     -CertStoreLocation 'Cert:\CurrentUser\My' `
                     -TextExtension @('2.5.29.37={text}1.3.6.1.5.5.7.3.3', '2.5.29.19={text}')
             }
-            $cerWork = Join-Path $work "$base-dev-test.cer"
+            Invoke-SelfSignedMsixSignature -File $msixWork -CertArgs @('/sha1', $cert.Thumbprint) -ExpectedThumbprint $cert.Thumbprint -AllowNoTimestampFallback $true
+            $cerWork = Join-Path $work "$base.cer"
             $null = Export-Certificate -Cert $cert -FilePath $cerWork -Force
-            Invoke-CheckedTool $signTool @('sign', '/fd', 'SHA256', '/sha1', $cert.Thumbprint, $msixWork)
             $cerExport = $cerWork
         }
         $artifacts += $msixWork
@@ -289,6 +377,12 @@ try {
             Copy-Item -LiteralPath $file -Destination $outPath -Force
             $copied += $outPath
         }
+        $cerDest = $null
+        if ($cerExport) {
+            $cerDest = Join-Path $dest (Split-Path -Leaf $cerExport)
+            Copy-Item -LiteralPath $cerExport -Destination $cerDest -Force
+            $copied += $cerDest
+        }
         $shaDest = Join-Path $dest "$base-SHA256.txt"
         ($copied | ForEach-Object {
             '{0}  {1}' -f (Get-FileHash -LiteralPath $_ -Algorithm SHA256).Hash, (Split-Path -Leaf $_)
@@ -298,20 +392,21 @@ try {
         foreach ($file in $copied) { Write-Host "  - $(Split-Path -Leaf $file)" }
         Write-Host "  - $(Split-Path -Leaf $shaDest)"
 
-        if ($cerExport) {
-            $cerDest = Join-Path $dest (Split-Path -Leaf $cerExport)
-            Copy-Item -LiteralPath $cerExport -Destination $cerDest -Force
+        if ($cerDest) {
             $msixDest = Join-Path $dest "$base.msix"
-            Write-Host "Dev test cert: $cerDest"
+            Write-Host "Public cert: $cerDest"
             Write-Host ''
-            Write-Host 'Local sideload test (run in an elevated PowerShell):'
-            Write-Host "  Import-Certificate -FilePath `"$cerDest`" -CertStoreLocation Cert:\LocalMachine\Root"
+            Write-Host 'Local sideload install (run in an elevated PowerShell):'
+            Write-Host "  Import-Certificate -FilePath `"$cerDest`" -CertStoreLocation Cert:\LocalMachine\TrustedPeople"
             Write-Host "  Add-AppxPackage -Path `"$msixDest`""
             Write-Host 'Local WACK check (Windows App Certification Kit):'
             Write-Host "  & `"${env:ProgramFiles(x86)}\Windows Kits\10\App Certification Kit\appcert.exe`" test -appxpackagepath `"$msixDest`" -reportoutputpath `"$(Join-Path $dest "$base-wack.xml")`""
         }
     }
 } finally {
+    if ($pfxCert) {
+        $pfxCert.Dispose()
+    }
     if (Test-Path -LiteralPath $work) {
         $full = [IO.Path]::GetFullPath($work)
         if (($full -eq (Resolve-Path -LiteralPath $work).ProviderPath) -and
