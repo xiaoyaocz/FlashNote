@@ -14,7 +14,7 @@
 
 简体中文 · [English](README_EN.md)
 
-<br>
+[![从 Microsoft Store 下载 FlashNote](https://get.microsoft.com/images/zh-cn%20dark.svg)](https://apps.microsoft.com/detail/9NNSSB67QXLM)
 
 [核心特性](#-核心特性) · [性能表现](#-性能表现) · [安装与系统要求](#-安装与系统要求) · [从源码构建](#-从源码构建) · [文档](#-文档) · [许可证](#-许可证与致谢)
 

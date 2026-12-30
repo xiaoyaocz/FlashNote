@@ -14,7 +14,7 @@
 
 [简体中文](README.md) · English
 
-<br>
+[![Download FlashNote from the Microsoft Store](https://get.microsoft.com/images/en-us%20dark.svg)](https://apps.microsoft.com/detail/9NNSSB67QXLM)
 
 [Features](#-features) · [Performance](#-performance) · [Installation](#-installation--requirements) · [Build from Source](#-build-from-source) · [Documentation](#-documentation) · [License](#-license--acknowledgments)
 
